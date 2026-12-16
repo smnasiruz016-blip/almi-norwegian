@@ -8,14 +8,14 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiNorwegian Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking, full-length practice, and honest readiness estimates across the Norskprøven ladder, Bergenstesten and the Norwegian society knowledge tests.",
+    "AlmiNorwegian Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and on typed speaking answers, timed mocks, and honest readiness estimates across the Norskprøven ladder, Bergenstesten and the Norwegian society knowledge tests.",
 };
 
 const FEATURES = [
-  "Honest AI feedback on writing and speaking",
-  "Full-length timed mock across all skills, in exam order",
+  "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
+  "Timed mocks with a countdown: Statsborgerprøven-style A and B (32 questions, 60 min), a Norskprøven B1–B2-style written mock (Reading, Listening, Writing) and a Muntlig B1 speaking mock",
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
-  "Every track — Norskprøven A1–A2–3, Bergenstesten, and the Statsborgerprøven / Samfunnskunnskapsprøven knowledge tests",
+  "Every track — Norskprøven A1–A2, A2–B1 and B1–B2, Bergenstesten, and the Statsborgerprøven / Samfunnskunnskapsprøven knowledge tests",
   "100% original material — never copied from official exam papers",
   "Cancel anytime from your account",
 ];
@@ -35,7 +35,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
           <p className="mt-3 text-base text-almi-text-muted">
-            One subscription. Honest AI feedback and full-length practice. Cancel anytime.
+            One subscription. Honest AI feedback and timed mocks. Cancel anytime.
           </p>
         </div>
 

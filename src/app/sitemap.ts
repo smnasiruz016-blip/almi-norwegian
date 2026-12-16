@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { ALL_EXAMS } from "@/lib/no/registry";
+import { MOCK_FORMS } from "@/lib/no/mocks";
 
 const SITE = "https://alminorwegian.almiworld.com";
 const LASTMOD = "2026-07-12";
@@ -27,5 +28,7 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
   const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-norway", "/work-in-norway", "/requirements/norway/norskprove-b1b2-citizenship"]
     .map((p) => entry(p, p === "" ? 1 : 0.7));
   const levels = ALL_EXAMS.map((e) => entry(`/exams/${e.slug}`, 0.8));
-  return [...core, ...levels];
+  // RR-443: the public mock pages (the list and one page per mock; the runner itself needs the paid plan).
+  const mocks = ["/mock", ...MOCK_FORMS.map((f) => `/mock/${f.slug}`)].map((p) => entry(p, 0.7));
+  return [...core, ...levels, ...mocks];
 }

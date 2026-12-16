@@ -14,7 +14,7 @@ import type {
   ObjectiveAnswer,
 } from "@/lib/no/types";
 import type { RunnerItem } from "./shared";
-import { TtsAudio } from "./TtsAudio";
+import { PracticeAudio } from "./PracticeAudio";
 
 export function ObjectiveTask({
   item,
@@ -110,15 +110,18 @@ function describeAnswer(item: RunnerItem, answer: ObjectiveAnswer): string[] {
 }
 
 function Stimulus({
+  itemId,
   passage,
   transcript,
 }: {
+  itemId: string;
   passage?: string;
   transcript?: string;
 }) {
   return (
     <>
-      {transcript ? <TtsAudio transcript={transcript} /> : null}
+      {/* RR-443: the pre-rendered clip of this item (public/audio/no/practice/<id>.mp3), never the browser speech voice */}
+      {transcript ? <PracticeAudio itemId={itemId} transcript={transcript} /> : null}
       {passage ? (
         <p className="whitespace-pre-wrap rounded-xl border border-almi-bg-peach bg-almi-paper p-4 text-sm text-almi-text">
           {passage}
@@ -141,7 +144,7 @@ function McqTask({
   const [picked, setPicked] = useState<number | null>(null);
   return (
     <div className="space-y-3">
-      <Stimulus passage={p.passage} transcript={p.transcript} />
+      <Stimulus itemId={item.id} passage={p.passage} transcript={p.transcript} />
       <p className="font-medium text-almi-ink">{p.question}</p>
       <div className="space-y-2">
         {p.options.map((opt, i) => (
@@ -188,7 +191,7 @@ function MatchingTask({
   }
   return (
     <div className="space-y-3">
-      <Stimulus passage={p.passage} transcript={p.transcript} />
+      <Stimulus itemId={item.id} passage={p.passage} transcript={p.transcript} />
       <p className="text-sm text-almi-text-muted">{p.instructions}</p>
       <div className="space-y-2">
         {p.left.map((prompt, li) => (

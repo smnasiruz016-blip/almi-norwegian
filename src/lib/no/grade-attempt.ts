@@ -22,6 +22,7 @@ import { hasPracticeAccess, lockedCopy } from "@/lib/billing/free-access";
 import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/no/grading";
 import { getItemById } from "@/lib/no/items";
+import { isMockItemId } from "@/lib/no/mocks";
 import { isObjectiveTask, isFreeSkill } from "@/lib/no/types";
 import type { ObjectiveAnswer } from "@/lib/no/types";
 
@@ -50,6 +51,10 @@ export type GradeOutcome =
 export async function gradeAttempt(body: AttemptBody, user: PaidUser): Promise<GradeOutcome> {
   const itemId = typeof body.itemId === "string" ? body.itemId : "";
   if (!itemId) return { ok: false, status: 400, error: "Missing itemId" };
+
+  // RR-443: a mock question is marked only by /api/no/mock/submit, as part of its whole form (which reveals nothing
+  // before Finish). A mock id posted here would be a per-question answer oracle, so it is refused.
+  if (isMockItemId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." };
 
   // An id that resolves to nothing FAILS LOUDLY. Returning a 0/0 "ok" here would be the
   // same defect in a quieter coat: the caller could not tell a wrong answer from an

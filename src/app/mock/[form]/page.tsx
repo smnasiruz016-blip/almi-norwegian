@@ -1,0 +1,91 @@
+// RR-443 · one mock. Signed out: what the mock is, and sign in. Signed in without the paid plan: the unlock card (mocks
+// are never part of the free 48 hours, as before RR-443). Paid: the runner, which receives the items WITHOUT keys,
+// explanations, transcripts or model answers (toClientItem).
+import Link from "next/link";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { getCurrentUser } from "@/lib/auth";
+import { hasPaidAccess } from "@/lib/billing/plans";
+import { LISTEN_READ_SECONDS, MOCK_FORMS, mockFormBySlug, mockItemsOf, toClientItem } from "@/lib/no/mocks";
+import { MockFormRunner } from "@/components/no/MockFormRunner";
+
+export const dynamic = "force-dynamic";
+
+export function generateStaticParams() {
+  return MOCK_FORMS.map((f) => ({ form: f.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ form: string }> }): Promise<Metadata> {
+  const f = mockFormBySlug((await params).form);
+  return f ? { title: `${f.name} · ${f.kind}` } : {};
+}
+
+export default async function MockFormPage({ params }: { params: Promise<{ form: string }> }) {
+  const form = mockFormBySlug((await params).form);
+  if (!form) notFound();
+  const user = await getCurrentUser();
+  const items = mockItemsOf(form);
+  const total = form.sections.reduce((n, s) => n + s.minutes, 0);
+
+  return (
+    <div className="flex flex-1 flex-col bg-almi-bg">
+      <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-12">
+        <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">
+          <Link href="/mock" className="hover:underline">Mock tests</Link> · {form.name}
+        </p>
+        <h1 className="mt-2 text-3xl font-semibold text-almi-ink">{form.name}</h1>
+        <p className="mt-3 text-sm text-almi-text">
+          {form.clock === "task"
+            ? `${items.length} speaking tasks, each with its own countdown (about ${total} minutes in all).`
+            : `${form.sections.length > 1 ? `${form.sections.length} timed parts` : "One timed part"}, ${total} minutes in all.`}{" "}
+          A visible countdown; at zero your answers are submitted. Raw results at the end, with explanations
+          {form.exam === "STATSBORGERPROVEN" ? "" : ", model answers and marking points"}.
+          {form.passMark
+            ? ` The real Statsborgerprøven has 32 questions and needs ${form.passMark} correct; this is practice, not an official result.`
+            : " A practice mock, not an official result and not a pass or fail."}
+        </p>
+        <ul className="mt-3 space-y-0.5 text-sm text-almi-text">
+          {form.sections.map((s) => {
+            const its = items.filter((i) => i.skill === s.skill);
+            const q = its.reduce((n, i) => n + (i.payload.questions?.length ?? 0), 0);
+            return (
+              <li key={s.skill}>
+                {s.labelNo} · {s.label}: {q ? `${q} questions` : `${its.length} tasks`}
+                {form.clock === "task" ? "" : `, ${s.minutes} minutes`}
+              </li>
+            );
+          })}
+        </ul>
+        {form.sections.some((s) => s.skill === "LISTENING") ? (
+          <p className="mt-3 text-xs text-almi-text-muted">Listening is audio only and each fragment plays once.</p>
+        ) : null}
+        {form.sections.some((s) => s.skill === "SPEAKING") ? (
+          <p className="mt-3 text-xs text-almi-text-muted">
+            Speaking answers are typed: you write what you would say, and the AI grades it as text (not your pronunciation).
+          </p>
+        ) : null}
+
+        <div className="mt-8">
+          {!user ? (
+            <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
+              <p className="font-semibold text-almi-ink">Sign in to sit the mock</p>
+              <p className="mt-1 text-sm text-almi-text">The mock tests are part of AlmiNorwegian at $12/month. Cancel anytime.</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <Link href="/login" className="rounded-full bg-almi-coral px-5 py-2 font-semibold text-almi-ink">Log in</Link>
+                <Link href="/pricing" className="rounded-full border border-almi-bg-peach px-5 py-2 font-semibold text-almi-ink">See pricing</Link>
+              </div>
+            </div>
+          ) : !hasPaidAccess(user) ? (
+            <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
+              <p className="font-semibold text-almi-ink">The mock tests are part of the $12/month plan</p>
+              <p className="mt-1 text-sm text-almi-text">They are not part of the free 48 hours. Unlock them, with every practice skill, for $12/month.</p>
+              <Link href="/pricing" className="mt-4 inline-block rounded-full bg-almi-coral px-5 py-2 font-semibold text-almi-ink">Unlock for $12/month</Link>
+            </div>
+          ) : (
+            <MockFormRunner form={form} items={items.map(toClientItem)} readSeconds={LISTEN_READ_SECONDS} />
+          )}
+        </div>
+      </main>
+    </div>
+  );
+}

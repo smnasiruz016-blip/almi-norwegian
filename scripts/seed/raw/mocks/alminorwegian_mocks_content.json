@@ -1,0 +1,4166 @@
+{
+ "version": "AlmiNorwegian mocks v1",
+ "summary": {
+  "STATSBORGERPROVEN": {
+   "counts": {
+    "KNOWLEDGE": 64
+   },
+   "balance": {
+    "3": {
+     "a": 22,
+     "b": 21,
+     "c": 21
+    }
+   }
+  },
+  "NORSKPROVE_B1B2": {
+   "counts": {
+    "READING": 30,
+    "LISTENING": 30,
+    "WRITING": 3
+   },
+   "balance": {
+    "4": {
+     "a": 8,
+     "b": 8,
+     "c": 7,
+     "d": 7
+    },
+    "3": {
+     "a": 10,
+     "b": 10,
+     "c": 10
+    }
+   }
+  },
+  "MUNTLIG_B1": {
+   "counts": {
+    "SPEAKING": 16
+   },
+   "balance": {}
+  }
+ },
+ "items": {
+  "STATSBORGERPROVEN": [
+   {
+    "title": "NO-SB-MA-01",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når ble Grunnloven vedtatt på Eidsvoll?",
+       "options": [
+        {
+         "id": "a",
+         "text": "7. juni 1905"
+        },
+        {
+         "id": "b",
+         "text": "17. mai 1814"
+        },
+        {
+         "id": "c",
+         "text": "8. mai 1945"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The Constitution was adopted at Eidsvoll on 17 May 1814."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-02",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket år ble unionen mellom Norge og Sverige oppløst?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1905"
+        },
+        {
+         "id": "b",
+         "text": "1814"
+        },
+        {
+         "id": "c",
+         "text": "1940"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The union with Sweden was dissolved in 1905."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-03",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket land okkuperte Norge under andre verdenskrig?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sverige"
+        },
+        {
+         "id": "b",
+         "text": "Tyskland"
+        },
+        {
+         "id": "c",
+         "text": "Storbritannia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Germany occupied Norway 1940–1945."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-04",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når fikk kvinner stemmerett ved stortingsvalg i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I 1814"
+        },
+        {
+         "id": "b",
+         "text": "I 1913"
+        },
+        {
+         "id": "c",
+         "text": "I 1970"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Universal suffrage for women in 1913."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-05",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket land var Norge i union med i omtrent 400 år før 1814?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sverige"
+        },
+        {
+         "id": "b",
+         "text": "Finland"
+        },
+        {
+         "id": "c",
+         "text": "Danmark"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Denmark–Norway until 1814."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-06",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når ble det første store oljefunnet gjort i Nordsjøen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I 1969"
+        },
+        {
+         "id": "b",
+         "text": "I 1905"
+        },
+        {
+         "id": "c",
+         "text": "I 1994"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ekofisk was found in 1969."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-07",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva skjedde 22. juli 2011?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Norge stemte ja til medlemskap i EU"
+        },
+        {
+         "id": "b",
+         "text": "Terrorangrep mot regjeringskvartalet og på Utøya"
+        },
+        {
+         "id": "c",
+         "text": "Kong Harald ble konge"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The 22 July 2011 terror attacks."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-08",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken konge ble valgt i 1905?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Olav V"
+        },
+        {
+         "id": "b",
+         "text": "Harald V"
+        },
+        {
+         "id": "c",
+         "text": "Haakon VII"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Haakon VII became king in 1905."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-09",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva heter Norges høyeste fjell?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Galdhøpiggen"
+        },
+        {
+         "id": "b",
+         "text": "Glittertind"
+        },
+        {
+         "id": "c",
+         "text": "Snøhetta"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Galdhøpiggen is the highest."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-10",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilke land har Norge grense mot?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sverige, Danmark, Finland og Island"
+        },
+        {
+         "id": "b",
+         "text": "Sverige og Russland"
+        },
+        {
+         "id": "c",
+         "text": "Sverige, Finland og Russland"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Land borders with Sweden, Finland and Russia."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-11",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva heter Norges største innsjø?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Femunden"
+        },
+        {
+         "id": "b",
+         "text": "Tyrifjorden"
+        },
+        {
+         "id": "c",
+         "text": "Mjøsa"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Mjøsa is the largest lake."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-12",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor i Norge kan man se midnattssol om sommeren?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nord for polarsirkelen"
+        },
+        {
+         "id": "b",
+         "text": "Bare i Oslo"
+        },
+        {
+         "id": "c",
+         "text": "Langs hele kysten i sør"
+        }
+       ],
+       "answer": "a",
+       "explanation": "North of the Arctic Circle."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-13",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange representanter sitter på Stortinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "150"
+        },
+        {
+         "id": "b",
+         "text": "169"
+        },
+        {
+         "id": "c",
+         "text": "200"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The Storting has 169 members."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-14",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor ofte er det stortingsvalg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hvert andre år"
+        },
+        {
+         "id": "b",
+         "text": "Hvert fjerde år"
+        },
+        {
+         "id": "c",
+         "text": "Hvert femte år, i september"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Every four years."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-15",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem leder regjeringen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kongen"
+        },
+        {
+         "id": "b",
+         "text": "Stortingspresidenten"
+        },
+        {
+         "id": "c",
+         "text": "Statsministeren"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The prime minister leads the government."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-16",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er domstolenes oppgave?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å dømme i saker etter lovene"
+        },
+        {
+         "id": "b",
+         "text": "Å lage nye lover"
+        },
+        {
+         "id": "c",
+         "text": "Å lede regjeringen og vedta lover"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The judiciary judges; the Storting legislates."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-17",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er Sametinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En samisk domstol"
+        },
+        {
+         "id": "b",
+         "text": "Et departement i regjeringen for samiske saker"
+        },
+        {
+         "id": "c",
+         "text": "Samenes folkevalgte organ"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The Sámi elected assembly."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-18",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem har ansvar for grunnskolen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Fylkeskommunen"
+        },
+        {
+         "id": "b",
+         "text": "Kommunen"
+        },
+        {
+         "id": "c",
+         "text": "Staten alene"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Municipalities run primary and lower secondary school."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-19",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Er det lov å slå barn som straff i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nei, det er forbudt"
+        },
+        {
+         "id": "b",
+         "text": "Ja, hvis det skjer hjemme"
+        },
+        {
+         "id": "c",
+         "text": "Ja, hvis barnet er over 12 år"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Physical punishment of children is prohibited."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-20",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem bestemmer hvem en person skal gifte seg med?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Foreldrene til begge parter"
+        },
+        {
+         "id": "b",
+         "text": "Personen selv"
+        },
+        {
+         "id": "c",
+         "text": "Kommunen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Free choice; forced marriage is a crime."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-21",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Kan to personer av samme kjønn gifte seg i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja"
+        },
+        {
+         "id": "b",
+         "text": "Nei"
+        },
+        {
+         "id": "c",
+         "text": "Bare i noen kommuner"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Same-sex marriage has been legal since 2009."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-22",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Ved hvilken alder blir man myndig i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "18 år"
+        },
+        {
+         "id": "b",
+         "text": "16 år"
+        },
+        {
+         "id": "c",
+         "text": "21 år"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Age of majority is 18."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-23",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbeidsliv",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor søker man om dagpenger når man har mistet jobben?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hos Skatteetaten"
+        },
+        {
+         "id": "b",
+         "text": "Hos NAV"
+        },
+        {
+         "id": "c",
+         "text": "Hos kommunen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Unemployment benefit (dagpenger) from NAV."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-24",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbeidsliv",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Har arbeidstakere i Norge rett til å melde seg inn i en fagforening?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja"
+        },
+        {
+         "id": "b",
+         "text": "Nei"
+        },
+        {
+         "id": "c",
+         "text": "Bare i offentlig sektor"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Freedom of association."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-25",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbeidsliv",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken etat har ansvar for skatt?",
+       "options": [
+        {
+         "id": "a",
+         "text": "NAV"
+        },
+        {
+         "id": "b",
+         "text": "Skatteetaten"
+        },
+        {
+         "id": "c",
+         "text": "Politiet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Skatteetaten (the tax administration)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-26",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdagsliv",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket nødnummer ringer du for ambulanse?",
+       "options": [
+        {
+         "id": "a",
+         "text": "113"
+        },
+        {
+         "id": "b",
+         "text": "112"
+        },
+        {
+         "id": "c",
+         "text": "110"
+        }
+       ],
+       "answer": "a",
+       "explanation": "113 ambulance, 112 police, 110 fire."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-27",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdagsliv",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er en fastlege?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En lege som bare jobber på sykehus og legevakt"
+        },
+        {
+         "id": "b",
+         "text": "En lege du må betale selv"
+        },
+        {
+         "id": "c",
+         "text": "En lege som har ansvar for deg over tid"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Everyone resident has the right to a regular GP."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-28",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdagsliv",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva betyr allemannsretten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At alle kan bygge hytte der de vil i naturen"
+        },
+        {
+         "id": "b",
+         "text": "At alle får gratis strøm"
+        },
+        {
+         "id": "c",
+         "text": "At alle kan ferdes fritt i naturen, med hensyn"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Right of public access to nature."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-29",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når er Norges nasjonaldag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "17. mai"
+        },
+        {
+         "id": "b",
+         "text": "1. mai"
+        },
+        {
+         "id": "c",
+         "text": "24. desember"
+        }
+       ],
+       "answer": "a",
+       "explanation": "17 May, Constitution Day."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-30",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilke to skriftlige former av norsk er offisielle?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Bokmål og dansk"
+        },
+        {
+         "id": "b",
+         "text": "Nynorsk og samisk"
+        },
+        {
+         "id": "c",
+         "text": "Bokmål og nynorsk"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Bokmål and nynorsk."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-31",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor deles Nobels fredspris ut?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I Stockholm"
+        },
+        {
+         "id": "b",
+         "text": "I Oslo"
+        },
+        {
+         "id": "c",
+         "text": "I Bergen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The Peace Prize is awarded in Oslo."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MA-32",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem er Norges konge i dag (2026)?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Harald V"
+        },
+        {
+         "id": "b",
+         "text": "Olav V"
+        },
+        {
+         "id": "c",
+         "text": "Haakon VII"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Harald V, king since 1991."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-01",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor ble Grunnloven skrevet i 1814?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I Bergen"
+        },
+        {
+         "id": "b",
+         "text": "I Trondheim"
+        },
+        {
+         "id": "c",
+         "text": "På Eidsvoll"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The constituent assembly met at Eidsvoll."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-02",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "I hvilke år stemte det norske folket nei til EU-medlemskap?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1905 og 1945"
+        },
+        {
+         "id": "b",
+         "text": "1972 og 1994"
+        },
+        {
+         "id": "c",
+         "text": "1814 og 1905"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Referendums in 1972 and 1994."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-03",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når ble Norge medlem av NATO?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I 1905"
+        },
+        {
+         "id": "b",
+         "text": "I 1994"
+        },
+        {
+         "id": "c",
+         "text": "I 1949"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Founding member in 1949."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-04",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken periode kalles vikingtiden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Omtrent 1500 til 1700"
+        },
+        {
+         "id": "b",
+         "text": "Omtrent 800 til 1050"
+        },
+        {
+         "id": "c",
+         "text": "Omtrent 1814 til 1905"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Roughly 800–1050."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-05",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem er Norges urfolk?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Samene"
+        },
+        {
+         "id": "b",
+         "text": "Kvenene"
+        },
+        {
+         "id": "c",
+         "text": "Vikingene"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The Sámi are Norway's indigenous people."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-06",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når ble Norge frigjort etter andre verdenskrig?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I mai 1940"
+        },
+        {
+         "id": "b",
+         "text": "I mai 1945"
+        },
+        {
+         "id": "c",
+         "text": "I juni 1905"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Liberation in May 1945."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-07",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er Statens pensjonsfond utland ofte kalt?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Folketrygden"
+        },
+        {
+         "id": "b",
+         "text": "Lånekassen"
+        },
+        {
+         "id": "c",
+         "text": "Oljefondet"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The 'oil fund'."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-08",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historie",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken maler laget det kjente bildet «Skrik»?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Henrik Ibsen"
+        },
+        {
+         "id": "b",
+         "text": "Edvard Grieg"
+        },
+        {
+         "id": "c",
+         "text": "Edvard Munch"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Edvard Munch."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-09",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er Norges hovedstad?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Oslo"
+        },
+        {
+         "id": "b",
+         "text": "Bergen"
+        },
+        {
+         "id": "c",
+         "text": "Trondheim"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Oslo."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-10",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva heter Norges lengste elv?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Numedalslågen"
+        },
+        {
+         "id": "b",
+         "text": "Tana"
+        },
+        {
+         "id": "c",
+         "text": "Glomma"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Glomma is the longest river."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-11",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken øygruppe i Arktis tilhører Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Færøyene"
+        },
+        {
+         "id": "b",
+         "text": "Svalbard"
+        },
+        {
+         "id": "c",
+         "text": "Grønland"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Svalbard."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-12",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva heter havet utenfor kysten av Vestlandet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nordsjøen"
+        },
+        {
+         "id": "b",
+         "text": "Østersjøen"
+        },
+        {
+         "id": "c",
+         "text": "Middelhavet"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The North Sea."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-13",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva slags statsform har Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Republikk med en folkevalgt president som statsoverhode"
+        },
+        {
+         "id": "b",
+         "text": "Konstitusjonelt monarki med parlamentarisme"
+        },
+        {
+         "id": "c",
+         "text": "Eneveldig monarki"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Constitutional monarchy, parliamentary system."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-14",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem har stemmerett ved stortingsvalg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Alle som har bodd i Norge i mer enn ett år"
+        },
+        {
+         "id": "b",
+         "text": "Alle over 16 år"
+        },
+        {
+         "id": "c",
+         "text": "Norske statsborgere som fyller 18 år senest i valgåret"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Citizens who turn 18 by the end of the election year."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-15",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Kan utenlandske statsborgere stemme ved kommunestyrevalg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nei, aldri"
+        },
+        {
+         "id": "b",
+         "text": "Ja, etter tre års lovlig opphold i Norge"
+        },
+        {
+         "id": "c",
+         "text": "Ja, fra første dag de er registrert bosatt i Norge"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Non-Nordic foreign citizens need three years' registered residence; citizens of other Nordic countries only need to be registered as resident."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-16",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken domstol er den høyeste i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Tingretten"
+        },
+        {
+         "id": "b",
+         "text": "Lagmannsretten"
+        },
+        {
+         "id": "c",
+         "text": "Høyesterett"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The Supreme Court."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-17",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva gjør Stortinget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vedtar lover og statsbudsjettet"
+        },
+        {
+         "id": "b",
+         "text": "Dømmer i straffesaker og sivile saker"
+        },
+        {
+         "id": "c",
+         "text": "Utnevner biskoper"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Legislative power and the budget."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-18",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem har ansvar for videregående skole?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Fylkeskommunen"
+        },
+        {
+         "id": "b",
+         "text": "Kommunen"
+        },
+        {
+         "id": "c",
+         "text": "Skolene selv"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Counties run upper secondary school."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-19",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva betyr ytringsfrihet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At man kan si hva som helst om hvem som helst uten konsekvenser"
+        },
+        {
+         "id": "b",
+         "text": "At bare journalister kan uttale seg"
+        },
+        {
+         "id": "c",
+         "text": "At alle kan si sin mening, innenfor lovens grenser"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Freedom of expression, with legal limits."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-20",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Har kvinner og menn like rettigheter i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja, det står i loven"
+        },
+        {
+         "id": "b",
+         "text": "Nei, menn har flere rettigheter"
+        },
+        {
+         "id": "c",
+         "text": "Bare i arbeidslivet"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Equality is protected by law."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-21",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Fra hvilken alder kan man straffes for lovbrudd i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "12 år"
+        },
+        {
+         "id": "b",
+         "text": "18 år"
+        },
+        {
+         "id": "c",
+         "text": "15 år"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Age of criminal responsibility is 15."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-22",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rettigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Er det lov å diskriminere noen på grunn av religion?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nei"
+        },
+        {
+         "id": "b",
+         "text": "Ja, i private bedrifter"
+        },
+        {
+         "id": "c",
+         "text": "Ja, hvis man er arbeidsgiver"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Discrimination is prohibited."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-23",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbeidsliv",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange uker lovfestet ferie har en voksen arbeidstaker?",
+       "options": [
+        {
+         "id": "a",
+         "text": "To uker"
+        },
+        {
+         "id": "b",
+         "text": "Fire uker og én dag"
+        },
+        {
+         "id": "c",
+         "text": "Seks uker for alle"
+        }
+       ],
+       "answer": "b",
+       "explanation": "25 working days (4 weeks + 1 day)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-24",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbeidsliv",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken lov regulerer blant annet arbeidstid og sikkerhet på jobb?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Barneloven"
+        },
+        {
+         "id": "b",
+         "text": "Ekteskapsloven"
+        },
+        {
+         "id": "c",
+         "text": "Arbeidsmiljøloven"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The Working Environment Act."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-25",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbeidsliv",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er dagpenger?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Lønn for overtid"
+        },
+        {
+         "id": "b",
+         "text": "Penger man får utbetalt i juni til ferien"
+        },
+        {
+         "id": "c",
+         "text": "Penger fra NAV når man har mistet jobben"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Unemployment benefit."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-26",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdagsliv",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Er barnehage obligatorisk i Norge?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nei, det er frivillig"
+        },
+        {
+         "id": "b",
+         "text": "Ja, fra ett år"
+        },
+        {
+         "id": "c",
+         "text": "Ja, for alle barn fra de er tre år"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Kindergarten is voluntary."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-27",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdagsliv",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor mange år varer grunnskolen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "10 år"
+        },
+        {
+         "id": "b",
+         "text": "9 år"
+        },
+        {
+         "id": "c",
+         "text": "12 år"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ten years (age 6–16)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-28",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hverdagsliv",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvor får familier med barn barnetrygd fra?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kommunen"
+        },
+        {
+         "id": "b",
+         "text": "NAV"
+        },
+        {
+         "id": "c",
+         "text": "Skatteetaten"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Child benefit from NAV."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-29",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilke farger har det norske flagget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Rødt og hvitt"
+        },
+        {
+         "id": "b",
+         "text": "Rødt, hvitt og blått"
+        },
+        {
+         "id": "c",
+         "text": "Blått og gult"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Red with a white-edged blue cross."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-30",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilken dag er arbeidernes dag og offentlig fridag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "17. mai"
+        },
+        {
+         "id": "b",
+         "text": "1. juni"
+        },
+        {
+         "id": "c",
+         "text": "1. mai"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1 May."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-31",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvilket språk er offisielt språk i Norge sammen med norsk?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Samisk"
+        },
+        {
+         "id": "b",
+         "text": "Engelsk"
+        },
+        {
+         "id": "c",
+         "text": "Svensk"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Sámi is an official language alongside Norwegian."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-SB-MB-32",
+    "exam": "STATSBORGERPROVEN",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva skjedde med Den norske kirke i 2017?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den ble statskirke og en del av regjeringen"
+        },
+        {
+         "id": "b",
+         "text": "Den ble et selvstendig trossamfunn, skilt fra staten"
+        },
+        {
+         "id": "c",
+         "text": "Den ble nedlagt"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Separated from the state in 2017."
+      }
+     ]
+    }
+   }
+  ],
+  "NORSKPROVE_B1B2": [
+   {
+    "title": "NO-LE-MA-01",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Leseforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er hovedformålet med teksten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å informere om dugnad og andre praktiske ting i borettslaget."
+        },
+        {
+         "id": "b",
+         "text": "Å invitere til en fest for beboerne."
+        },
+        {
+         "id": "c",
+         "text": "Å fortelle om nye regler for parkering og sykler i borettslaget."
+        },
+        {
+         "id": "d",
+         "text": "Å klage på beboere som ikke rydder."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Dugnad + container + bike rule."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva skal beboerne IKKE gjøre på dugnaden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Rake løv."
+        },
+        {
+         "id": "b",
+         "text": "Vaske vinduer."
+        },
+        {
+         "id": "c",
+         "text": "Male benker."
+        },
+        {
+         "id": "d",
+         "text": "Klippe plenen."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Mowing is offered as an alternative task later."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva kan du gjøre hvis du ikke kan komme på dugnaden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Betale en bot til styret."
+        },
+        {
+         "id": "b",
+         "text": "Si fra til styret innen 20. april og ta et annet oppdrag."
+        },
+        {
+         "id": "c",
+         "text": "Sende en annen beboer i ditt sted uten å si fra til styret på forhånd."
+        },
+        {
+         "id": "d",
+         "text": "Ingenting, det er frivillig."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Notify by 20 April and do another job."
+      },
+      {
+       "id": "q4",
+       "stem": "Hva kan du kaste i containeren?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Gamle møbler."
+        },
+        {
+         "id": "b",
+         "text": "Maling."
+        },
+        {
+         "id": "c",
+         "text": "Elektriske artikler."
+        },
+        {
+         "id": "d",
+         "text": "Farlig avfall."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Furniture yes; paint/electrical/hazardous to the recycling station."
+      },
+      {
+       "id": "q5",
+       "stem": "Hva skjer med sykler uten navn etter 1. mai?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De blir fjernet."
+        },
+        {
+         "id": "b",
+         "text": "De blir solgt."
+        },
+        {
+         "id": "c",
+         "text": "Eieren får en bot."
+        },
+        {
+         "id": "d",
+         "text": "De blir flyttet til parkeringsplassen."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Removed."
+      },
+      {
+       "id": "q6",
+       "stem": "Hvem har skrevet teksten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kommunen."
+        },
+        {
+         "id": "b",
+         "text": "En nabo."
+        },
+        {
+         "id": "c",
+         "text": "Renovasjonsselskapet i kommunen."
+        },
+        {
+         "id": "d",
+         "text": "Styret i borettslaget."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Signed by the board."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Informasjon fra borettslaget",
+       "body": "Til alle beboere i Solsiden borettslag\n\nDugnad lørdag 26. april kl. 10–14\nVåren er her, og det er tid for den årlige dugnaden. Vi skal rake løv, vaske vinduene i oppgangene og male benkene på lekeplassen. Styret sørger for kaffe, saft og pizza til lunsj.\n\nAlle husstander bør stille med minst én person. Hvis du ikke kan komme, kan du gi beskjed til styret innen 20. april. Da kan du heller ta et annet oppdrag senere i mai, for eksempel å klippe plenen.\n\nContainere\nFra fredag 25. april til mandag 28. april står det en container ved parkeringsplassen. Her kan du kaste møbler og annet stort avfall. Elektriske artikler, maling og farlig avfall må du levere til gjenvinningsstasjonen selv.\n\nNy regel om sykler\nSykler som står i sykkelboden uten navnelapp etter 1. mai, blir fjernet. Merk sykkelen din med navn og leilighetsnummer.\n\nMed vennlig hilsen\nStyret"
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-LE-MA-02",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Leseforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva slags stilling er det snakk om?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En midlertidig fulltidsstilling."
+        },
+        {
+         "id": "b",
+         "text": "En sommerjobb."
+        },
+        {
+         "id": "c",
+         "text": "En fast deltidsstilling."
+        },
+        {
+         "id": "d",
+         "text": "En lederstilling."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Fast stilling 80 %."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvilket krav stilles til søkere med annet morsmål?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De må dokumentere norsk på minst B1-nivå."
+        },
+        {
+         "id": "b",
+         "text": "De må ha bodd i Norge i fem år."
+        },
+        {
+         "id": "c",
+         "text": "De må ha erfaring med demens."
+        },
+        {
+         "id": "d",
+         "text": "De må ta et norskkurs på arbeidsplassen etter ansettelse."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Documented B1."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva sier annonsen om erfaring med demens?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Det er et krav."
+        },
+        {
+         "id": "b",
+         "text": "Det er ikke relevant for denne stillingen."
+        },
+        {
+         "id": "c",
+         "text": "Det gir høyere lønn."
+        },
+        {
+         "id": "d",
+         "text": "Det er en fordel, men ikke nødvendig."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Advantage, not requirement."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvor ofte må man jobbe i helgene?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hver tredje helg."
+        },
+        {
+         "id": "b",
+         "text": "Hver andre helg."
+        },
+        {
+         "id": "c",
+         "text": "Aldri."
+        },
+        {
+         "id": "d",
+         "text": "Hver helg."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Every third weekend."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvordan søker man på stillingen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ved å ringe avdelingslederen."
+        },
+        {
+         "id": "b",
+         "text": "Ved å møte opp på sykehjemmet med CV og attester."
+        },
+        {
+         "id": "c",
+         "text": "Med brev i posten."
+        },
+        {
+         "id": "d",
+         "text": "Elektronisk via kommunens nettside."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Electronic application."
+      },
+      {
+       "id": "q6",
+       "stem": "Hva kan Kjersti Lunde hjelpe med?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å skrive søknaden."
+        },
+        {
+         "id": "b",
+         "text": "Å svare på spørsmål om stillingen."
+        },
+        {
+         "id": "c",
+         "text": "Å gi autorisasjon."
+        },
+        {
+         "id": "d",
+         "text": "Å godkjenne dokumentasjonen av norskprøven."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Questions go to her."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Stillingsannonse: helsefagarbeider",
+       "body": "Helsefagarbeider – fast stilling 80 %\nNordby sykehjem\n\nNordby sykehjem har 48 plasser fordelt på tre avdelinger, blant annet en skjermet enhet for personer med demens. Vi søker en engasjert helsefagarbeider til fast stilling i 80 prosent.\n\nArbeidsoppgaver\n– Stell og pleie av beboerne\n– Dokumentasjon i elektronisk journal\n– Samarbeid med pårørende\n\nKvalifikasjoner\n– Fagbrev som helsefagarbeider og norsk autorisasjon\n– Gode norskkunnskaper, muntlig og skriftlig. Søkere med annet morsmål må dokumentere norsk på minst nivå B1.\n– Erfaring med demensomsorg er en fordel, men ikke et krav\n\nVi tilbyr\n– Turnus med arbeid hver tredje helg\n– Lønn etter tariff\n– Gode muligheter for videreutdanning, blant annet innen demens\n\nSøknadsfrist: 15. mars. Søknad sendes elektronisk via kommunens nettside. Spørsmål kan rettes til avdelingsleder Kjersti Lunde."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-LE-MA-03",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Leseforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er temaet for teksten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nye mobiltelefoner."
+        },
+        {
+         "id": "b",
+         "text": "Søvnproblemer hos voksne."
+        },
+        {
+         "id": "c",
+         "text": "Barn og unges skjermbruk."
+        },
+        {
+         "id": "d",
+         "text": "Sosiale medier i arbeidslivet."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Screen use among young people."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva mener noen forskere om bekymringen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At den er for liten."
+        },
+        {
+         "id": "b",
+         "text": "At den er overdrevet."
+        },
+        {
+         "id": "c",
+         "text": "At den bare gjelder små barn."
+        },
+        {
+         "id": "d",
+         "text": "At den er riktig, men for sen."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Some think the worry is exaggerated."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvorfor er noen forskere skeptiske?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Unge lærer ingenting nyttig på skjermen, verken på skolen eller hjemme."
+        },
+        {
+         "id": "b",
+         "text": "Mobilene er for dyre."
+        },
+        {
+         "id": "c",
+         "text": "Skjermbruk om kvelden kan gi dårligere søvn."
+        },
+        {
+         "id": "d",
+         "text": "Skjermene skader øynene."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Evening screen time affects sleep."
+      },
+      {
+       "id": "q4",
+       "stem": "Hva forteller lærerne om mobilforbud?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Elevene har fått dårligere karakterer."
+        },
+        {
+         "id": "b",
+         "text": "Elevene har blitt mer ensomme."
+        },
+        {
+         "id": "c",
+         "text": "Det har blitt roligere i klasserommet."
+        },
+        {
+         "id": "d",
+         "text": "Foreldrene har blitt mer fornøyde."
+        }
+       ],
+       "answer": "c",
+       "explanation": "More calm."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvorfor er noen foreldre negative til mobilforbud?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De vil kunne kontakte barna hele dagen."
+        },
+        {
+         "id": "b",
+         "text": "De mener at mobilen er nødvendig i undervisningen."
+        },
+        {
+         "id": "c",
+         "text": "De vil spare penger."
+        },
+        {
+         "id": "d",
+         "text": "De synes elevene snakker for mye."
+        }
+       ],
+       "answer": "a",
+       "explanation": "They want to reach their children."
+      },
+      {
+       "id": "q6",
+       "stem": "Hva er ekspertene enige om?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Det viktigste er hva skjermtiden går ut over."
+        },
+        {
+         "id": "b",
+         "text": "Barn bør ikke ha egen mobiltelefon før de har fylt 15 år."
+        },
+        {
+         "id": "c",
+         "text": "Skjermbruk er alltid skadelig."
+        },
+        {
+         "id": "d",
+         "text": "Antall timer er det viktigste."
+        }
+       ],
+       "answer": "a",
+       "explanation": "What screen time displaces matters most."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Når skjermen tar over",
+       "body": "Når skjermen tar over\n\nNorske barn og unge bruker stadig mer tid foran skjermer. Ifølge flere undersøkelser bruker mange tenåringer flere timer om dagen på mobilen, særlig på sosiale medier og videoer. Mange foreldre er bekymret, men det er ikke alltid lett å vite hva man skal gjøre.\n\nNoen forskere mener at bekymringen er overdrevet. De peker på at unge også bruker skjermen til å holde kontakt med venner, lære nye ting og være kreative. Andre forskere er mer skeptiske. De viser til at mye skjermbruk om kvelden kan gå ut over søvnen, og at søvnmangel igjen påvirker konsentrasjon og humør.\n\nFlere skoler har de siste årene innført mobilforbud i skoletiden. Lærerne forteller om mer ro i klasserommet og at elevene snakker mer med hverandre i friminuttene. Ikke alle er like begeistret: Noen elever sier at de føler seg mindre trygge uten mobilen, og noen foreldre vil kunne nå barna sine hele dagen.\n\nEksperter er likevel enige om én ting: Det viktigste er ikke antall timer, men hva skjermtiden går ut over. Hvis barna sover godt, er fysisk aktive og har gode venner, er det kanskje ikke så farlig om de også ser en del på mobilen."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-LE-MA-04",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Leseforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvorfor er nedleggelsen et stort problem for de eldre?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De liker ikke kjøpesenteret."
+        },
+        {
+         "id": "b",
+         "text": "Mange av dem har ikke bil."
+        },
+        {
+         "id": "c",
+         "text": "De har ikke råd til å handle."
+        },
+        {
+         "id": "d",
+         "text": "De bor langt fra grendehuset."
+        }
+       ],
+       "answer": "b",
+       "explanation": "No car."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvorfor ble butikken lagt ned, ifølge kjeden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den hadde for få ansatte."
+        },
+        {
+         "id": "b",
+         "text": "Den lønte seg ikke."
+        },
+        {
+         "id": "c",
+         "text": "Lokalet var for gammelt."
+        },
+        {
+         "id": "d",
+         "text": "Kommunen ville bruke tomten."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Not profitable."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva mener skribenten med spørsmålet «Hvorfor handlet vi ikke mer der mens vi hadde den?»",
+       "options": [
+        {
+         "id": "a",
+         "text": "At kjeden burde ha senket prisene for å holde på kundene."
+        },
+        {
+         "id": "b",
+         "text": "At butikken hadde for lite varer."
+        },
+        {
+         "id": "c",
+         "text": "At innbyggerne selv har noe av skylden."
+        },
+        {
+         "id": "d",
+         "text": "At kommunen burde ha hjulpet."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Self-criticism."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvordan skal den nye butikken drives?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Av den samme kjeden som drev den gamle butikken i bygda."
+        },
+        {
+         "id": "b",
+         "text": "Av en ansatt i halv stilling og frivillige."
+        },
+        {
+         "id": "c",
+         "text": "Av kommunen."
+        },
+        {
+         "id": "d",
+         "text": "Av skribenten alene."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Half-time employee + volunteers."
+      },
+      {
+       "id": "q5",
+       "stem": "Hva sier skribenten om prisene i den nye butikken?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den blir billigere enn kjøpesenteret."
+        },
+        {
+         "id": "b",
+         "text": "Den blir ikke den billigste."
+        },
+        {
+         "id": "c",
+         "text": "Den blir gratis for eldre."
+        },
+        {
+         "id": "d",
+         "text": "Den blir like billig som før."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Not the cheapest."
+      },
+      {
+       "id": "q6",
+       "stem": "Hva er formålet med innlegget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å få folk til å støtte den nye butikken."
+        },
+        {
+         "id": "b",
+         "text": "Å klage på kjeden."
+        },
+        {
+         "id": "c",
+         "text": "Å selge andeler i det nye kjøpesenteret i byen."
+        },
+        {
+         "id": "d",
+         "text": "Å be kommunen om penger."
+        }
+       ],
+       "answer": "a",
+       "explanation": "A call to support."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Leserinnlegg: Gi oss tilbake nærbutikken",
+       "body": "Gi oss tilbake nærbutikken\n\nI fjor ble den siste matbutikken i bygda vår lagt ned. Nå må vi kjøre tjue minutter for å handle melk og brød. For de fleste er det et irritasjonsmoment. For de eldre som ikke kjører bil, er det et stort problem.\n\nKjeden som drev butikken, sier at den ikke lønte seg. Det forstår jeg. Men da må vi spørre oss selv: Hvorfor handlet vi ikke mer der mens vi hadde den? Mange av oss kjørte til kjøpesenteret i byen fordi det var litt billigere, og så glemte vi at nærbutikken også var et møtested.\n\nNå har noen av oss startet et samvirkelag for å åpne en ny, liten butikk. Planen er at bygdas innbyggere kjøper andeler, og at butikken drives av en ansatt i halv stilling og frivillige. Den vil ikke bli den billigste, men den vil være vår.\n\nJeg oppfordrer alle til å komme på informasjonsmøtet i grendehuset neste torsdag. Hvis vi ikke støtter dette nå, kan vi ikke klage etterpå.\n\nIngrid Haugen, Nordbygda"
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-LE-MA-05",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Leseforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem har rett til barnehageplass fra august?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Alle barn som bor i kommunen, uansett når de søker."
+        },
+        {
+         "id": "b",
+         "text": "Bare barn over tre år."
+        },
+        {
+         "id": "c",
+         "text": "Barn som fyller ett år innen utgangen av november og har søkt innen fristen."
+        },
+        {
+         "id": "d",
+         "text": "Bare barn med søsken i barnehagen."
+        }
+       ],
+       "answer": "c",
+       "explanation": "The legal right condition."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvor mange barnehager kan du sette opp i søknaden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Bare én."
+        },
+        {
+         "id": "b",
+         "text": "Inntil tre."
+        },
+        {
+         "id": "c",
+         "text": "Så mange du vil."
+        },
+        {
+         "id": "d",
+         "text": "Inntil fem."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Up to five."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva skjer hvis du ikke svarer på tilbudet innen to uker?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Du får en ny frist."
+        },
+        {
+         "id": "b",
+         "text": "Du mister plassen."
+        },
+        {
+         "id": "c",
+         "text": "Du får automatisk plass i en annen barnehage."
+        },
+        {
+         "id": "d",
+         "text": "Du må betale en bot."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Lose the place."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvem kan søke om redusert pris?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Alle familier med to barn."
+        },
+        {
+         "id": "b",
+         "text": "Familier som bor langt fra barnehagen."
+        },
+        {
+         "id": "c",
+         "text": "Familier som søker etter fristen."
+        },
+        {
+         "id": "d",
+         "text": "Familier med lav inntekt."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Low income."
+      },
+      {
+       "id": "q5",
+       "stem": "Hva betyr «søskenmoderasjon gis automatisk»?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Søsken må gå i samme barnehage."
+        },
+        {
+         "id": "b",
+         "text": "Søsken får plass før andre barn."
+        },
+        {
+         "id": "c",
+         "text": "Familien må søke om rabatt for hvert barn hvert år på nytt."
+        },
+        {
+         "id": "d",
+         "text": "Familien får rabatt for søsken uten å søke om det."
+        }
+       ],
+       "answer": "d",
+       "explanation": "Automatic sibling discount."
+      },
+      {
+       "id": "q6",
+       "stem": "Hva skjer med en søknad som kommer etter 1. mars?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den blir avvist."
+        },
+        {
+         "id": "b",
+         "text": "Den blir behandlet først."
+        },
+        {
+         "id": "c",
+         "text": "Den behandles, men barnet har ikke rett til plass før neste hovedopptak."
+        },
+        {
+         "id": "d",
+         "text": "Den gir plass i barnehagen fra januar året etter."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Processed, no legal right."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Fra kommunens nettside: Søknad om barnehageplass",
+       "body": "Søknad om barnehageplass\n\nAlle barn som fyller ett år innen utgangen av november, har rett til plass i barnehage fra august samme år, hvis det søkes innen søknadsfristen for hovedopptaket. Søknadsfristen i vår kommune er 1. mars.\n\nDu søker elektronisk på kommunens nettside. Du kan sette opp inntil fem barnehager i prioritert rekkefølge, både kommunale og private. Vi anbefaler å søke på mer enn én barnehage.\n\nSvar på søknaden sendes i løpet av april. Du må svare på tilbudet innen to uker. Hvis du ikke svarer, mister du plassen.\n\nDet er en maksimalpris for en heltidsplass, og familier med lav inntekt kan søke om redusert pris og gratis kjernetid. Søskenmoderasjon gis automatisk.\n\nSøker du etter fristen, behandles søknaden fortløpende, men du har ikke rett til plass før neste hovedopptak."
+      }
+     ]
+    }
+   },
+   {
+    "title": "NO-LY-MA-01",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvorfor ringer mannen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Han trenger en sykemelding."
+        },
+        {
+         "id": "b",
+         "text": "Han vil bytte fastlege."
+        },
+        {
+         "id": "c",
+         "text": "Han vil avbestille en time."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Needs a sick note after three self-certified days."
+      },
+      {
+       "id": "q2",
+       "stem": "Når skal han til legen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Torsdag klokka tre om ettermiddagen."
+        },
+        {
+         "id": "b",
+         "text": "I morgen klokka halv ni."
+        },
+        {
+         "id": "c",
+         "text": "I dag klokka tre."
+        }
+       ],
+       "answer": "b",
+       "explanation": "He takes tomorrow 8:30."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva skal han gjøre hvis han ikke klarer å jobbe?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ringe arbeidsgiveren."
+        },
+        {
+         "id": "b",
+         "text": "Ringe legekontoret igjen."
+        },
+        {
+         "id": "c",
+         "text": "Sende en e-post til NAV."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Call his employer."
+      }
+     ],
+     "audioScript": "Kvinne: Legekontoret, du snakker med Hanne.\nMann: Hei, jeg heter Ali Rezai. Jeg har vondt i ryggen og trenger en sykemelding. Jeg har allerede brukt tre egenmeldingsdager.\nKvinne: Da må du komme inn til legen. Vi har en time i morgen klokka halv ni, eller torsdag klokka tre.\nMann: Jeg tar den i morgen. Kan jeg jobbe i mellomtiden?\nKvinne: Det må du avgjøre selv, men hvis du ikke klarer det, ringer du arbeidsgiveren din og forteller at du kommer til legen i morgen.",
+     "speakers": [
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      },
+      {
+       "role": "Mann",
+       "voice": "male"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-02",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Når skal den nye skolen etter planen være ferdig?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I juni."
+        },
+        {
+         "id": "b",
+         "text": "I august."
+        },
+        {
+         "id": "c",
+         "text": "Om to år."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Two years."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva skjer med Skoleveien?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den blir stengt for all trafikk hele dagen."
+        },
+        {
+         "id": "b",
+         "text": "Den blir stengt for biler om morgenen."
+        },
+        {
+         "id": "c",
+         "text": "Den blir bredere."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Closed 7–9."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva gjør de for trafikksikkerheten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "De senker fartsgrensen."
+        },
+        {
+         "id": "b",
+         "text": "De setter opp et høyt gjerde rundt skolen."
+        },
+        {
+         "id": "c",
+         "text": "De lager gangfelt med skolepatrulje."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Crossing with school patrol."
+      }
+     ],
+     "audioScript": "Mann: Velkommen til kveldens informasjonsmøte om den nye skolen. Byggingen starter i juni og skal etter planen være ferdig om to år. I byggeperioden vil Skoleveien være stengt for biltrafikk mellom klokka sju og ni om morgenen. Elevene i den gamle skolen flytter til midlertidige lokaler i idrettshallen fra august. Vi vet at mange er bekymret for trafikksikkerheten, og derfor blir det gangfelt med skolepatrulje ved krysset.",
+     "speakers": [
+      {
+       "role": "Mann",
+       "voice": "male"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-03",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvorfor slutter Marte?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hun fikk ikke fast stilling på arbeidsplassen."
+        },
+        {
+         "id": "b",
+         "text": "Hun vil flytte til kjæresten i Bergen."
+        },
+        {
+         "id": "c",
+         "text": "Hun skal begynne å studere."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Partner studies in Bergen."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva foreslår mannen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En avskjedsfest."
+        },
+        {
+         "id": "b",
+         "text": "At de skal besøke Marte."
+        },
+        {
+         "id": "c",
+         "text": "At de skal skrive et kort."
+        }
+       ],
+       "answer": "a",
+       "explanation": "A farewell party."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva skal kvinnen gjøre?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kjøpe en gave til Marte fra alle."
+        },
+        {
+         "id": "b",
+         "text": "Ringe Marte."
+        },
+        {
+         "id": "c",
+         "text": "Spørre sjefen om møterommet."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Ask the boss."
+      }
+     ],
+     "audioScript": "Kvinne: Har du hørt at Marte skal slutte?\nMann: Nei! Hun som nettopp ble fast ansatt?\nKvinne: Ja. Hun har fått jobb i Bergen. Kjæresten hennes har begynt å studere der, så de vil bo sammen.\nMann: Det skjønner jeg. Men det blir tomt uten henne. Skal vi lage en liten avskjedsfest?\nKvinne: God idé. Jeg kan spørre sjefen om vi kan bruke møterommet på fredag.",
+     "speakers": [
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      },
+      {
+       "role": "Mann",
+       "voice": "male"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-04",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvorfor har strømprisene steget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Mye regn og flom."
+        },
+        {
+         "id": "b",
+         "text": "Lite vind i Europa og kaldt vær."
+        },
+        {
+         "id": "c",
+         "text": "Streik i flere av de store kraftselskapene."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Little wind, cold weather."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva tror ekspertene?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At prisene vil fortsette å stige hele vinteren."
+        },
+        {
+         "id": "b",
+         "text": "At prisene går ned når det blir mildere."
+        },
+        {
+         "id": "c",
+         "text": "At prisene vil være de samme."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Prices will fall when milder."
+      },
+      {
+       "id": "q3",
+       "stem": "Når er strømmen dyrest?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Tidlig om morgenen og om ettermiddagen/kvelden."
+        },
+        {
+         "id": "b",
+         "text": "Midt på dagen, mellom klokka elleve og to."
+        },
+        {
+         "id": "c",
+         "text": "Om natta."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Morning and 17–20."
+      }
+     ],
+     "audioScript": "Kvinne: Her er nyhetene. Strømprisene i Sør-Norge har steget kraftig den siste uka. Årsaken er lite vind i Europa og kaldt vær. Eksperter tror prisene vil gå ned igjen når det blir mildere, men de råder folk til å bruke mindre strøm i de dyreste timene, som er tidlig om morgenen og mellom klokka fem og åtte om kvelden.",
+     "speakers": [
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-05",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er inkludert i husleia?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ikke strøm."
+        },
+        {
+         "id": "b",
+         "text": "Strøm og internett."
+        },
+        {
+         "id": "c",
+         "text": "Strøm, men ikke internett."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Electricity extra."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva sier kvinnen om husdyr?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ingen husdyr er lov i leiligheten."
+        },
+        {
+         "id": "b",
+         "text": "Katt er greit, men ikke hund."
+        },
+        {
+         "id": "c",
+         "text": "Alle husdyr er lov."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cat yes, dog no."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvor stort er depositumet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "To måneders husleie."
+        },
+        {
+         "id": "b",
+         "text": "Tre måneders husleie."
+        },
+        {
+         "id": "c",
+         "text": "Tretten tusen kroner."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Three months."
+      }
+     ],
+     "audioScript": "Mann: Hei, jeg ringer om annonsen for leiligheten i Sagveien. Er den fortsatt ledig?\nKvinne: Ja, den er det. Det er en treroms på sekstifem kvadratmeter. Husleia er tretten tusen i måneden, og strøm kommer i tillegg.\nMann: Er det lov å ha husdyr? Vi har en liten katt.\nKvinne: Det går fint med en katt, men ikke hund. Depositumet er tre måneders husleie.\nMann: Kan vi komme og se på den i helgen?\nKvinne: Jeg har visning søndag klokka tolv.",
+     "speakers": [
+      {
+       "role": "Mann",
+       "voice": "male"
+      },
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-06",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er en dugnad, ifølge foredraget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En godt betalt jobb for ungdom i helgene."
+        },
+        {
+         "id": "b",
+         "text": "En fest for naboene."
+        },
+        {
+         "id": "c",
+         "text": "Felles arbeid uten betaling for fellesskapet."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Unpaid communal work."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva viser forskning om dugnad?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den er også en måte å bli kjent med naboene på."
+        },
+        {
+         "id": "b",
+         "text": "Den er mindre vanlig enn før."
+        },
+        {
+         "id": "c",
+         "text": "Den er bare for barnefamilier i borettslag."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Social function."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvorfor kan dugnad være nyttig for nyankomne?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den kan hjelpe dem inn i lokalsamfunnet."
+        },
+        {
+         "id": "b",
+         "text": "De kan tjene penger."
+        },
+        {
+         "id": "c",
+         "text": "De kan lære et nytt yrke på kort tid."
+        }
+       ],
+       "answer": "a",
+       "explanation": "A way into the community."
+      }
+     ],
+     "audioScript": "Kvinne: I dag skal vi snakke om dugnad, et ord mange nordmenn mener er typisk norsk. En dugnad er når folk jobber sammen uten betaling for å gjøre noe for fellesskapet, for eksempel rydde i borettslaget eller selge kaker for å skaffe penger til skolekorpset. Forskning viser at dugnad ikke bare handler om arbeidet. Det er like mye en måte å bli kjent med naboene på. For nyankomne kan dugnad derfor være en god inngang til lokalsamfunnet, selv om det kan virke rart at man forventes å jobbe gratis.",
+     "speakers": [
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-07",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er mannens problem?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Han har ingen bil."
+        },
+        {
+         "id": "b",
+         "text": "Førerkort er dyrt."
+        },
+        {
+         "id": "c",
+         "text": "Han har strøket på prøven."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cost."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva er kvinnens råd?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å ta færre teoritimer."
+        },
+        {
+         "id": "b",
+         "text": "Å kjøpe en billig bruktbil å øve på."
+        },
+        {
+         "id": "c",
+         "text": "Å øvelseskjøre med en han kjenner."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Practice driving privately."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvorfor kan broren være med på øvelseskjøring?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Han er kjørelærer."
+        },
+        {
+         "id": "b",
+         "text": "Han har en egen bil med dobbelt bremsepedal."
+        },
+        {
+         "id": "c",
+         "text": "Han er over 25 år og har hatt førerkort lenge."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Age and experience requirements."
+      }
+     ],
+     "audioScript": "Mann: Jeg har tenkt å ta førerkort, men det er så dyrt.\nKvinne: Ja, det koster gjerne flere titusen kroner. Men du kan spare mye på å øvelseskjøre med en du kjenner, så du trenger færre timer på trafikkskolen.\nMann: Det kan jeg gjøre med broren min, han har hatt lappen i mange år.\nKvinne: Husk at han må være over tjuefem år og ha hatt førerkort i minst fem år.\nMann: Han er trettito, så det går bra.",
+     "speakers": [
+      {
+       "role": "Mann",
+       "voice": "male"
+      },
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-08",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva er årsaken til forsinkelsene?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Snø på sporet."
+        },
+        {
+         "id": "b",
+         "text": "Signalfeil."
+        },
+        {
+         "id": "c",
+         "text": "Streik."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Signal failure."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvor går flytoget fra?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Plassen utenfor stasjonen."
+        },
+        {
+         "id": "b",
+         "text": "Spor én."
+        },
+        {
+         "id": "c",
+         "text": "Spor tre."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Track three."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva anbefales for reisende til Oslo sentrum?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å ta buss for tog."
+        },
+        {
+         "id": "b",
+         "text": "Å vente på neste tog."
+        },
+        {
+         "id": "c",
+         "text": "Å ta flytoget."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Replacement bus."
+      }
+     ],
+     "audioScript": "Kvinne: Kjære passasjerer, på grunn av signalfeil ved Lillestrøm er det forsinkelser på alle tog mot Oslo. Toget til Oslo lufthavn går i stedet fra spor tre om ti minutter. Reisende til Oslo sentrum anbefales å ta buss for tog, som går fra plassen utenfor stasjonen. Vi beklager ulempene.",
+     "speakers": [
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-09",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hva synes tolken er vanskeligst?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å finne de riktige ordene."
+        },
+        {
+         "id": "b",
+         "text": "Å være nøytral."
+        },
+        {
+         "id": "c",
+         "text": "Å møte opp i tide."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Staying neutral."
+      },
+      {
+       "id": "q2",
+       "stem": "Hva skal en tolk IKKE gjøre?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Gi råd eller ta parti."
+        },
+        {
+         "id": "b",
+         "text": "Oversette alt som blir sagt."
+        },
+        {
+         "id": "c",
+         "text": "Overholde taushetsplikten."
+        }
+       ],
+       "answer": "a",
+       "explanation": "No advice, no sides."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvordan bearbeider hun følelsene sine?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ved å snakke med familien sin om sakene hun har tolket."
+        },
+        {
+         "id": "b",
+         "text": "Ved å skrive dagbok om klientene."
+        },
+        {
+         "id": "c",
+         "text": "I en kollegagruppe, uten å fortelle om personene."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Peer group, confidentiality kept."
+      }
+     ],
+     "audioScript": "Mann: Du har jobbet som tolk i femten år. Hva er det vanskeligste med jobben?\nKvinne: Det vanskeligste er å holde seg nøytral. Når jeg tolker hos lege eller i barnevernet, merker jeg ofte at folk har det vondt. Men jeg skal bare oversette, ikke gi råd eller ta parti.\nMann: Hva gjør du med de vonde følelsene etterpå?\nKvinne: Vi tolker har taushetsplikt, så jeg kan ikke fortelle om sakene. Men jeg har en kollegagruppe der vi snakker om hvordan vi har det, uten å si noe om personene.",
+     "speakers": [
+      {
+       "role": "Mann",
+       "voice": "male"
+      },
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-LY-MA-10",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lytteforståelse",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvem jobber oftest deltid, ifølge innslaget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Studenter."
+        },
+        {
+         "id": "b",
+         "text": "Pensjonister som vil jobbe litt."
+        },
+        {
+         "id": "c",
+         "text": "Småbarnsforeldre."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Parents of small children."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvilken ulempe tenker mange ikke over?",
+       "options": [
+        {
+         "id": "a",
+         "text": "At pensjonen kan bli lavere."
+        },
+        {
+         "id": "b",
+         "text": "At de får mindre ferie enn de som jobber fullt."
+        },
+        {
+         "id": "c",
+         "text": "At de mister jobben."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Lower pension."
+      },
+      {
+       "id": "q3",
+       "stem": "Hva råder økonomene folk til?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Å aldri jobbe deltid."
+        },
+        {
+         "id": "b",
+         "text": "Å jobbe deltid hele livet for å få mer fritid."
+        },
+        {
+         "id": "c",
+         "text": "Å sjekke hvordan deltid påvirker pensjonen."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Check pension effect first."
+      }
+     ],
+     "audioScript": "Kvinne: Undersøkelser viser at stadig flere nordmenn velger å jobbe deltid i perioder, særlig småbarnsforeldre. Fordelen er mer tid med familien. Ulempen er lavere lønn og ofte lavere pensjon senere i livet, noe mange ikke tenker over. Flere økonomer mener derfor at deltid bør være et bevisst valg, og at man bør sjekke hvordan det påvirker pensjonen, før man bestemmer seg.",
+     "speakers": [
+      {
+       "role": "Kvinne",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "NO-SK-MA-01",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Skriftlig framstilling",
+    "mockForm": "A",
+    "payload": {
+     "task": "Du kan ikke komme på foreldremøtet på skolen neste uke. Skriv en e-post til kontaktlæreren (60–90 ord). Forklar hvorfor, spør om noe du lurer på angående barnet ditt, og foreslå en annen måte å snakke sammen på.",
+     "kind": "melding",
+     "modelAnswer": {
+      "text": "Hei Kari,\n\nJeg skriver fordi jeg dessverre ikke kan komme på foreldremøtet på torsdag. Jeg jobber skift den kvelden og fikk ikke byttet vakt.\n\nJeg lurer på hvordan det går med Amir i matematikk. Han sier at han synes brøk er vanskelig, og jeg vet ikke helt hvordan jeg kan hjelpe ham hjemme.\n\nKan vi kanskje snakke sammen på telefon en ettermiddag neste uke? Jeg er ledig etter klokka fire alle dager unntatt torsdag.\n\nVennlig hilsen\nLeila Ahmadi",
+      "markingPoints": [
+       "reason for absence",
+       "a question about the child",
+       "alternative proposal",
+       "greeting and closing",
+       "60–90 words"
+      ]
+     },
+     "wordRange": [
+      60,
+      90
+     ]
+    }
+   },
+   {
+    "title": "NO-SK-MA-02",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Skriftlig framstilling",
+    "mockForm": "A",
+    "payload": {
+     "task": "Skriv et innlegg til en nettavis (120–180 ord) om temaet: «Bør butikkene ha søndagsåpent?» Gi din mening og minst to argumenter.",
+     "kind": "tekst",
+     "modelAnswer": {
+      "text": "Bør butikkene ha søndagsåpent?\n\nI dag er de fleste butikker i Norge stengt på søndager. Noen mener at de burde være åpne, slik at det blir lettere for folk som jobber mye i uka å handle. Jeg forstår det argumentet, men jeg mener likevel at søndag bør være en fridag.\n\nFor det første trenger de som jobber i butikk også en fast fridag, gjerne samtidig med familien og vennene sine. Hvis butikkene åpner, blir mange av dem nødt til å jobbe i helgene.\n\nFor det andre er det fint at samfunnet har én dag i uka da det er roligere. Folk går tur, besøker hverandre eller hviler. Det tror jeg er bra både for helsa og for fellesskapet.\n\nDessuten finnes det allerede små butikker og bensinstasjoner som er åpne hvis man trenger noe akutt. Derfor mener jeg at dagens ordning fungerer godt.",
+      "markingPoints": [
+       "clear opinion",
+       "at least two arguments",
+       "counter-argument acknowledged",
+       "structure: intro–body–conclusion",
+       "120–180 words"
+      ]
+     },
+     "wordRange": [
+      120,
+      180
+     ]
+    }
+   },
+   {
+    "title": "NO-SK-MA-03",
+    "exam": "NORSKPROVE_B1B2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Skriftlig framstilling",
+    "mockForm": "A",
+    "payload": {
+     "task": "Skriv en tekst (120–180 ord) der du beskriver en person som har betydd mye for deg, og forklar hvorfor.",
+     "kind": "tekst",
+     "modelAnswer": {
+      "text": "Bestemoren min har betydd mer for meg enn noen annen. Da jeg var liten, bodde vi i samme hus, og hun passet på meg mens foreldrene mine var på jobb.\n\nHun kunne ikke lese selv, men hun kunne utrolig mange historier, og hver kveld fortalte hun meg en ny. Det var nok derfor jeg tidlig ble glad i språk og fortellinger.\n\nBestemor lærte meg også at man må være tålmodig. Når jeg ble sint eller lei meg, sa hun alltid: «Vent til i morgen, så ser alt annerledes ut.» Det rådet bruker jeg fortsatt, særlig nå som jeg lærer et nytt språk i et nytt land.\n\nHun døde for tre år siden, og jeg savner henne mye. Men når jeg forteller historier til mine egne barn, føler jeg at hun fortsatt er med oss.",
+      "markingPoints": [
+       "who the person is",
+       "concrete memories",
+       "why they mattered",
+       "past and present tense used correctly",
+       "120–180 words"
+      ]
+     },
+     "wordRange": [
+      120,
+      180
+     ]
+    }
+   }
+  ],
+  "MUNTLIG_B1": [
+   {
+    "title": "NO-MU-MA-01",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Fortell litt om deg selv: hvor du kommer fra, hvor lenge du har bodd i Norge og hva du gjør nå.",
+     "kind": "presentasjon",
+     "modelAnswer": {
+      "text": "Jeg heter Fatima og kommer fra Somalia. Jeg har bodd i Norge i fem år, de første to årene i Tromsø og nå i Drammen. Jeg jobber som assistent i en barnehage, og på kveldene går jeg på kurs for å bli helsefagarbeider.",
+      "markingPoints": [
+       "origin",
+       "time in Norway",
+       "current activity",
+       "connected sentences"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 45
+    }
+   },
+   {
+    "title": "NO-MU-MA-02",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Beskriv familien din eller menneskene du bor sammen med.",
+     "kind": "presentasjon",
+     "modelAnswer": {
+      "text": "Jeg bor sammen med mannen min og to barn. Sønnen vår er åtte år og går i tredje klasse, og datteren vår er fire og går i barnehage. Mannen min jobber på et lager. I helgene liker vi å gå tur sammen eller besøke venner.",
+      "markingPoints": [
+       "who",
+       "some detail per person",
+       "a shared activity"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 45
+    }
+   },
+   {
+    "title": "NO-MU-MA-03",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Beskriv stedet der du bor. Hva liker du, og hva liker du ikke?",
+     "kind": "beskrive",
+     "modelAnswer": {
+      "text": "Jeg bor i en leilighet i sentrum av byen. Det jeg liker best, er at alt er i nærheten: butikker, skole og buss. Det er også en fin park like ved. Det eneste negative er at det kan være mye støy om natta i helgene, fordi det er mange restauranter i gata.",
+      "markingPoints": [
+       "description",
+       "something positive",
+       "something negative with reason"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-04",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Fortell om en vanlig dag for deg.",
+     "kind": "fortelle",
+     "modelAnswer": {
+      "text": "Jeg står opp klokka seks og lager frokost til familien. Klokka sju følger jeg barna til skolen, og så tar jeg bussen til jobb. Jeg jobber fra halv åtte til halv fire. Etter jobben handler jeg og lager middag. Om kvelden hjelper jeg barna med lekser, og noen ganger ser vi en film sammen.",
+      "markingPoints": [
+       "time order",
+       "everyday verbs",
+       "linking words (og så, etter)"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-05",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Fortell om en reise eller en tur du husker godt.",
+     "kind": "fortelle",
+     "modelAnswer": {
+      "text": "I fjor sommer var vi på hyttetur i Lofoten med noen venner. Vi gikk på fjelltur og fisket fra brygga. Det beste var at sola aldri gikk ned, så vi kunne være ute hele natta. Det regnet litt den siste dagen, men det gjorde ingenting. Jeg vil gjerne dra dit igjen.",
+      "markingPoints": [
+       "past tense",
+       "what happened",
+       "feeling/evaluation"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-06",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Mener du at barn bør ha egen mobiltelefon? Begrunn svaret.",
+     "kind": "mening",
+     "modelAnswer": {
+      "text": "Jeg synes barn kan få mobiltelefon når de begynner å gå alene til skolen, for da er det trygt å kunne ringe hjem. Men jeg mener at de ikke trenger en smarttelefon med internett før de er eldre, fordi de lett blir sittende med skjermen i mange timer.",
+      "markingPoints": [
+       "clear opinion",
+       "reason (fordi)",
+       "nuance (men)"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-07",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Hva er fordeler og ulemper med å bo i en stor by?",
+     "kind": "mening",
+     "modelAnswer": {
+      "text": "En fordel med å bo i en stor by er at det er lett å finne jobb, og at det er mange tilbud, som kino, kafeer og kurs. En ulempe er at boligene er dyre og at det kan være mye trafikk og støy. For meg er det likevel best å bo i byen, fordi jeg ikke har bil.",
+      "markingPoints": [
+       "advantage",
+       "disadvantage",
+       "personal conclusion"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-08",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sammenlign skolen i hjemlandet ditt med skolen i Norge.",
+     "kind": "sammenligne",
+     "modelAnswer": {
+      "text": "I hjemlandet mitt var det store klasser, ofte førti elever, og læreren snakket mest. I Norge er klassene mindre, og elevene jobber mye i grupper og diskuterer. Jeg tror det norske systemet gjør barna mer selvstendige, men i hjemlandet mitt lærte vi kanskje mer fakta utenat.",
+      "markingPoints": [
+       "two sides compared",
+       "comparatives / contrast",
+       "own view"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-09",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Hvordan er været og årstidene i Norge sammenlignet med landet du kommer fra?",
+     "kind": "sammenligne",
+     "modelAnswer": {
+      "text": "Der jeg kommer fra, er det varmt nesten hele året, og vi har en regntid. I Norge er det fire tydelige årstider. Vinteren er lang og mørk, men sommeren er lys og deilig. Det vanskeligste for meg var mørket i desember, men nå liker jeg snøen og å gå på ski.",
+      "markingPoints": [
+       "comparison",
+       "seasons",
+       "personal experience"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "NO-MU-MA-10",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Du har kjøpt en jakke som har gått i stykker etter en uke. Du er i butikken. Hva sier du?",
+     "kind": "situasjon",
+     "modelAnswer": {
+      "text": "Hei, jeg kjøpte denne jakken her for en uke siden, men glidelåsen har allerede gått i stykker. Her er kvitteringen. Kan jeg få byttet den, eller få pengene tilbake?",
+      "markingPoints": [
+       "explains the problem",
+       "refers to receipt",
+       "clear request"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "NO-MU-MA-11",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Du ringer til legekontoret fordi barnet ditt har høy feber. Hva sier du?",
+     "kind": "situasjon",
+     "modelAnswer": {
+      "text": "Hei, jeg ringer fordi sønnen min på fem år har hatt høy feber siden i går, nesten førti grader. Han spiser lite og er veldig sliten. Kan vi få en time hos legen i dag?",
+      "markingPoints": [
+       "who and what",
+       "how long / how bad",
+       "asks for appointment"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "NO-MU-MA-12",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Naboen din spiller høy musikk sent om kvelden. Du går og banker på. Hva sier du?",
+     "kind": "situasjon",
+     "modelAnswer": {
+      "text": "Hei, beklager at jeg forstyrrer. Jeg bor i leiligheten under. Musikken er ganske høy, og barna mine prøver å sove. Kunne du skrudd den litt ned? Tusen takk.",
+      "markingPoints": [
+       "polite opening",
+       "reason",
+       "polite request"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "NO-MU-MA-13",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Mange mener at alle innvandrere bør lære norsk så raskt som mulig. Hva mener du?",
+     "kind": "diskusjon",
+     "modelAnswer": {
+      "text": "Jeg er enig i at det er viktig å lære norsk, fordi det gjør det lettere å få jobb og bli kjent med folk. Men det tar tid, særlig for voksne som jobber og har barn. Derfor synes jeg det er viktig med gode kurs på kveldstid og at arbeidsplassene hjelper til.",
+      "markingPoints": [
+       "position",
+       "argument",
+       "condition / suggestion"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   },
+   {
+    "title": "NO-MU-MA-14",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Bør det være gratis kollektivtransport i byene? Hva tror du blir resultatet?",
+     "kind": "diskusjon",
+     "modelAnswer": {
+      "text": "Jeg tror gratis buss og trikk ville vært bra, fordi flere ville latt bilen stå hjemme. Da blir det mindre kø og renere luft. Men det koster mye penger, så kommunen må kanskje øke skatten eller kutte andre tilbud. Kanskje det kan begynne med gratis reiser for barn og pensjonister.",
+      "markingPoints": [
+       "opinion",
+       "consequence",
+       "cost/drawback",
+       "compromise"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   },
+   {
+    "title": "NO-MU-MA-15",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Hva er viktig for å trives på en arbeidsplass?",
+     "kind": "diskusjon",
+     "modelAnswer": {
+      "text": "For meg er det viktigst å ha gode kolleger og en leder som lytter. Det hjelper også å få tydelige oppgaver, slik at man vet hva man skal gjøre. Lønn er selvfølgelig viktig, men hvis man ikke trives med folkene, blir det tungt å gå på jobb uansett hvor høy lønna er.",
+      "markingPoints": [
+       "several factors",
+       "ranking / most important",
+       "reason"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   },
+   {
+    "title": "NO-MU-MA-16",
+    "exam": "MUNTLIG_B1",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Muntlig",
+    "mockForm": "A",
+    "payload": {
+     "task": "Hvordan kan man bli kjent med nordmenn?",
+     "kind": "diskusjon",
+     "modelAnswer": {
+      "text": "Det kan være vanskelig å bli kjent med nordmenn i begynnelsen, fordi mange er litt reserverte. Jeg tror det er lettest gjennom aktiviteter, for eksempel et idrettslag, et kor eller dugnad i borettslaget. Da gjør man noe sammen, og så kommer praten naturlig. Jobben er også et bra sted å bli kjent med folk.",
+      "markingPoints": [
+       "acknowledges difficulty",
+       "concrete suggestions",
+       "reason"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   }
+  ]
+ }
+}

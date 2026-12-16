@@ -186,12 +186,13 @@ console.log("\nPART 3 — GREEN (A2): the key is disclosed only by a scored prac
   );
 }
 {
+  // RR-443: the mock route marks a whole FORM at Finish (paid only); a per-item post is refused and carries no key.
   const res = await MOCK_POST(req({ itemId: victimId, response: { index: wrongIndex } }));
   const j = (await res.json()) as Record<string, unknown>;
   assert(
     "mock reply withholds the answer entirely",
-    !("answer" in j) && j.correct === false,
-    `keys returned: ${Object.keys(j).join(", ")} — no per-item reveal to harvest mid-mock.`,
+    res.status >= 400 && j.ok === false && !("answer" in j) && !("marks" in j) && !("reveal" in j),
+    `HTTP ${res.status}, keys returned: ${Object.keys(j).join(", ")} — no per-item reveal to harvest mid-mock.`,
   );
 }
 {

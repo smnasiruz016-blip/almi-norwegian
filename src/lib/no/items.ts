@@ -6,7 +6,6 @@
 // throwing. Files are read from disk at module load (Node runtime) so we don't
 // need every bundle to exist at build/tsc time.
 
-import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import type {
@@ -19,6 +18,8 @@ import type {
   NorwegianCivicsArea,
   ObjectiveAnswer,
 } from "./types";
+import { stableItemId } from "./item-id";
+import { MOCK_SEEDS } from "./mocks";
 
 /** A single authored item, matching the NorwegianItem content fields (no DB id). */
 export interface NorwegianItemSeed {
@@ -137,29 +138,15 @@ export function getItems(filter: {
 // as a foreign key that has to survive — NorwegianAttempt.itemId is a plain id with no
 // foreign key (RR-399 A1), so an edited item's old attempts simply keep the old id.
 
-/** Stable, content-derived id for a bundle item — the handle the client posts back. */
-export function stableItemId(
-  it: Pick<NorwegianItemSeed, "exam" | "skill" | "taskType" | "title" | "prompt" | "payload">,
-): string {
-  return crypto
-    .createHash("sha256")
-    .update(
-      JSON.stringify({
-        exam: it.exam,
-        skill: it.skill,
-        taskType: it.taskType,
-        title: it.title,
-        prompt: it.prompt,
-        payload: it.payload,
-      }),
-    )
-    .digest("hex")
-    .slice(0, 16);
-}
+/** Stable, content-derived id for a bundle item — the handle the client posts back. RR-443: the function now lives in
+ *  item-id.ts (unchanged, same value) so the mocks module can use it without a circular import. */
+export { stableItemId };
 
-/** Re-load the full item (INCLUDING its answer key) by its stable id, server-side. */
+/** Re-load the full item (INCLUDING its answer key) by its stable id, server-side. RR-443: a mock writing or speaking
+ *  task is found too (MOCK_SEEDS), so the existing AI grader serves the mocks with the same rules and limits. A mock
+ *  OBJECTIVE question is graded only by the mock submit route; gradeAttempt() refuses mock ids. */
 export function getItemById(id: string): NorwegianItemSeed | undefined {
-  return allItems().find((it) => stableItemId(it) === id);
+  return allItems().find((it) => stableItemId(it) === id) ?? MOCK_SEEDS.find((it) => stableItemId(it) === id);
 }
 
 /** The collision check as a PURE function over any item list, so the gate can be shown
@@ -187,7 +174,7 @@ export function findIdCollisions(items: readonly NorwegianItemSeed[]): string[] 
  * answer against a DIFFERENT item's key — silently, and only for the colliding pair.
  */
 export function assertNoIdCollisions(): void {
-  const collisions = findIdCollisions(allItems());
+  const collisions = findIdCollisions([...allItems(), ...MOCK_SEEDS]);
   if (collisions.length > 0) {
     throw new Error(`stableItemId collision:\n  ${collisions.join("\n  ")}`);
   }
@@ -246,3 +233,27 @@ export function pickPractice(
       : stableShuffle(pool, seed ^ hashSeed(`${exam}:${skill}`));
   return ordered.slice(0, Math.max(0, n));
 }
+
+/**
+ * RR-443 · the whole bank, reachable. pickPractice() was called with no seed, so every learner saw the same first items
+ * of each exam + skill (112 of 320). This gives each learner their own order of the WHOLE pool (seeded by learner,
+ * exam and skill) and walks it in windows: the round (the day number, plus "Next set") moves the window, so over
+ * successive rounds every item of the pool appears. Deterministic: no Math.random.
+ */
+export function pickPracticeFor(
+  exam: NorwegianExam,
+  skill: NorwegianSkill,
+  n: number,
+  learnerId: string,
+  round: number,
+): NorwegianItemSeed[] {
+  const pool = stableShuffle(getItems({ exam, skill }), hashSeed(`${learnerId}|${exam}:${skill}`));
+  const size = Math.min(Math.max(0, n), pool.length);
+  if (!size) return [];
+  const r = Math.max(0, Math.floor(round));
+  const start = ((r % pool.length) * size) % pool.length;
+  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length]);
+}
+
+/** The day number used as the base practice round: it changes once a day (UTC). */
+export const practiceDay = (now: Date = new Date()) => Math.floor(now.getTime() / 86_400_000);
