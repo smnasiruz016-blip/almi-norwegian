@@ -38,8 +38,10 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
           {form.clock === "task"
             ? `${items.length} speaking tasks, each with its own countdown (about ${total} minutes in all).`
             : `${form.sections.length > 1 ? `${form.sections.length} timed parts` : "One timed part"}, ${total} minutes in all.`}{" "}
-          A visible countdown; at zero your answers are submitted. Raw results at the end, with explanations
-          {form.exam === "STATSBORGERPROVEN" ? "" : ", model answers and marking points"}.
+          A visible countdown; at zero your answers are submitted.{" "}
+          {form.exam === "MUNTLIG_B1"
+            ? "At the end: AI feedback on each answer, with the model answer and marking points."
+            : `Raw results at the end, with explanations${form.exam === "STATSBORGERPROVEN" ? "" : ", model answers and marking points"}.`}
           {form.passMark
             ? ` The real Statsborgerprøven has 32 questions and needs ${form.passMark} correct; this is practice, not an official result.`
             : " A practice mock, not an official result and not a pass or fail."}
