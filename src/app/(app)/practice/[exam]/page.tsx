@@ -1,7 +1,8 @@
-// Exam page — lists the skills for one exam (each → a runner) plus a full timed
-// mock link. Reading/Listening are free; productive skills carry a Pro badge.
+// Exam page — lists the skills for one exam (each → a runner) plus a link to its timed
+// mock where one exists (RR-443). Reading/Listening are free; productive skills carry a Pro badge.
 
 import Link from "next/link";
+import { MOCK_FORMS } from "@/lib/no/mocks";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { examBySlug, SKILL_LABELS } from "@/lib/no/registry";
@@ -75,27 +76,34 @@ export default async function ExamPage({
         </div>
       </section>
 
-      <Link
-        href={`/practice/${exam.slug}/mock`}
-        className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"
-      >
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2">
-              <span aria-hidden className="text-xl">🏁</span>
-              <h2 className="text-lg font-semibold text-almi-ink">Full timed mock</h2>
-              <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
-                Pro
-              </span>
+      {/* RR-443: only the exams that HAVE a timed mock show one. The old card offered a "full timed mock" for every exam,
+          which was neither full-length nor timed. */}
+      {MOCK_FORMS.filter((f) => f.examSlug === exam.slug).map((f) => (
+        <Link
+          key={f.slug}
+          href={`/mock/${f.slug}`}
+          className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div className="flex items-center gap-2">
+                <span aria-hidden className="text-xl">🏁</span>
+                <h2 className="text-lg font-semibold text-almi-ink">{f.name}</h2>
+                <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
+                  Pro
+                </span>
+              </div>
+              <p className="mt-2 max-w-xl text-sm text-almi-text">
+                {f.clock === "task"
+                  ? "16 speaking tasks, each on its own countdown; answers are typed and graded as text."
+                  : `${f.sections.map((s) => `${s.label} ${s.minutes} min`).join(" · ")}, with a visible countdown.`}{" "}
+                Raw results with explanations at the end, never an official UDI or HK-dir result.
+              </p>
             </div>
-            <p className="mt-2 max-w-xl text-sm text-almi-text">
-              All parts in exam order (~{exam.mockMinutes} min), then an honest overall estimate —
-              never an official UDI or Ministry result.
-            </p>
+            <span className="text-sm font-semibold text-almi-coral">Start the mock →</span>
           </div>
-          <span className="text-sm font-semibold text-almi-coral">Start full mock →</span>
-        </div>
-      </Link>
+        </Link>
+      ))}
 
       <p className="text-xs text-almi-text-muted">
         Original to AlmiNorwegian — never copied from official test material. Every readout is a

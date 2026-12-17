@@ -1,0 +1,1202 @@
+[
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-01",
+    "name": "NO-LY-MA-01",
+    "out": "public/audio/no/mock/NO-LY-MA-01.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-01.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Legekontoret, du snakker med Hanne."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Hei, jeg heter Ali Rezai. Jeg har vondt i ryggen og trenger en sykemelding. Jeg har allerede brukt tre egenmeldingsdager."
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Da må du komme inn til legen. Vi har en time i morgen klokka halv ni, eller torsdag klokka tre."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Jeg tar den i morgen. Kan jeg jobbe i mellomtiden?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Det må du avgjøre selv, men hvis du ikke klarer det, ringer du arbeidsgiveren din og forteller at du kommer til legen i morgen."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-02",
+    "name": "NO-LY-MA-02",
+    "out": "public/audio/no/mock/NO-LY-MA-02.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-02.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Velkommen til kveldens informasjonsmøte om den nye skolen. Byggingen starter i juni og skal etter planen være ferdig om to år. I byggeperioden vil Skoleveien være stengt for biltrafikk mellom klokka sju og ni om morgenen. Elevene i den gamle skolen flytter til midlertidige lokaler i idrettshallen fra august. Vi vet at mange er bekymret for trafikksikkerheten, og derfor blir det gangfelt med skolepatrulje ved krysset."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-03",
+    "name": "NO-LY-MA-03",
+    "out": "public/audio/no/mock/NO-LY-MA-03.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-03.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Har du hørt at Marte skal slutte?"
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Nei! Hun som nettopp ble fast ansatt?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Ja. Hun har fått jobb i Bergen. Kjæresten hennes har begynt å studere der, så de vil bo sammen."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Det skjønner jeg. Men det blir tomt uten henne. Skal vi lage en liten avskjedsfest?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "God idé. Jeg kan spørre sjefen om vi kan bruke møterommet på fredag."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-04",
+    "name": "NO-LY-MA-04",
+    "out": "public/audio/no/mock/NO-LY-MA-04.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-04.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Her er nyhetene. Strømprisene i Sør-Norge har steget kraftig den siste uka. Årsaken er lite vind i Europa og kaldt vær. Eksperter tror prisene vil gå ned igjen når det blir mildere, men de råder folk til å bruke mindre strøm i de dyreste timene, som er tidlig om morgenen og mellom klokka fem og åtte om kvelden."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-05",
+    "name": "NO-LY-MA-05",
+    "out": "public/audio/no/mock/NO-LY-MA-05.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-05.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Hei, jeg ringer om annonsen for leiligheten i Sagveien. Er den fortsatt ledig?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Ja, den er det. Det er en treroms på sekstifem kvadratmeter. Husleia er tretten tusen i måneden, og strøm kommer i tillegg."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Er det lov å ha husdyr? Vi har en liten katt."
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Det går fint med en katt, men ikke hund. Depositumet er tre måneders husleie."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Kan vi komme og se på den i helgen?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Jeg har visning søndag klokka tolv."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-06",
+    "name": "NO-LY-MA-06",
+    "out": "public/audio/no/mock/NO-LY-MA-06.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-06.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "I dag skal vi snakke om dugnad, et ord mange nordmenn mener er typisk norsk. En dugnad er når folk jobber sammen uten betaling for å gjøre noe for fellesskapet, for eksempel rydde i borettslaget eller selge kaker for å skaffe penger til skolekorpset. Forskning viser at dugnad ikke bare handler om arbeidet. Det er like mye en måte å bli kjent med naboene på. For nyankomne kan dugnad derfor være en god inngang til lokalsamfunnet, selv om det kan virke rart at man forventes å jobbe gratis."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-07",
+    "name": "NO-LY-MA-07",
+    "out": "public/audio/no/mock/NO-LY-MA-07.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-07.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Jeg har tenkt å ta førerkort, men det er så dyrt."
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Ja, det koster gjerne flere titusen kroner. Men du kan spare mye på å øvelseskjøre med en du kjenner, så du trenger færre timer på trafikkskolen."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Det kan jeg gjøre med broren min, han har hatt lappen i mange år."
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Husk at han må være over tjuefem år og ha hatt førerkort i minst fem år."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Han er trettito, så det går bra."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-08",
+    "name": "NO-LY-MA-08",
+    "out": "public/audio/no/mock/NO-LY-MA-08.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-08.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Kjære passasjerer, på grunn av signalfeil ved Lillestrøm er det forsinkelser på alle tog mot Oslo. Toget til Oslo lufthavn går i stedet fra spor tre om ti minutter. Reisende til Oslo sentrum anbefales å ta buss for tog, som går fra plassen utenfor stasjonen. Vi beklager ulempene."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-09",
+    "name": "NO-LY-MA-09",
+    "out": "public/audio/no/mock/NO-LY-MA-09.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-09.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Du har jobbet som tolk i femten år. Hva er det vanskeligste med jobben?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Det vanskeligste er å holde seg nøytral. Når jeg tolker hos lege eller i barnevernet, merker jeg ofte at folk har det vondt. Men jeg skal bare oversette, ikke gi råd eller ta parti."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Hva gjør du med de vonde følelsene etterpå?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Vi tolker har taushetsplikt, så jeg kan ikke fortelle om sakene. Men jeg har en kollegagruppe der vi snakker om hvordan vi har det, uten å si noe om personene."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "NO-LY-MA-10",
+    "name": "NO-LY-MA-10",
+    "out": "public/audio/no/mock/NO-LY-MA-10.mp3",
+    "url": "/audio/no/mock/NO-LY-MA-10.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Undersøkelser viser at stadig flere nordmenn velger å jobbe deltid i perioder, særlig småbarnsforeldre. Fordelen er mer tid med familien. Ulempen er lavere lønn og ofte lavere pensjon senere i livet, noe mange ikke tenker over. Flere økonomer mener derfor at deltid bør være et bevisst valg, og at man bør sjekke hvordan det påvirker pensjonen, før man bestemmer seg."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Where is Thomas from",
+    "name": "397cbd3c85f1537e",
+    "out": "public/audio/no/practice/397cbd3c85f1537e.mp3",
+    "url": "/audio/no/practice/397cbd3c85f1537e.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Hei, jeg heter Thomas. Jeg kommer fra Sverige, men jeg bor i Norge nå."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Shop opening time",
+    "name": "74ac8add46257d2f",
+    "out": "public/audio/no/practice/74ac8add46257d2f.mp3",
+    "url": "/audio/no/practice/74ac8add46257d2f.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Klokka er ni nå. Butikken åpner klokka ti."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ordering at a café",
+    "name": "bd02486ad53cdc52",
+    "out": "public/audio/no/practice/bd02486ad53cdc52.mp3",
+    "url": "/audio/no/practice/bd02486ad53cdc52.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Jeg vil gjerne ha en kopp te og et stykke kake, takk."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train platform",
+    "name": "2e58d80137a9f3e3",
+    "out": "public/audio/no/practice/2e58d80137a9f3e3.mp3",
+    "url": "/audio/no/practice/2e58d80137a9f3e3.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Toget til Trondheim går fra spor tre klokka halv to."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "My brother's age",
+    "name": "23a79c4acbcd1211",
+    "out": "public/audio/no/practice/23a79c4acbcd1211.mp3",
+    "url": "/audio/no/practice/23a79c4acbcd1211.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Broren min heter Mikkel. Han er ti år eldre enn meg. Jeg er tjue år."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weekend visit",
+    "name": "7434725e16be7498",
+    "out": "public/audio/no/practice/7434725e16be7498.mp3",
+    "url": "/audio/no/practice/7434725e16be7498.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "I helgen besøker vi bestemoren min. Hun bor på landet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather tomorrow",
+    "name": "9df1d1ffc7b6fe60",
+    "out": "public/audio/no/practice/9df1d1ffc7b6fe60.mp3",
+    "url": "/audio/no/practice/9df1d1ffc7b6fe60.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Det blir solrikt og varmt i morgen. Temperaturen blir tjuefem grader."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Shop hours",
+    "name": "a3d89cfd0c4a24ea",
+    "out": "public/audio/no/practice/a3d89cfd0c4a24ea.mp3",
+    "url": "/audio/no/practice/a3d89cfd0c4a24ea.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Butikken har åpent fra mandag til fredag. I helgen er det stengt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Kari at work",
+    "name": "e07862e73f943069",
+    "out": "public/audio/no/practice/e07862e73f943069.mp3",
+    "url": "/audio/no/practice/e07862e73f943069.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Kari jobber på et kontor. Hun begynner klokka åtte om morgenen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The apartment",
+    "name": "143af72b304c4932",
+    "out": "public/audio/no/practice/143af72b304c4932.mp3",
+    "url": "/audio/no/practice/143af72b304c4932.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Det er tre soverom i leiligheten og et stort kjøkken."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The bus to the centre",
+    "name": "7c582a0da3e666b1",
+    "out": "public/audio/no/practice/7c582a0da3e666b1.mp3",
+    "url": "/audio/no/practice/7c582a0da3e666b1.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Buss nummer fem kjører til sentrum hvert tiende minutt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "People and jobs",
+    "name": "d10ecefe468a3c16",
+    "out": "public/audio/no/practice/d10ecefe468a3c16.mp3",
+    "url": "/audio/no/practice/d10ecefe468a3c16.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Ola er kokk. Nora er lærer. Per er bussjåfør."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Food and prices",
+    "name": "1df4384719cf3c05",
+    "out": "public/audio/no/practice/1df4384719cf3c05.mp3",
+    "url": "/audio/no/practice/1df4384719cf3c05.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "En kaffe koster tjue kroner. En baguette koster førti kroner. Et eple koster fem kroner."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Events and times",
+    "name": "ac9ccc530c5b849e",
+    "out": "public/audio/no/practice/ac9ccc530c5b849e.mp3",
+    "url": "/audio/no/practice/ac9ccc530c5b849e.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Middagen er klokka seks. Bussen kommer klokka fem. Filmen begynner klokka sju."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Days and weather",
+    "name": "a90f6205d6fae3a3",
+    "out": "public/audio/no/practice/a90f6205d6fae3a3.mp3",
+    "url": "/audio/no/practice/a90f6205d6fae3a3.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "På mandag regner det. På tirsdag er det solrikt. På onsdag snør det."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Phone message from the dentist",
+    "name": "13617761067ab049",
+    "out": "public/audio/no/practice/13617761067ab049.mp3",
+    "url": "/audio/no/practice/13617761067ab049.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "God dag, dette er tannlegekontoret på Grünerløkka. Vi ringer for å minne deg om timen din på fredag klokka ti. Hvis du ikke kan komme, må du ringe oss på 22 33 44 55 senest torsdag. Husk å pusse tennene før du kommer. Vi ses."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train announcement",
+    "name": "178e3f2d0df2b311",
+    "out": "public/audio/no/practice/178e3f2d0df2b311.mp3",
+    "url": "/audio/no/practice/178e3f2d0df2b311.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Vi beklager. Toget mot Bergen er forsinket omtrent tjue minutter på grunn av en feil på skinnene. Toget går nå fra spor tre klokka kvart over ni. Vi ber de reisende om å holde god avstand til kanten av perrongen. Takk for tålmodigheten."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the bakery",
+    "name": "88bf64372ce3b5a7",
+    "out": "public/audio/no/practice/88bf64372ce3b5a7.mp3",
+    "url": "/audio/no/practice/88bf64372ce3b5a7.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Hei, jeg vil gjerne ha to grovbrød og fire rundstykker."
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Ja, det blir sekstito kroner til sammen."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Kan jeg betale med kort?"
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Ja, det går fint. Bare hold kortet mot terminalen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Message from school",
+    "name": "b77d0e1cc03f129f",
+    "out": "public/audio/no/practice/b77d0e1cc03f129f.mp3",
+    "url": "/audio/no/practice/b77d0e1cc03f129f.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Kjære foreldre. I morgen skal klassen på tur til dyreparken. Barna må møte på skolen klokka åtte som vanlig. Husk å gi dem en stor matpakke og noe å drikke. Vi er tilbake igjen klokka to. Vennlig hilsen, kontaktlæreren."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather on the radio",
+    "name": "67ec53c897f8172b",
+    "out": "public/audio/no/practice/67ec53c897f8172b.mp3",
+    "url": "/audio/no/practice/67ec53c897f8172b.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Og så været. I morgen blir det kjølig med en del regn om formiddagen. Om ettermiddagen klarner det opp, og sola kommer fram. Temperaturen blir rundt tolv grader. Det er frisk vind fra vest, så ta på deg en jakke."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Job interview invitation",
+    "name": "222a4cc3794f3c9f",
+    "out": "public/audio/no/practice/222a4cc3794f3c9f.mp3",
+    "url": "/audio/no/practice/222a4cc3794f3c9f.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Hei Fatima, dette er Henrik fra renholdsbyrået Rent Hjem. Takk for søknaden din. Vi vil gjerne invitere deg til et intervju på mandag klokka elleve. Kom til kontoret vårt i Industriveien 8. Bare ring hvis tidspunktet ikke passer for deg."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Call to the kommune",
+    "name": "af5b0c2418d834a7",
+    "out": "public/audio/no/practice/af5b0c2418d834a7.mp3",
+    "url": "/audio/no/practice/af5b0c2418d834a7.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Du har ringt til servicetorget i kommunen. Alle medarbeiderne våre er opptatt akkurat nå. Du er nummer tre i køen. Hvis du vil bestille time, kan du også gjøre det på nettsidene våre. Vennligst vent, så kommer du til å snakke med en medarbeider."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Voicemail from a friend",
+    "name": "c9924899b71a8848",
+    "out": "public/audio/no/practice/c9924899b71a8848.mp3",
+    "url": "/audio/no/practice/c9924899b71a8848.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Hei, det er Anna. Jeg kan dessverre ikke komme til middag i kveld, fordi jeg må jobbe lenge. Kan vi ikke ses i morgen i stedet? Ring meg når du hører beskjeden. Vi snakkes. Ha det."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Supermarket announcement",
+    "name": "d3964259f72b9012",
+    "out": "public/audio/no/practice/d3964259f72b9012.mp3",
+    "url": "/audio/no/practice/d3964259f72b9012.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Kjære kunder. Vi stenger om ti minutter. Vennligst ta med dere de siste varene og gå til kassa nå. Vi åpner igjen i morgen klokka åtte. Takk for at dere handlet hos oss i dag. God kveld."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Colleague on the phone",
+    "name": "17fe79e257c10425",
+    "out": "public/audio/no/practice/17fe79e257c10425.mp3",
+    "url": "/audio/no/practice/17fe79e257c10425.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Hei Thomas, det er Mads. Jeg kommer litt for sent på jobb i dag, fordi bussen er innstilt. Jeg tar sykkelen i stedet, så jeg er der om cirka en halvtime. Kan du si det til sjefen? Takk."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Health message",
+    "name": "f3cc3befea3c6200",
+    "out": "public/audio/no/practice/f3cc3befea3c6200.mp3",
+    "url": "/audio/no/practice/f3cc3befea3c6200.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "God dag, dette er sykepleieren fra legekontoret. Blodprøvene dine ser fine ut, og det er ingenting å være bekymret for. Du trenger ikke å komme innom igjen. Hvis du får spørsmål, er du velkommen til å ringe. Ha en fin dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match speaker to weekend plan",
+    "name": "8da848ad46efa248",
+    "out": "public/audio/no/practice/8da848ad46efa248.mp3",
+    "url": "/audio/no/practice/8da848ad46efa248.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Tre venner forteller om helga. Omar sier: Jeg skal besøke familien min i Trondheim. Lin sier: Jeg blir hjemme og maler soverommet. Nadia sier: Jeg skal løpe et halvmaraton i marka."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match person to shopping item",
+    "name": "d86f7b1cd8ae3ec6",
+    "out": "public/audio/no/practice/d86f7b1cd8ae3ec6.mp3",
+    "url": "/audio/no/practice/d86f7b1cd8ae3ec6.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Familien skriver en handleliste. Pappa må huske melk og egg til frokosten. Mamma skal kjøpe en ny kjøkkenhåndkle. Sønnen Yusuf skal kjøpe epler og bananer til matpakken sin."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match person to appointment",
+    "name": "b3c2eb636f8e177d",
+    "out": "public/audio/no/practice/b3c2eb636f8e177d.mp3",
+    "url": "/audio/no/practice/b3c2eb636f8e177d.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Tre kolleger snakker om uka. Sara skal på møte med veilederen sin på NAV på onsdag. Petter skal til legen for å få en vaksine på torsdag. Mai skal på foreldremøte på skolen på fredag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match colleague to room at work",
+    "name": "6edb9f5e64d50e66",
+    "out": "public/audio/no/practice/6edb9f5e64d50e66.mp3",
+    "url": "/audio/no/practice/6edb9f5e64d50e66.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "På sykehjemmet fordeler de oppgavene. Ida jobber på kjøkkenet og lager lunsj til beboerne. Kasper vasker på badene. Lena sitter på kontoret og svarer på telefonen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train announcement",
+    "name": "9bb3e92e97918c08",
+    "out": "public/audio/no/practice/9bb3e92e97918c08.mp3",
+    "url": "/audio/no/practice/9bb3e92e97918c08.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Vi vil gjerne informere om at toget mot Oslo S er omtrent ti minutter forsinket. Årsaken er en feil på signalanlegget lenger fram på strekningen. Vi beklager de ulempene dette måtte skape. Passasjerer som skal videre med et annet tog fra Oslo S, bes henvende seg til personalet dersom de er usikre på den videre reisen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Doctor's appointment",
+    "name": "42cf3ba8b6cac109",
+    "out": "public/audio/no/practice/42cf3ba8b6cac109.mp3",
+    "url": "/audio/no/practice/42cf3ba8b6cac109.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "God morgen, dette er legekontoret. Jeg ringer fordi du har bestilt time til torsdag klokka elleve. Dessverre har legen blitt syk, så vi må flytte timen din. Kan du i stedet komme mandag klokka ni? Passer ikke det, finner vi selvsagt en annen dag som passer bedre for deg."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Radio interview on food waste",
+    "name": "75fb56913752967d",
+    "out": "public/audio/no/practice/75fb56913752967d.mp3",
+    "url": "/audio/no/practice/75fb56913752967d.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "I studio har vi i dag en kokk som jobber med å redusere matsvinn. Hun forteller at norske husholdninger hvert år kaster store mengder god mat, ofte fordi folk ikke vet hvordan de skal bruke opp rester. Det beste rådet hennes er å planlegge ukas måltider før du drar i butikken, og å fryse ned mat før den blir for gammel."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Message about a package",
+    "name": "b491304368c6a228",
+    "out": "public/audio/no/practice/b491304368c6a228.mp3",
+    "url": "/audio/no/practice/b491304368c6a228.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Hei, dette er Post i Butikk på hjørnet. Vi har fått inn en pakke til deg, og den ligger klar til henting. Husk å ta med legitimasjon og hentekoden du har fått på SMS. Vi har åpent alle hverdager til klokka tjue og på lørdager til klokka atten. Pakken ligger hos oss i sju dager før den blir sendt i retur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Colleague asks a favour",
+    "name": "6ded8bf9091686dc",
+    "out": "public/audio/no/practice/6ded8bf9091686dc.mp3",
+    "url": "/audio/no/practice/6ded8bf9091686dc.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Du, jeg lurte på om du kunne ta vakta mi på fredag? Datteren min har fri fra skolen, og jeg har veldig lyst til å bruke dagen sammen med henne. Jeg skal gjerne ta en av vaktene dine til gjengjeld hvis du trenger det senere. Bare si ifra hvis det ikke passer, så finner jeg en annen løsning."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather forecast",
+    "name": "a7f07096631de42b",
+    "out": "public/audio/no/practice/a7f07096631de42b.mp3",
+    "url": "/audio/no/practice/a7f07096631de42b.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Og så til været. I morgen starter dagen grått med litt regn i de vestlige delene av landet. Utover ettermiddagen trekker skyene bort, og sola kommer fram de fleste steder. Det blir opptil atten grader, men det kan blåse en frisk vind ute ved kysten. Til kvelden blir det kjøligere, så ta med deg en genser hvis du skal ut."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Interview about learning Norwegian",
+    "name": "59c5b0a6b6c9ed0e",
+    "out": "public/audio/no/practice/59c5b0a6b6c9ed0e.mp3",
+    "url": "/audio/no/practice/59c5b0a6b6c9ed0e.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Jeg flyttet til Norge for fem år siden, og i begynnelsen var det vanskelig å forstå folk på gata. Det som virkelig hjalp meg, var å bli med i et løpelag. Der måtte jeg snakke norsk hver uke, og litt etter litt turte jeg mer. I dag jobber jeg som barnehagelærer, og jeg snakker norsk hele dagen uten å tenke over det."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "School information meeting",
+    "name": "1815738a3cd01043",
+    "out": "public/audio/no/practice/1815738a3cd01043.mp3",
+    "url": "/audio/no/practice/1815738a3cd01043.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Velkommen til foreldremøtet. I kveld skal vi fortelle om det nye skoleåret og om turen klassen skal på til våren. Turen går til en leirskole ved kysten, der barna skal overnatte i tre dager. Det er viktig at dere husker å skrive under på tillatelsen, ellers kan dessverre ikke barnet deres bli med."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Gym membership",
+    "name": "9ea324a30a779782",
+    "out": "public/audio/no/practice/9ea324a30a779782.mp3",
+    "url": "/audio/no/practice/9ea324a30a779782.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Hei, og takk for at du ringer treningssenteret. Jeg kan fortelle at vi akkurat nå har et tilbud til nye medlemmer. Du betaler ikke innmeldingsavgift dersom du melder deg inn før slutten av måneden. Selve medlemskapet koster tre hundre og førti kroner i måneden, og du kan når som helst si det opp med én måneds varsel."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Podcast on sleep",
+    "name": "f5ba9aca4d2faf14",
+    "out": "public/audio/no/practice/f5ba9aca4d2faf14.mp3",
+    "url": "/audio/no/practice/f5ba9aca4d2faf14.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "I dagens episode snakker vi om søvn. En forsker forklarer at voksne i gjennomsnitt trenger mellom sju og åtte timer søvn hver natt for å fungere godt. Hun understreker at det ikke bare handler om hvor lenge du sover, men også om kvaliteten. Ser du på skjermen rett før du legger deg, kan det bli vanskeligere å sovne."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Neighbour's request",
+    "name": "7f6f9199a35c7316",
+    "out": "public/audio/no/practice/7f6f9199a35c7316.mp3",
+    "url": "/audio/no/practice/7f6f9199a35c7316.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Hei nabo, det er Mette i nummer tolv. Vi skal ha en liten fest på lørdag, og det kommer nok en del gjester utover kvelden. Jeg ville bare si ifra på forhånd, så dere ikke blir overrasket over litt musikk. Vi lover å skru ned ved midnatt, og dere er selvsagt hjertelig velkomne til å stikke innom hvis dere har lyst."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match speakers to opinions",
+    "name": "0fe5ba5bbb1912ba",
+    "out": "public/audio/no/practice/0fe5ba5bbb1912ba.mp3",
+    "url": "/audio/no/practice/0fe5ba5bbb1912ba.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Tre kolleger snakker om hvordan de helst kommer seg på jobb. Jonas sier: Jeg tar alltid sykkelen, for da får jeg litt mosjon før dagen begynner. Priya sier: Jeg foretrekker bussen, fordi jeg kan slappe av og lese underveis. Og Tom sier: Jeg må kjøre bil, fordi jeg skal hente barna etterpå."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match departments to tasks",
+    "name": "98db4661193ea225",
+    "out": "public/audio/no/practice/98db4661193ea225.mp3",
+    "url": "/audio/no/practice/98db4661193ea225.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Velkommen til kommunens sentralbord. Vi hjelper deg videre. Har du spørsmål om en kommunal faktura eller kommunale avgifter, skal du snakke med økonomiavdelingen. Handler det om boligen din og husleie, hjelper boligkontoret deg. Og trenger du hjelp til å søke jobb, setter vi deg over til NAV."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match hobbies to reasons",
+    "name": "8fca51be4a551efc",
+    "out": "public/audio/no/practice/8fca51be4a551efc.mp3",
+    "url": "/audio/no/practice/8fca51be4a551efc.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Tre venner forteller om fritidsinteressene sine. Sofie sier: Jeg synger i et kor, fordi jeg får så mye energi av å være sammen med de andre. Karim sier: Jeg driver med hagearbeid, fordi jeg liker å være ute og se ting gro. Og Ida sier: Jeg maler bilder, fordi det hjelper meg å slappe av etter en travel dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match announcements to places",
+    "name": "053e33c74e669241",
+    "out": "public/audio/no/practice/053e33c74e669241.mp3",
+    "url": "/audio/no/practice/053e33c74e669241.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Du hører tre korte beskjeder i løpet av en dag. Den første lyder: Kjære kunder, vi stenger om ti minutter, så ta med de siste varene til kassa nå. Den andre lyder: Neste stopp er Jernbanetorget, bytt her til T-bane og trikk. Og den tredje lyder: Legen er klar til å ta imot deg nå, gå inn på rom tre."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture on memory",
+    "name": "2bc8d4536a8bc75f",
+    "out": "public/audio/no/practice/2bc8d4536a8bc75f.mp3",
+    "url": "/audio/no/practice/2bc8d4536a8bc75f.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Velkommen til dagens forelesning om hukommelse. Vi snakker gjerne om hukommelsen som om den var et arkiv, der minnene ligger uforandret til vi henter dem fram. Men moderne kognisjonsforskning tegner et ganske annet bilde. Hver gang vi kaller fram en hendelse, bygger hjernen den nærmest opp på nytt, og under den prosessen kan minnet påvirkes av det vi vet og forventer i dag. Det forklarer hvorfor to mennesker kan huske den samme begivenheten svært ulikt, og hvorfor vitneutsagn i rettssaker må behandles med stor varsomhet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Debate on tuition",
+    "name": "1afb6b035b579b49",
+    "out": "public/audio/no/practice/1afb6b035b579b49.mp3",
+    "url": "/audio/no/practice/1afb6b035b579b49.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Vi diskuterer i dag om høyere utdanning fortsatt bør være gratis. Første debattant, vær så god."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Gratis utdanning er en investering, ikke en utgift. Når staten betaler, sikrer vi at det er talent og ikke lommeboka som avgjør hvem som studerer videre."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": -12,
+        "text": "Men vi må erkjenne at en betydelig del av de offentlige midlene tilfaller studenter fra velstående hjem, som ville ha studert uansett. Jeg tar ikke til orde for avgifter, men for en mer målrettet fordeling av støtten."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Der er jeg uenig; enhver form for målretting risikerer å stigmatisere og skremme bort nettopp dem vi vil hjelpe."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar on sleep",
+    "name": "7bff696df7446212",
+    "out": "public/audio/no/practice/7bff696df7446212.mp3",
+    "url": "/audio/no/practice/7bff696df7446212.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "I dette seminaret ser vi nærmere på hvilken betydning søvn har for læring. Flere studier tyder på at det særlig er under den dype søvnen at hjernen konsoliderer det vi har lært i løpet av dagen. Studenter som nedprioriterer søvn til fordel for nattlesing rett før eksamen, oppnår derfor sjelden den effekten de håper på. Forsøk peker faktisk på at en god natts søvn etter en studieøkt kan være mer gunstig enn flere timer med repetisjon uten søvn. Poenget er ikke at repetisjon er likegyldig, men at hvile er en aktiv del av selve læringsprosessen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture on the Sami languages",
+    "name": "cdc3cf1c77919ba0",
+    "out": "public/audio/no/practice/cdc3cf1c77919ba0.mp3",
+    "url": "/audio/no/practice/cdc3cf1c77919ba0.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Når vi snakker om samiske språk i dag, er det lett å behandle dem som ett enkelt språk, men det er en forenkling. Det finnes flere samiske språk, og noen av dem er så ulike at de innfødte talerne ikke uten videre forstår hverandre. Enkelte av variantene har svært få gjenlevende talere og regnes som sterkt truet. Fornorskingspolitikken gjennom store deler av det tjuende århundret bidro til at overføringen mellom generasjoner ble brutt mange steder. At noen av språkene i dag likevel opplever en forsiktig revitalisering, skyldes ikke minst målrettet innsats i skole og barnehage, der yngre generasjoner igjen får tilgang til et språk foreldrene ofte mistet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Talk on biodiversity",
+    "name": "bdbcb6815fd439b3",
+    "out": "public/audio/no/practice/bdbcb6815fd439b3.mp3",
+    "url": "/audio/no/practice/bdbcb6815fd439b3.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Tap av naturmangfold omtales sjeldnere enn klimaendringene, men de to krisene henger tett sammen. Sunne økosystemer med mange arter er nemlig mer motstandsdyktige mot forstyrrelser, inkludert et varmere klima. Når vi drenerer våtmarker eller dyrker opp artsrike enger, mister vi ikke bare enkeltarter, men også de tjenestene naturen leverer gratis, som pollinering og rensing av vann. Derfor argumenterer flere forskere for at restaurering av natur bør ses som en integrert del av klimaarbeidet, og ikke som en konkurrerende dagsorden."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Discussion on statistics",
+    "name": "9d4f1ca78111ea79",
+    "out": "public/audio/no/practice/9d4f1ca78111ea79.mp3",
+    "url": "/audio/no/practice/9d4f1ca78111ea79.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Du advarer mot det du kaller gjennomsnittets tyranni. Hva mener du med det?"
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Jo, når mediene rapporterer et gjennomsnitt, forsvinner all variasjonen. Et land kan ha en pen gjennomsnittsinntekt samtidig som store grupper lever i fattigdom, dersom bare noen få tjener ekstremt mye. Gjennomsnittet er følsomt for ekstreme verdier, og derfor kan medianen ofte gi et mer dekkende bilde av hvordan det står til for den typiske borgeren. Poenget mitt er ikke at gjennomsnitt er ubrukelige, men at de sjelden bør stå alene."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture on urban planning",
+    "name": "cde073da7bdba6d2",
+    "out": "public/audio/no/practice/cde073da7bdba6d2.mp3",
+    "url": "/audio/no/practice/cde073da7bdba6d2.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Byplanlegging handler ikke bare om estetikk, men om hvordan de fysiske rammene former menneskers atferd. Når vi anlegger brede veier og legger kjøpesentrene utenfor byen, skaper vi et bilavhengig samfunn nesten uten å merke det. Omvendt kan tette kvartaler med kort avstand mellom bolig, arbeid og butikk fremme både gange, sykling og tilfeldige møter mellom mennesker. Arkitekten former altså ikke bare bygninger, men indirekte også de sosiale mønstrene som utspiller seg mellom dem. Derfor bør planlegging alltid følges av en refleksjon over hva slags liv vi ønsker å gjøre mulig."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Vaccine claim",
+    "name": "216355885a2c2bd5",
+    "out": "public/audio/no/practice/216355885a2c2bd5.mp3",
+    "url": "/audio/no/practice/216355885a2c2bd5.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "I dagens innlegg vil jeg snakke om hvordan tillit påvirker folkehelsen. En vaksines effekt avhenger ikke bare av biologien, men også av hvor mange som faktisk lar seg vaksinere. Og den oppslutningen hviler i høy grad på tillit til myndighetene. I samfunn der tilliten er lav, sprer tvil og feilinformasjon seg raskere, og det kan undergrave selv en godt planlagt innsats. Derfor er kommunikasjon ikke en ettertanke, men en sentral del av enhver helsestrategi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Economics claim",
+    "name": "69b4f5564d16d92e",
+    "out": "public/audio/no/practice/69b4f5564d16d92e.mp3",
+    "url": "/audio/no/practice/69b4f5564d16d92e.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Inflasjon forklares gjerne enkelt som for mye penger som jager for få varer. Men den siste tidens prisvekst skyldes i stor grad forstyrrelser på tilbudssiden, altså flaskehalser i produksjon og transport, snarere enn en overopphetet etterspørsel. Det har betydning for hvilken medisin som virker. Renteøkninger demper etterspørselen, men de kan ikke uten videre løse en knapphet som bunner i brutte forsyningskjeder. Derfor er oppgaven til sentralbanken for tiden uvanlig krevende."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Reading habits claim",
+    "name": "ff646f98c1fd1fca",
+    "out": "public/audio/no/practice/ff646f98c1fd1fca.mp3",
+    "url": "/audio/no/practice/ff646f98c1fd1fca.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "En undersøkelse av unges lesevaner gir et mer nyansert bilde enn overskriftene antyder. Det stemmer at unge leser færre romaner enn tidligere generasjoner, men til gjengjeld leser de enorme mengder tekst på skjerm hver eneste dag. Spørsmålet er derfor ikke om de unge leser, men hva de leser og hvordan. Den dype, konsentrerte lesingen av lange tekster ser ut til å være under press, og nettopp den evnen er avgjørende i en akademisk sammenheng."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ethics claim",
+    "name": "17fb2f4da557f7a3",
+    "out": "public/audio/no/practice/17fb2f4da557f7a3.mp3",
+    "url": "/audio/no/practice/17fb2f4da557f7a3.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "Når vi diskuterer kunstig intelligens og etikk, glir samtalen lett over i science fiction om selvbevisste maskiner. Men de mest påtrengende etiske problemene er langt mer jordnære. De handler om hvilke data systemene trenes på, om hvem som holdes ansvarlig når en algoritme svikter, og om hvordan skjevheter i historiske data risikerer å bli kodet inn i framtidige beslutninger. Å fokusere ensidig på fjerne framtidsscenarioer kan faktisk lede oppmerksomheten bort fra de skjevhetene som allerede påvirker mennesker i dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Speakers and views",
+    "name": "a7fab612997c1046",
+    "out": "public/audio/no/practice/a7fab612997c1046.mp3",
+    "url": "/audio/no/practice/a7fab612997c1046.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": -12,
+        "text": "Vi har tre paneldeltakere i dagens debatt om nettbasert undervisning."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "For meg er den store gevinsten fleksibiliteten; studentene kan nå følge undervisning uansett bosted og livssituasjon."
+      },
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "Jeg er mer bekymret for det sosiale. Mye læring skjer jo i de uformelle samtalene, som forsvinner når alle sitter hjemme."
+      },
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": -12,
+        "text": "Mitt hovedpoeng er et annet, nemlig at kvaliteten svinger enormt; noe nettundervisning er framragende, mens annet bare er en opptatt forelesning uten samspill."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fields and questions",
+    "name": "704c6dca5c9f9475",
+    "out": "public/audio/no/practice/704c6dca5c9f9475.mp3",
+    "url": "/audio/no/practice/704c6dca5c9f9475.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "I innledningen til studiet vil jeg kort skissere hva tre beslektede fag beskjeftiger seg med. Sosiologien spør hvordan samfunnets strukturer former grupper og individer. Psykologien retter i stedet blikket innover og undersøker den enkeltes tanker, følelser og atferd. Antropologien søker gjennom tett feltarbeid å forstå kultur innenfra, ofte i samfunn som skiller seg markant fra forskerens eget."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Energy sources",
+    "name": "62749c0a388cc281",
+    "out": "public/audio/no/practice/62749c0a388cc281.mp3",
+    "url": "/audio/no/practice/62749c0a388cc281.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-FinnNeural",
+        "pitch": 0,
+        "text": "I denne delen av forelesningen sammenligner vi tre energikilder. Vannkraft har lenge vært ryggraden i norsk kraftforsyning og gir stabil, regulerbar produksjon, men mulighetene for ny utbygging er begrenset av hensyn til vernede vassdrag. Vindkraft er blitt billig, men produksjonen svinger med været og møter ofte motstand knyttet til inngrep i landskapet. Solceller er blitt bemerkelsesverdig rimelige og egner seg godt til desentralisert produksjon på tak, men de yter naturligvis bare når sola skinner."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Thinkers and ideas",
+    "name": "3e9afba190a90bfe",
+    "out": "public/audio/no/practice/3e9afba190a90bfe.mp3",
+    "url": "/audio/no/practice/3e9afba190a90bfe.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "nb-NO-PernilleNeural",
+        "pitch": 0,
+        "text": "I idéhistorien støter vi på en rekke tenkere hvis grunntanker fortsatt preger samfunnsdebatten vår. Én tenker hevdet at samfunnet hviler på en kontrakt der borgerne gir fra seg en del av friheten sin mot til gjengjeld å nyte beskyttelse. En annen framhevet arbeidsdelingen som selve drivkraften bak velstand, ettersom spesialisering gjør produksjonen langt mer effektiv. En tredje rettet en skarp kritikk mot at markedet gjør menneskers arbeid til en vare på linje med alle andre varer."
+      }
+    ]
+  }
+]

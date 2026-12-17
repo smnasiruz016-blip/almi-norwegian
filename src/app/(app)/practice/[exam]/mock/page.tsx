@@ -1,79 +1,15 @@
-// Full timed mock for one exam. Server component: authenticated + always gated
-// behind paid access. Loads a set per skill and hands the sections to MockRunner,
-// which sequences them and shows an honest aggregate estimate at the end.
+// RR-443 · the old "full timed mock" lived here: 6 objective or 2 productive practice items per skill, no clock, writing
+// and speaking self-rated. It was neither full-length nor timed, so it is retired. Its URL now points at the real mocks:
+// Statsborgerprøven → mock A, Norskprøven B1–B2 → the written mock; every other exam → the list of mocks (there is no
+// timed mock for it, and the page no longer claims one).
+import { permanentRedirect } from "next/navigation";
 
-import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
-import { requireUser } from "@/lib/auth";
-import { hasPaidAccess } from "@/lib/billing/plans";
-import { examBySlug } from "@/lib/no/registry";
-import { isFreeSkill } from "@/lib/no/types";
-import { pickPractice, stableItemId } from "@/lib/no/items";
-import { MockRunner, type MockSection } from "@/components/no/MockRunner";
+const TARGET: Record<string, string> = {
+  statsborgerproven: "/mock/statsborgerproven-a",
+  "norskprove-b1b2": "/mock/norskprove-b1b2",
+};
 
-export default async function MockPage({
-  params,
-}: {
-  params: Promise<{ exam: string }>;
-}) {
-  const user = await requireUser();
-  const { exam: examSlug } = await params;
-
-  const exam = examBySlug(examSlug);
-  if (!exam) notFound();
-
-  // The full timed mock is always Pro — no free taste. // RR-397: paid only (not part of the free 48 hours, as AlmiOET)
-  if (!hasPaidAccess(user)) {
-    redirect("/account");
-  }
-
-  const sections: MockSection[] = exam.skills.map((skill) => {
-    const objective = isFreeSkill(skill);
-    const items = pickPractice(exam.exam, skill, objective ? 6 : 2);
-    return {
-      skill,
-      objective,
-      items: items.map((it) => ({
-        // No answer key — see RunnerItem in components/no/shared.ts. In a mock the key is
-        // withheld twice over: it is not in this payload, and /api/no/mock/submit does not
-        // return it either.
-        id: stableItemId(it),
-        title: it.title,
-        prompt: it.prompt,
-        exam: it.exam,
-        skill: it.skill,
-        taskType: it.taskType,
-        cefr: it.cefr,
-        payload: it.payload,
-        maxPoints: it.maxPoints,
-      })),
-    };
-  });
-
-  return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      <header>
-        <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">
-          <Link href={`/practice/${exam.slug}`} className="hover:underline">
-            {exam.name}
-          </Link>{" "}
-          · full mock
-        </p>
-        <h1 className="mt-1 text-3xl font-semibold text-almi-ink">
-          {exam.name} — full timed mock
-        </h1>
-        <p className="mt-2 max-w-2xl text-sm text-almi-text">
-          All parts in exam order (~{exam.mockMinutes} min). Nothing is marked until the end, then
-          you get an overall estimate — not an official UDI or Ministry result.
-        </p>
-      </header>
-
-      <MockRunner
-        examName={exam.name}
-        exam={exam.exam}
-        mockMinutes={exam.mockMinutes}
-        sections={sections}
-      />
-    </div>
-  );
+export default async function RetiredMockPage({ params }: { params: Promise<{ exam: string }> }) {
+  const { exam } = await params;
+  permanentRedirect(TARGET[exam] ?? "/mock");
 }

@@ -1,0 +1,781 @@
+{
+  "/audio/no/mock/NO-LY-MA-01.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-01",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 31.4,
+    "bytes": 188876
+  },
+  "/audio/no/mock/NO-LY-MA-02.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-02",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.2,
+    "bytes": 152012
+  },
+  "/audio/no/mock/NO-LY-MA-03.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-03",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 28.5,
+    "bytes": 171740
+  },
+  "/audio/no/mock/NO-LY-MA-04.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-04",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.1,
+    "bytes": 109388
+  },
+  "/audio/no/mock/NO-LY-MA-05.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-05",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.6,
+    "bytes": 202268
+  },
+  "/audio/no/mock/NO-LY-MA-06.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-06",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.8,
+    "bytes": 161228
+  },
+  "/audio/no/mock/NO-LY-MA-07.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-07",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 24.4,
+    "bytes": 147116
+  },
+  "/audio/no/mock/NO-LY-MA-08.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-08",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.9,
+    "bytes": 102332
+  },
+  "/audio/no/mock/NO-LY-MA-09.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-09",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 29.2,
+    "bytes": 175916
+  },
+  "/audio/no/mock/NO-LY-MA-10.mp3": {
+    "kind": "mock",
+    "title": "NO-LY-MA-10",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 21.0,
+    "bytes": 126668
+  },
+  "/audio/no/practice/053e33c74e669241.mp3": {
+    "kind": "practice",
+    "title": "Match announcements to places",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.7,
+    "bytes": 124796
+  },
+  "/audio/no/practice/0fe5ba5bbb1912ba.mp3": {
+    "kind": "practice",
+    "title": "Match speakers to opinions",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.3,
+    "bytes": 104636
+  },
+  "/audio/no/practice/13617761067ab049.mp3": {
+    "kind": "practice",
+    "title": "Phone message from the dentist",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 18.9,
+    "bytes": 113852
+  },
+  "/audio/no/practice/143af72b304c4932.mp3": {
+    "kind": "practice",
+    "title": "The apartment",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 2.5,
+    "bytes": 15788
+  },
+  "/audio/no/practice/178e3f2d0df2b311.mp3": {
+    "kind": "practice",
+    "title": "Train announcement",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.3,
+    "bytes": 104348
+  },
+  "/audio/no/practice/17fb2f4da557f7a3.mp3": {
+    "kind": "practice",
+    "title": "Ethics claim",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 29.5,
+    "bytes": 177500
+  },
+  "/audio/no/practice/17fe79e257c10425.mp3": {
+    "kind": "practice",
+    "title": "Colleague on the phone",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.2,
+    "bytes": 85772
+  },
+  "/audio/no/practice/1815738a3cd01043.mp3": {
+    "kind": "practice",
+    "title": "School information meeting",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.9,
+    "bytes": 107948
+  },
+  "/audio/no/practice/1afb6b035b579b49.mp3": {
+    "kind": "practice",
+    "title": "Debate on tuition",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 37.4,
+    "bytes": 225164
+  },
+  "/audio/no/practice/1df4384719cf3c05.mp3": {
+    "kind": "practice",
+    "title": "Food and prices",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 7.9,
+    "bytes": 48044
+  },
+  "/audio/no/practice/216355885a2c2bd5.mp3": {
+    "kind": "practice",
+    "title": "Vaccine claim",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.4,
+    "bytes": 164828
+  },
+  "/audio/no/practice/222a4cc3794f3c9f.mp3": {
+    "kind": "practice",
+    "title": "Job interview invitation",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.1,
+    "bytes": 103340
+  },
+  "/audio/no/practice/23a79c4acbcd1211.mp3": {
+    "kind": "practice",
+    "title": "My brother's age",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 6.5,
+    "bytes": 39980
+  },
+  "/audio/no/practice/2bc8d4536a8bc75f.mp3": {
+    "kind": "practice",
+    "title": "Lecture on memory",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 29.9,
+    "bytes": 179804
+  },
+  "/audio/no/practice/2e58d80137a9f3e3.mp3": {
+    "kind": "practice",
+    "title": "Train platform",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 2.9,
+    "bytes": 18236
+  },
+  "/audio/no/practice/397cbd3c85f1537e.mp3": {
+    "kind": "practice",
+    "title": "Where is Thomas from",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.1,
+    "bytes": 31340
+  },
+  "/audio/no/practice/3e9afba190a90bfe.mp3": {
+    "kind": "practice",
+    "title": "Thinkers and ideas",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.6,
+    "bytes": 154172
+  },
+  "/audio/no/practice/42cf3ba8b6cac109.mp3": {
+    "kind": "practice",
+    "title": "Doctor's appointment",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.2,
+    "bytes": 110108
+  },
+  "/audio/no/practice/59c5b0a6b6c9ed0e.mp3": {
+    "kind": "practice",
+    "title": "Interview about learning Norwegian",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.5,
+    "bytes": 105788
+  },
+  "/audio/no/practice/62749c0a388cc281.mp3": {
+    "kind": "practice",
+    "title": "Energy sources",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.9,
+    "bytes": 174044
+  },
+  "/audio/no/practice/67ec53c897f8172b.mp3": {
+    "kind": "practice",
+    "title": "Weather on the radio",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 15.8,
+    "bytes": 95132
+  },
+  "/audio/no/practice/69b4f5564d16d92e.mp3": {
+    "kind": "practice",
+    "title": "Economics claim",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.7,
+    "bytes": 166700
+  },
+  "/audio/no/practice/6ded8bf9091686dc.mp3": {
+    "kind": "practice",
+    "title": "Colleague asks a favour",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.2,
+    "bytes": 97580
+  },
+  "/audio/no/practice/6edb9f5e64d50e66.mp3": {
+    "kind": "practice",
+    "title": "Match colleague to room at work",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 11.6,
+    "bytes": 70364
+  },
+  "/audio/no/practice/704c6dca5c9f9475.mp3": {
+    "kind": "practice",
+    "title": "Fields and questions",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.8,
+    "bytes": 143372
+  },
+  "/audio/no/practice/7434725e16be7498.mp3": {
+    "kind": "practice",
+    "title": "Weekend visit",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.0,
+    "bytes": 24860
+  },
+  "/audio/no/practice/74ac8add46257d2f.mp3": {
+    "kind": "practice",
+    "title": "Shop opening time",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.1,
+    "bytes": 25004
+  },
+  "/audio/no/practice/75fb56913752967d.mp3": {
+    "kind": "practice",
+    "title": "Radio interview on food waste",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.4,
+    "bytes": 110828
+  },
+  "/audio/no/practice/7bff696df7446212.mp3": {
+    "kind": "practice",
+    "title": "Seminar on sleep",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 29.9,
+    "bytes": 180236
+  },
+  "/audio/no/practice/7c582a0da3e666b1.mp3": {
+    "kind": "practice",
+    "title": "The bus to the centre",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 3.0,
+    "bytes": 18380
+  },
+  "/audio/no/practice/7f6f9199a35c7316.mp3": {
+    "kind": "practice",
+    "title": "Neighbour's request",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.2,
+    "bytes": 103628
+  },
+  "/audio/no/practice/88bf64372ce3b5a7.mp3": {
+    "kind": "practice",
+    "title": "At the bakery",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 4,
+    "rate": -8,
+    "durationSec": 16.2,
+    "bytes": 97868
+  },
+  "/audio/no/practice/8da848ad46efa248.mp3": {
+    "kind": "practice",
+    "title": "Match speaker to weekend plan",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 13.6,
+    "bytes": 82172
+  },
+  "/audio/no/practice/8fca51be4a551efc.mp3": {
+    "kind": "practice",
+    "title": "Match hobbies to reasons",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.7,
+    "bytes": 112988
+  },
+  "/audio/no/practice/98db4661193ea225.mp3": {
+    "kind": "practice",
+    "title": "Match departments to tasks",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.6,
+    "bytes": 118028
+  },
+  "/audio/no/practice/9bb3e92e97918c08.mp3": {
+    "kind": "practice",
+    "title": "Train announcement",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.4,
+    "bytes": 117308
+  },
+  "/audio/no/practice/9d4f1ca78111ea79.mp3": {
+    "kind": "practice",
+    "title": "Discussion on statistics",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 2,
+    "rate": 0,
+    "durationSec": 30.6,
+    "bytes": 184124
+  },
+  "/audio/no/practice/9df1d1ffc7b6fe60.mp3": {
+    "kind": "practice",
+    "title": "Weather tomorrow",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 4.8,
+    "bytes": 29612
+  },
+  "/audio/no/practice/9ea324a30a779782.mp3": {
+    "kind": "practice",
+    "title": "Gym membership",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.8,
+    "bytes": 107660
+  },
+  "/audio/no/practice/a3d89cfd0c4a24ea.mp3": {
+    "kind": "practice",
+    "title": "Shop hours",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.8,
+    "bytes": 29612
+  },
+  "/audio/no/practice/a7f07096631de42b.mp3": {
+    "kind": "practice",
+    "title": "Weather forecast",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.6,
+    "bytes": 124220
+  },
+  "/audio/no/practice/a7fab612997c1046.mp3": {
+    "kind": "practice",
+    "title": "Speakers and views",
+    "voices": [
+      "nb-NO-FinnNeural",
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 30.5,
+    "bytes": 183692
+  },
+  "/audio/no/practice/a90f6205d6fae3a3.mp3": {
+    "kind": "practice",
+    "title": "Days and weather",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 6.5,
+    "bytes": 39692
+  },
+  "/audio/no/practice/ac9ccc530c5b849e.mp3": {
+    "kind": "practice",
+    "title": "Events and times",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 6.5,
+    "bytes": 39548
+  },
+  "/audio/no/practice/af5b0c2418d834a7.mp3": {
+    "kind": "practice",
+    "title": "Call to the kommune",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.8,
+    "bytes": 101612
+  },
+  "/audio/no/practice/b3c2eb636f8e177d.mp3": {
+    "kind": "practice",
+    "title": "Match person to appointment",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.7,
+    "bytes": 82748
+  },
+  "/audio/no/practice/b491304368c6a228.mp3": {
+    "kind": "practice",
+    "title": "Message about a package",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.0,
+    "bytes": 114428
+  },
+  "/audio/no/practice/b77d0e1cc03f129f.mp3": {
+    "kind": "practice",
+    "title": "Message from school",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 18.6,
+    "bytes": 112124
+  },
+  "/audio/no/practice/bd02486ad53cdc52.mp3": {
+    "kind": "practice",
+    "title": "Ordering at a café",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 2.8,
+    "bytes": 17660
+  },
+  "/audio/no/practice/bdbcb6815fd439b3.mp3": {
+    "kind": "practice",
+    "title": "Talk on biodiversity",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.9,
+    "bytes": 186284
+  },
+  "/audio/no/practice/c9924899b71a8848.mp3": {
+    "kind": "practice",
+    "title": "Voicemail from a friend",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.5,
+    "bytes": 87500
+  },
+  "/audio/no/practice/cdc3cf1c77919ba0.mp3": {
+    "kind": "practice",
+    "title": "Lecture on the Sami languages",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 35.7,
+    "bytes": 214796
+  },
+  "/audio/no/practice/cde073da7bdba6d2.mp3": {
+    "kind": "practice",
+    "title": "Lecture on urban planning",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.0,
+    "bytes": 198524
+  },
+  "/audio/no/practice/d10ecefe468a3c16.mp3": {
+    "kind": "practice",
+    "title": "People and jobs",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 5.4,
+    "bytes": 33212
+  },
+  "/audio/no/practice/d3964259f72b9012.mp3": {
+    "kind": "practice",
+    "title": "Supermarket announcement",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 15.5,
+    "bytes": 93692
+  },
+  "/audio/no/practice/d86f7b1cd8ae3ec6.mp3": {
+    "kind": "practice",
+    "title": "Match person to shopping item",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 12.6,
+    "bytes": 75980
+  },
+  "/audio/no/practice/e07862e73f943069.mp3": {
+    "kind": "practice",
+    "title": "Kari at work",
+    "voices": [
+      "nb-NO-FinnNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.7,
+    "bytes": 29036
+  },
+  "/audio/no/practice/f3cc3befea3c6200.mp3": {
+    "kind": "practice",
+    "title": "Health message",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.3,
+    "bytes": 92540
+  },
+  "/audio/no/practice/f5ba9aca4d2faf14.mp3": {
+    "kind": "practice",
+    "title": "Podcast on sleep",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.4,
+    "bytes": 104780
+  },
+  "/audio/no/practice/ff646f98c1fd1fca.mp3": {
+    "kind": "practice",
+    "title": "Reading habits claim",
+    "voices": [
+      "nb-NO-PernilleNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.3,
+    "bytes": 152300
+  }
+}

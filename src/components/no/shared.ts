@@ -46,19 +46,8 @@ export interface SubmitResult {
   answer?: ObjectiveAnswer | null;
 }
 
-/**
- * The BCP-47 voice tag for listening audio — Norwegian Bokmål (all tracks).
- *
- * nb-NO, not the generic no-NO: every item in this product is written in Bokmål, so the
- * voice should be too. Was "is-IS" (Icelandic) until 2026-07-15 — inherited unchanged
- * through the AlmiIcelandic → AlmiDanish → AlmiNorwegian fork chain, where is-IS was only
- * ever correct for the first. Every Listening transcript was read aloud in an Icelandic
- * voice while the docstring said Norwegian. If you fork this product, change this line —
- * nothing else can catch it.
- */
-export function ttsLang(): string {
-  return "nb-NO";
-}
+// RR-443: ttsLang() (the browser speech voice tag) is gone with TtsAudio. Listening plays clips pre-rendered once with
+// nb-NO Edge voices (scripts/audio/render-edge.py); nothing speaks in the browser.
 
 /** What a runner is allowed to post. There is deliberately no `answer`, no `maxPoints`
  *  and no `taskType`: the server re-loads all of that from the item it looks up by id,
@@ -80,23 +69,8 @@ export async function submitAttempt(body: AttemptBody): Promise<SubmitResult | n
   }
 }
 
-/** POST a graded/echoed attempt to the MOCK submit API. Same grading, but the route
- *  withholds the key: a mock reports one aggregate estimate at the end and never shows
- *  per-item answers, so nothing it returns can be harvested mid-attempt. Which of the
- *  two behaviours you get is decided by WHICH ROUTE runs — never by a client flag.
- *
- *  Both endpoints are written out as LITERALS in their own request, rather than passed
- *  as an argument to one shared helper. A helper that takes the endpoint as a parameter
- *  is indistinguishable, to a reader and to a scanner, from one whose host comes from
- *  user input — and this pair is the whole point: which endpoint runs decides whether a
- *  key comes back. That belongs at the call site, not in a variable. */
-export async function submitMockAttempt(body: AttemptBody): Promise<SubmitResult | null> {
-  try {
-    return read(await fetch("/api/no/mock/submit", init(body)));
-  } catch {
-    return null;
-  }
-}
+// RR-443: submitMockAttempt() (one practice item per call, for the old untimed mock) is retired with that mock. A mock
+// now posts its whole form ONCE, at Finish, from MockFormRunner to /api/no/mock/submit, written there as a literal.
 
 function init(body: AttemptBody): RequestInit {
   return {
