@@ -23,6 +23,10 @@
 //               learner who does each day's set and one "Next set" (all answered), and a learner who practises only
 //               every third day, are never served an item twice before the whole pool has been served; and two learners
 //               get different first sets
+//  M1 MODEL    (RR-465, owner decision 18 Dec 2026) the model answers of NO-SK-MA-01/02 were written for the old lengths:
+//               the mock review sends no model-answer text for them, marks them comingSoon, keeps their marking points with
+//               the length point at the official target (no "60–90 words" / "120–180 words" left), and the runner prints
+//               "Model answer coming soon" for comingSoon; every other pack model answer is still sent exactly as written
 //  S2 PAGE      the practice page reads the learner's SUBMITTED attempts on the pool (oldest first) and passes them to
 //               pickPracticeFor(…, user.id, history, setNo); the day number no longer picks the set
 import { createHash } from "node:crypto";
@@ -63,7 +67,7 @@ const PRACTICE_DIGEST = "6d927ca80b7f04e3";
  *  RR-443 picker (5 arguments: …, learner, round) took the round = day + "Next set"; the sweep (6: …, learner, history,
  *  skip) takes the history. Either way it is the shipped function. */
 type Pick = (exam: string, skill: string, n: number, learner: string, day: number, skip: number, history: string[]) => Any[];
-type World = { forms: Any[]; itemsOf: (f: Any) => Any[]; pick: Pick; idOf: (it: Any) => string; files: Map<string, string>; mockId: (it: Any) => string; grader: (id: string) => Any; client: (it: Any) => Any; label: ((r: Any) => string) | null; packId: (raw: Any) => string; practiceIds: () => string[] };
+type World = { forms: Any[]; itemsOf: (f: Any) => Any[]; pick: Pick; idOf: (it: Any) => string; files: Map<string, string>; mockId: (it: Any) => string; grader: (id: string) => Any; client: (it: Any) => Any; label: ((r: Any) => string) | null; packId: (raw: Any) => string; practiceIds: () => string[]; reveal: (f: Any) => Any[] };
 
 const code = (s: string) => s.replace(/\{\/\*[\s\S]*?\*\/\}/g, "").replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:"'`])\/\/.*$/gm, "$1");
 const shipped: Pick = (e, s, n, L, day, skip, history) => {
@@ -121,6 +125,32 @@ function check(w: World): [string, string][] {
   const pids = w.practiceIds();
   const digest = createHash("sha256").update([...pids].sort().join(",")).digest("hex").slice(0, 16);
   if (pids.length !== 320 || digest !== PRACTICE_DIGEST) add("B3", `the practice ids moved: ${pids.length} ids, digest ${digest}, expected 320 / ${PRACTICE_DIGEST}`);
+  // M1
+  const soon = new Map(WORDS.map((x) => [x.title, x]));
+  let kept = 0;
+  for (const form of w.forms) {
+    const items = w.itemsOf(form);
+    const rev = new Map(w.reveal(form).map((r: Any) => [r.itemId, r]));
+    for (const it of items) {
+      const raw = PACK.find((r) => r.title === it.title && r.exam === it.exam);
+      const r: Any = rev.get(w.mockId(it));
+      if (!raw?.payload?.modelAnswer) continue;
+      const want = soon.get(it.title);
+      if (want) {
+        const ma = r?.modelAnswer;
+        if (!ma || ma.text !== "" || ma.comingSoon !== true) add("M1", `${form.slug} ${it.title}: the review still sends the old-length model answer (text ${JSON.stringify(String(ma?.text ?? "").slice(0, 30))}, comingSoon ${ma?.comingSoon})`);
+        const pts: string[] = ma?.markingPoints ?? [];
+        if (pts.some((x) => /60–90 words|120–180 words/.test(x)) || !pts.some((x) => x.includes(want.label))) add("M1", `${form.slug} ${it.title}: marking points ${JSON.stringify(pts)} do not carry the official length (${want.label})`);
+        if (pts.length !== raw.payload.modelAnswer.markingPoints.length) add("M1", `${form.slug} ${it.title}: marking points dropped (${pts.length} of ${raw.payload.modelAnswer.markingPoints.length})`);
+      } else if (raw.payload.modelAnswer.text) {
+        if (r?.modelAnswer?.text !== raw.payload.modelAnswer.text || r?.modelAnswer?.comingSoon) add("M1", `${form.slug} ${it.title}: its model answer is no longer shown as written`);
+        else kept++;
+      }
+    }
+  }
+  if (!kept) add("M1", "no other pack model answer was found in the review (expected them all kept)");
+  const runner = code(w.files.get(RUNNER) ?? "");
+  if (!/modelAnswer\.comingSoon\s*\?[\s\S]{0,200}Model answer coming soon/.test(runner)) add("M1", `${RUNNER} does not print "Model answer coming soon" for a comingSoon model answer`);
   // B2
   for (const [p, re] of [[CARD, /\$\{s\.minutes\} min/], [LIST, /\$\{s\.minutes\} min/], [FORM_PAGE, /\$\{s\.minutes\} minutes/]] as [string, RegExp][])
     if (!re.test(code(w.files.get(p) ?? ""))) add("B2", `${p} does not take the section minutes from the form`);
@@ -183,6 +213,7 @@ function world(): World {
     label: sections?.wordTargetLabel ?? null,
     packId: (raw) => itemIdMod?.stableItemId?.(mocksMod.toSeed(raw)) ?? "",
     practiceIds: () => (itemsMod?.getItems?.({}) ?? []).map(itemsMod.stableItemId),
+    reveal: (f) => mocksMod?.gradeMockObjective?.(f, {})?.reveal ?? [],
   };
 }
 
@@ -207,6 +238,10 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "b3-id-rehashed": ["B3", (w) => { w.mockId = (it) => itemIdMod.stableItemId(mocksMod.toSeed(it)); }],
   "b3-grader-old": ["B3", (w) => { w.grader = (id) => { const r = PACK.find((x) => w.packId(x) === id); return r ? mocksMod.toSeed(r) : undefined; }; }],
   "b3-practice-moved": ["B3", (w) => { const o = w.practiceIds; w.practiceIds = () => o().slice(1); }],
+  "m1-old-shown": ["M1", (w) => { const o = w.reveal; w.reveal = (f) => o(f).map((r: Any) => { const raw = PACK.find((x) => w.packId(x) === r.itemId); return raw?.title === "NO-SK-MA-02" ? { ...r, modelAnswer: raw.payload.modelAnswer } : r; }); }],
+  "m1-old-point": ["M1", (w) => { const o = w.reveal; w.reveal = (f) => o(f).map((r: Any) => (r.modelAnswer?.comingSoon ? { ...r, modelAnswer: { ...r.modelAnswer, markingPoints: r.modelAnswer.markingPoints.map((x: string) => x.replace("around 80 words or more", "60–90 words")) } } : r)); }],
+  "m1-others-hidden": ["M1", (w) => { const o = w.reveal; w.reveal = (f) => o(f).map((r: Any) => (r.modelAnswer?.text ? { ...r, modelAnswer: { ...r.modelAnswer, text: "" } } : r)); }],
+  "m1-runner": ["M1", (w) => swap(w, RUNNER, "Model answer coming soon", "")],
   "b2-card-fixed": ["B2", (w) => swap(w, CARD, "${s.label} ${s.minutes} min", "${s.label} 60 min")],
   "b2-old-copy": ["B2", (w) => { const p = "src/app/page.tsx"; w.files.set(p, w.files.get(p) + "\nconst x = \"Norskprøven B1–B2 mock: Reading 60, Listening 45, Writing 75\";"); }],
   "s1-day-window": ["S1", (w) => { const f = itemsMod.pickPracticeFor; w.pick = (e, s, n, L, day, skip) => f(e, s, n, L, [], day + skip); }],
@@ -229,7 +264,7 @@ if (!red) {
     console.error(`\nRED — ${bad.length} problem(s): ${Object.entries(by).map(([r, n]) => `${r}×${n}`).join(" ")}`);
     process.exit(1);
   }
-  console.log("✓ B1 B1–B2 mock on the official HK-dir times and 2 writing tasks, sources dated · B3 official word targets (80+ / 250–350), ids kept, practice ids unchanged · B2 pages take the times from the form · S1 no item back before the pool is done, per learner · S2 page passes the learner's submitted history");
+  console.log("✓ B1 B1–B2 mock on the official HK-dir times and 2 writing tasks, sources dated · B3 official word targets (80+ / 250–350), ids kept, practice ids unchanged · B2 pages take the times from the form · M1 the two old-length model answers say 'coming soon', every other model answer kept · S1 no item back before the pool is done, per learner · S2 page passes the learner's submitted history");
   process.exit(0);
 }
 const names = red === "all" ? Object.keys(FAULTS) : red.split(",");

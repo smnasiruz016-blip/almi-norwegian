@@ -158,9 +158,13 @@ function check(w: World): string[] {
   if (/<audio\b|\bcontrols\b|\bloop\b|currentTime\s*=(?!=)|playbackRate/.test(player)) f.push("D5 ONCE      PlayOnceFragment has a control, loop, seek or speed change");
   if (!/mayPlay\(/.test(player)) f.push("D5 ONCE      PlayOnceFragment does not ask mayPlay() before playing");
   // D6
+  // RR-465 (owner, 18 Dec 2026): only these two tasks, whose pack answers were written for the old lengths, may show
+  // "Model answer coming soon" instead of a model answer; any other task without one is still a failure
+  const COMING_SOON = new Set(["NO-SK-MA-01", "NO-SK-MA-02"]);
   for (const it of w.mock.filter((i) => i.skill === "WRITING" || i.skill === "SPEAKING")) {
     const m = it.payload.modelAnswer;
-    if (!m?.text?.trim()) f.push(`D6 MODEL     ${it.title} has no model answer`);
+    if (m?.comingSoon && !COMING_SOON.has(it.title)) f.push(`D6 MODEL     ${it.title} says "coming soon" but only ${[...COMING_SOON].join("/")} may`);
+    if (!m?.text?.trim() && !(m?.comingSoon && COMING_SOON.has(it.title))) f.push(`D6 MODEL     ${it.title} has no model answer`);
     if (!(m?.markingPoints ?? []).length) f.push(`D6 MODEL     ${it.title} has no marking points`);
   }
   if (!/modelAnswer/.test(review) || !/markingPoints/.test(review)) f.push("D6 MODEL     the review does not show the model answer and marking points");
@@ -269,6 +273,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "live-transcript": ["D5", (w) => patch(w, RUNNER, (s) => s.replace("{it.passages?.map(", "{(it as any).audioScript}{it.passages?.map("))],
   seek: ["D5", (w) => patch(w, PLAYER, (s) => s.replace("a.play()", "a.currentTime = 0; a.play()"))],
   model: ["D6", (w) => { delete firstOf(w, "SPEAKING").payload.modelAnswer; }],
+  "model-coming-soon-other": ["D6", (w) => { const m = firstOf(w, "SPEAKING").payload.modelAnswer!; m.text = ""; m.comingSoon = true; }],
   "review-model": ["D6", (w) => patch(w, RUNNER, (s) => s.replace(/markingPoints/g, "points"))],
   duplicate: ["D7", (w) => { w.mock.push(clone(w.mock[0])); }],
   "practice-title": ["D7", (w) => { w.mock[0].title = [...practiceTitles][0]; }],

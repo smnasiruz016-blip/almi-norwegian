@@ -63,7 +63,7 @@ export interface MockItem {
     wordRange?: WordRange;
     prepSeconds?: number;
     speakSeconds?: number;
-    modelAnswer?: { text: string; markingPoints: string[] };
+    modelAnswer?: { text: string; markingPoints: string[]; comingSoon?: boolean };
   };
 }
 
@@ -74,17 +74,25 @@ export interface MockItem {
  *  these replace the band and the target in the task text for the mock only. NO-SK-MA-01/02 are mock-only items (no
  *  practice bundle holds them). Each keeps the id it had (pinned below), so saved attempts and the AI grader keep finding
  *  it; getItemById() looks a mock task up by that id (mockSeedById), not by re-hashing the edited text. */
-export const B1B2_OFFICIAL_WORDS: Record<string, { from: string; to: string; wordRange: WordRange }> = {
-  "NO-SK-MA-01": { from: "(60–90 ord)", to: "(rundt 80 ord eller mer)", wordRange: [80, null] },
-  "NO-SK-MA-02": { from: "(120–180 ord)", to: "(rundt 250–350 ord)", wordRange: [250, 350] },
+export const B1B2_OFFICIAL_WORDS: Record<string, { from: string; to: string; wordRange: WordRange; point: [string, string] }> = {
+  "NO-SK-MA-01": { from: "(60–90 ord)", to: "(rundt 80 ord eller mer)", wordRange: [80, null], point: ["60–90 words", "around 80 words or more"] },
+  "NO-SK-MA-02": { from: "(120–180 ord)", to: "(rundt 250–350 ord)", wordRange: [250, 350], point: ["120–180 words", "around 250–350 words"] },
 };
+
+/** RR-465 · owner decision 18 Dec 2026: the pack's model answers for these two tasks were written for the old lengths
+ *  (60–90 and 120–180 words). Until verified model answers for the official lengths exist, the mock does not show them:
+ *  the review says "Model answer coming soon" (comingSoon) and keeps the marking points, with the length point brought
+ *  to the official target. Every other model answer is shown as before. The runner prints "Model answer coming soon". */
 
 function withOfficialWords(raw: MockItem): MockItem {
   const o = raw.exam === "NORSKPROVE_B1B2" ? B1B2_OFFICIAL_WORDS[raw.title] : undefined;
   if (!o) return raw;
   const task = raw.payload.task ?? "";
   if (!task.includes(o.from)) throw new Error(`RR-463: ${raw.title} no longer says "${o.from}"; update B1B2_OFFICIAL_WORDS`);
-  return { ...raw, id: stableItemId(toSeed(raw)), payload: { ...raw.payload, task: task.replace(o.from, o.to), wordRange: o.wordRange } };
+  const ma = raw.payload.modelAnswer;
+  if (ma && !ma.markingPoints.includes(o.point[0])) throw new Error(`RR-465: ${raw.title} marking points no longer say "${o.point[0]}"`);
+  const modelAnswer = ma && { text: "", comingSoon: true, markingPoints: ma.markingPoints.map((p) => (p === o.point[0] ? o.point[1] : p)) };
+  return { ...raw, id: stableItemId(toSeed(raw)), payload: { ...raw.payload, task: task.replace(o.from, o.to), wordRange: o.wordRange, modelAnswer } };
 }
 
 
@@ -462,7 +470,7 @@ export interface MockReveal {
   itemId: string;
   questions?: { id: string; answer: string; explanation: string }[];
   audioScript?: string;
-  modelAnswer?: { text: string; markingPoints: string[] };
+  modelAnswer?: { text: string; markingPoints: string[]; comingSoon?: boolean };
 }
 
 /** Mark every objective question of one form against the server-held keys. `answers` is {itemId: {questionId:

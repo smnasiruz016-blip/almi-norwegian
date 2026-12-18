@@ -501,7 +501,9 @@ function Review({
                   <AiLine r={ai[it.id]} />
                   {r?.modelAnswer ? (
                     <div className="rounded-lg bg-almi-bg-peach/30 p-3">
-                      {r.modelAnswer.text ? (
+                      {r.modelAnswer.comingSoon ? (
+                        <p className="font-semibold text-almi-ink" data-testid="model-answer-coming-soon">Model answer coming soon</p>
+                      ) : r.modelAnswer.text ? (
                         <>
                           <p className="font-semibold text-almi-ink">Model answer</p>
                           <p className="mt-1 whitespace-pre-line text-almi-text">{r.modelAnswer.text}</p>
