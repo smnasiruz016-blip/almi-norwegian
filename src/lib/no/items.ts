@@ -19,7 +19,7 @@ import type {
   ObjectiveAnswer,
 } from "./types";
 import { stableItemId } from "./item-id";
-import { MOCK_SEEDS } from "./mocks";
+import { MOCK_SEEDS, mockSeedById } from "./mocks";
 import { sweepKey, sweepSet } from "./sweep";
 
 /** A single authored item, matching the NorwegianItem content fields (no DB id). */
@@ -147,7 +147,7 @@ export { stableItemId };
  *  task is found too (MOCK_SEEDS), so the existing AI grader serves the mocks with the same rules and limits. A mock
  *  OBJECTIVE question is graded only by the mock submit route; gradeAttempt() refuses mock ids. */
 export function getItemById(id: string): NorwegianItemSeed | undefined {
-  return allItems().find((it) => stableItemId(it) === id) ?? MOCK_SEEDS.find((it) => stableItemId(it) === id);
+  return allItems().find((it) => stableItemId(it) === id) ?? mockSeedById(id);
 }
 
 /** The collision check as a PURE function over any item list, so the gate can be shown

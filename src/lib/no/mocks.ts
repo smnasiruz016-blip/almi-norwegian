@@ -33,7 +33,7 @@ import bergenProductive from "@/data/items/bergenstesten-productive.json";
 import bergenProductive2 from "@/data/items/bergenstesten-productive-2.json";
 import samfunnJson from "@/data/items/samfunnskunnskapsproven.json";
 import { stableItemId } from "./item-id";
-import { sectionItems } from "./mock-sections";
+import { sectionItems, type WordRange } from "./mock-sections";
 import type { NorwegianItemSeed } from "./items";
 import type { NorwegianExam, NorwegianSkill, ProductivePayload } from "./types";
 
@@ -60,14 +60,33 @@ export interface MockItem {
     playCount?: number;
     task?: string;
     kind?: string;
-    wordRange?: [number, number];
+    wordRange?: WordRange;
     prepSeconds?: number;
     speakSeconds?: number;
     modelAnswer?: { text: string; markingPoints: string[] };
   };
 }
 
-export const MOCK_ITEMS: MockItem[] = mocksJson as MockItem[];
+/** RR-463 · the official HK-dir word targets for the two Norskprøven B1–B2 mock writing tasks (owner decision 18 Dec 2026),
+ *  read 2026-12-18 at https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-writing-test:
+ *  B1–B2 "Task 1: Write an e-mail where you give reasons for opinions (around 80 words or more)", "Task 2: Argue your point
+ *  of view (choose between two tasks, write around 250 - 350 words)". The pack (src/data/mocks.json) is left as written:
+ *  these replace the band and the target in the task text for the mock only. NO-SK-MA-01/02 are mock-only items (no
+ *  practice bundle holds them). Each keeps the id it had (pinned below), so saved attempts and the AI grader keep finding
+ *  it; getItemById() looks a mock task up by that id (mockSeedById), not by re-hashing the edited text. */
+export const B1B2_OFFICIAL_WORDS: Record<string, { from: string; to: string; wordRange: WordRange }> = {
+  "NO-SK-MA-01": { from: "(60–90 ord)", to: "(rundt 80 ord eller mer)", wordRange: [80, null] },
+  "NO-SK-MA-02": { from: "(120–180 ord)", to: "(rundt 250–350 ord)", wordRange: [250, 350] },
+};
+
+function withOfficialWords(raw: MockItem): MockItem {
+  const o = raw.exam === "NORSKPROVE_B1B2" ? B1B2_OFFICIAL_WORDS[raw.title] : undefined;
+  if (!o) return raw;
+  const task = raw.payload.task ?? "";
+  if (!task.includes(o.from)) throw new Error(`RR-463: ${raw.title} no longer says "${o.from}"; update B1B2_OFFICIAL_WORDS`);
+  return { ...raw, id: stableItemId(toSeed(raw)), payload: { ...raw.payload, task: task.replace(o.from, o.to), wordRange: o.wordRange } };
+}
+
 
 export interface MockSectionMeta {
   skill: MockSkill;
@@ -239,6 +258,8 @@ export function toSeed(it: MockItem): NorwegianItemSeed {
   };
 }
 
+// RR-463: built here, after isObjectiveMock (toSeed, used to pin the ids, needs it at load)
+export const MOCK_ITEMS: MockItem[] = (mocksJson as MockItem[]).map(withOfficialWords);
 export const MOCK_SEEDS: NorwegianItemSeed[] = MOCK_ITEMS.map(toSeed);
 export const mockId = (it: MockItem) => it.id ?? stableItemId(toSeed(it));
 
@@ -357,6 +378,8 @@ const MOCK_IDS = new Map(MOCK_ITEMS.map((it) => [mockId(it), it]));
 // a bank objective item in a mock is marked only with its whole form (its id exists nowhere else)
 const BANK_OBJECTIVE_IDS = new Set(BANK_MOCK_ITEMS.filter(isObjectiveMock).map(mockId));
 export const mockItemById = (id: string) => MOCK_IDS.get(id);
+/** RR-463 · the grader's view of a pack mock task, found by its mock id (a pinned id survives an edited task text). */
+export const mockSeedById = (id: string) => { const it = MOCK_IDS.get(id); return it ? toSeed(it) : undefined; };
 export const isMockItemId = (id: string) => MOCK_IDS.has(id) || BANK_OBJECTIVE_IDS.has(id);
 
 /** Questions and tasks of one section, for the honest labels. */
@@ -406,7 +429,7 @@ export interface MockClientItem {
   audioUrl?: string;
   task?: string;
   kind?: string;
-  wordRange?: [number, number];
+  wordRange?: WordRange;
   prepSeconds?: number;
   speakSeconds?: number;
 }

@@ -11,6 +11,12 @@
 //                 listening 30–60 min   https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-listening-test
 //                                       (no time per level: the mock gives the official maximum, 60)
 //                 writing B1–B2 2 tasks, 2 hours  https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-writing-test
+//  B3 WORDS     the two B1–B2 mock writing tasks carry the official HK-dir word targets (same writing page, read
+//               2026-12-18): task 1, the e-mail giving reasons (NO-SK-MA-01), "around 80 words or more" = band [80, open],
+//               task text "(rundt 80 ord eller mer)"; task 2, arguing a point of view (NO-SK-MA-02), "around 250–350 words"
+//               = band [250, 350], task text "(rundt 250–350 ord)"; the old pack bands are gone from what the learner sees;
+//               the runner's label says "around 80 words or more" / "250–350 words"; each task keeps its id (the hash of
+//               the pack item as written) and the AI grader loads the edited task by that id; the practice ids do not move
 //  B2 COPY      the pages that state mock times take them from the form (s.minutes): the practice card, /mock and
 //               /mock/<form>; no page keeps the old B1–B2 times (60 / 45 / 75) or "3 writing tasks" for it
 //  S1 SWEEP     per learner, no practice item comes back on a later day until every item of its pool has been done: a
@@ -19,6 +25,7 @@
 //               get different first sets
 //  S2 PAGE      the practice page reads the learner's SUBMITTED attempts on the pool (oldest first) and passes them to
 //               pickPracticeFor(…, user.id, history, setNo); the day number no longer picks the set
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -42,12 +49,21 @@ const mocksMod = await load("../../src/lib/no/mocks");
 const itemsMod = await load("../../src/lib/no/items");
 const registry = await load("../../src/lib/no/registry");
 const types = await load("../../src/lib/no/types");
+const sections = await load("../../src/lib/no/mock-sections");
+const itemIdMod = await load("../../src/lib/no/item-id");
+const PACK: Any[] = JSON.parse(readFileSync(join(ROOT, "src/data/mocks.json"), "utf8"));
+const WORDS = [
+  { title: "NO-SK-MA-01", range: [80, null], text: "(rundt 80 ord eller mer)", label: "around 80 words or more", old: "(60–90 ord)" },
+  { title: "NO-SK-MA-02", range: [250, 350], text: "(rundt 250–350 ord)", label: "250–350 words", old: "(120–180 ord)" },
+];
+// the 320 practice ids at abd0634/df3ea3d (RR-463 changes no practice item): their digest
+const PRACTICE_DIGEST = "6d927ca80b7f04e3";
 
 /** One set, as the practice page asks for it on `day` after `skip` "Next set" presses, with the learner's history. The
  *  RR-443 picker (5 arguments: …, learner, round) took the round = day + "Next set"; the sweep (6: …, learner, history,
  *  skip) takes the history. Either way it is the shipped function. */
 type Pick = (exam: string, skill: string, n: number, learner: string, day: number, skip: number, history: string[]) => Any[];
-type World = { forms: Any[]; itemsOf: (f: Any) => Any[]; pick: Pick; idOf: (it: Any) => string; files: Map<string, string> };
+type World = { forms: Any[]; itemsOf: (f: Any) => Any[]; pick: Pick; idOf: (it: Any) => string; files: Map<string, string>; mockId: (it: Any) => string; grader: (id: string) => Any; client: (it: Any) => Any; label: ((r: Any) => string) | null; packId: (raw: Any) => string; practiceIds: () => string[] };
 
 const code = (s: string) => s.replace(/\{\/\*[\s\S]*?\*\/\}/g, "").replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:"'`])\/\/.*$/gm, "$1");
 const shipped: Pick = (e, s, n, L, day, skip, history) => {
@@ -79,6 +95,32 @@ function check(w: World): [string, string][] {
     const listen = (f.official ?? []).find((o: Any) => o.url === WANT.sources[1]);
     if (listen && !/30–60 minutes/.test(listen.facts)) add("B1", "the listening source record does not say what the page says (30–60 minutes)");
   }
+  // B3
+  if (f) {
+    const writing = w.itemsOf(f).filter((i) => i.skill === "WRITING");
+    const titles = writing.map((i) => i.title).join(",");
+    if (titles !== WORDS.map((x) => x.title).join(",")) add("B3", `norskprove-b1b2 writing tasks are ${titles}, expected the e-mail NO-SK-MA-01 then the argument NO-SK-MA-02`);
+    for (const want of WORDS) {
+      const it = writing.find((i) => i.title === want.title);
+      if (!it) continue;
+      const band = JSON.stringify(it.payload?.wordRange ?? null);
+      if (band !== JSON.stringify(want.range)) add("B3", `${want.title} word band ${band}, official ${JSON.stringify(want.range)} (${want.label})`);
+      const task = String(it.payload?.task ?? "");
+      if (!task.includes(want.text) || task.includes(want.old)) add("B3", `${want.title} task text does not say ${want.text} (official: ${want.label})`);
+      const sent = w.client(it);
+      if (JSON.stringify(sent?.wordRange ?? null) !== JSON.stringify(want.range) || !String(sent?.task ?? "").includes(want.text)) add("B3", `${want.title}: the page does not send the official target`);
+      const shown = w.label ? w.label(want.range) : "";
+      if (!shown.includes(want.label)) add("B3", `${want.title}: the runner shows "${shown}", expected "${want.label}"`);
+      const raw = PACK.find((r) => r.title === want.title);
+      const id = w.mockId(it);
+      if (!raw || id !== w.packId(raw)) add("B3", `${want.title} id ${id} is not its pack id ${raw ? w.packId(raw) : "(none)"} (saved attempts would lose it)`);
+      const g = w.grader(id);
+      if (!g || !String(g.prompt ?? "").includes(want.text)) add("B3", `${want.title}: the AI grader does not load the edited task by id ${id}`);
+    }
+  }
+  const pids = w.practiceIds();
+  const digest = createHash("sha256").update([...pids].sort().join(",")).digest("hex").slice(0, 16);
+  if (pids.length !== 320 || digest !== PRACTICE_DIGEST) add("B3", `the practice ids moved: ${pids.length} ids, digest ${digest}, expected 320 / ${PRACTICE_DIGEST}`);
   // B2
   for (const [p, re] of [[CARD, /\$\{s\.minutes\} min/], [LIST, /\$\{s\.minutes\} min/], [FORM_PAGE, /\$\{s\.minutes\} minutes/]] as [string, RegExp][])
     if (!re.test(code(w.files.get(p) ?? ""))) add("B2", `${p} does not take the section minutes from the form`);
@@ -135,6 +177,12 @@ function world(): World {
     pick: shipped,
     idOf: (it) => (typeof it === "string" ? it : itemsMod?.stableItemId?.(it) ?? ""),
     files,
+    mockId: (it) => mocksMod?.mockId?.(it) ?? "",
+    grader: (id) => itemsMod?.getItemById?.(id),
+    client: (it) => mocksMod?.toClientItem?.(it),
+    label: sections?.wordTargetLabel ?? null,
+    packId: (raw) => itemIdMod?.stableItemId?.(mocksMod.toSeed(raw)) ?? "",
+    practiceIds: () => (itemsMod?.getItems?.({}) ?? []).map(itemsMod.stableItemId),
   };
 }
 
@@ -153,6 +201,12 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "b1-no-source": ["B1", (w) => { const f = b1b2(w); f.official = f.official.filter((o: Any) => !o.url.endsWith("about-the-listening-test")); }],
   "b1-no-date": ["B1", (w) => { b1b2(w).official[2].read = ""; }],
   "b1-no-official-time": ["B1", (w) => { delete b1b2(w).sections[2].officialTime; }],
+  "b3-old-band": ["B3", (w) => { const o = w.itemsOf; w.itemsOf = (f) => o(f).map((i) => (i.title === "NO-SK-MA-01" ? { ...i, payload: { ...i.payload, wordRange: [60, 90] } } : i)); }],
+  "b3-old-text": ["B3", (w) => { const o = w.itemsOf; w.itemsOf = (f) => o(f).map((i) => (i.title === "NO-SK-MA-02" ? { ...i, payload: { ...i.payload, task: i.payload.task.replace("(rundt 250–350 ord)", "(120–180 ord)") } } : i)); }],
+  "b3-label": ["B3", (w) => { w.label = (r) => `aim for ${r[0]}–${r[1]} words`; }],
+  "b3-id-rehashed": ["B3", (w) => { w.mockId = (it) => itemIdMod.stableItemId(mocksMod.toSeed(it)); }],
+  "b3-grader-old": ["B3", (w) => { w.grader = (id) => { const r = PACK.find((x) => w.packId(x) === id); return r ? mocksMod.toSeed(r) : undefined; }; }],
+  "b3-practice-moved": ["B3", (w) => { const o = w.practiceIds; w.practiceIds = () => o().slice(1); }],
   "b2-card-fixed": ["B2", (w) => swap(w, CARD, "${s.label} ${s.minutes} min", "${s.label} 60 min")],
   "b2-old-copy": ["B2", (w) => { const p = "src/app/page.tsx"; w.files.set(p, w.files.get(p) + "\nconst x = \"Norskprøven B1–B2 mock: Reading 60, Listening 45, Writing 75\";"); }],
   "s1-day-window": ["S1", (w) => { const f = itemsMod.pickPracticeFor; w.pick = (e, s, n, L, day, skip) => f(e, s, n, L, [], day + skip); }],
@@ -175,7 +229,7 @@ if (!red) {
     console.error(`\nRED — ${bad.length} problem(s): ${Object.entries(by).map(([r, n]) => `${r}×${n}`).join(" ")}`);
     process.exit(1);
   }
-  console.log("✓ B1 B1–B2 mock on the official HK-dir times and 2 writing tasks, sources dated · B2 pages take the times from the form · S1 no item back before the pool is done, per learner · S2 page passes the learner's submitted history");
+  console.log("✓ B1 B1–B2 mock on the official HK-dir times and 2 writing tasks, sources dated · B3 official word targets (80+ / 250–350), ids kept, practice ids unchanged · B2 pages take the times from the form · S1 no item back before the pool is done, per learner · S2 page passes the learner's submitted history");
   process.exit(0);
 }
 const names = red === "all" ? Object.keys(FAULTS) : red.split(",");

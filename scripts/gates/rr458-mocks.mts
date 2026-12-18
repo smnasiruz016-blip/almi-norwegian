@@ -206,7 +206,7 @@ function check(w: World): [string, string][] {
   if (!w.countWords || w.countWords("Jeg bor i Oslo — det er fint.") !== 7) add("W1", "countWords() is missing or counts a dash as a word");
   if (!/const wordCount = countWords\(text\)/.test(comp) || /text\.trim\(\)\.length/.test(comp)) add("W1", "the practice composer does not count words with countWords()");
   if (!/\{wordCount\} words · target \{d\.charBand\.min\}–\{d\.charBand\.max\} \{BAND_UNIT\}/.test(comp)) add("W1", "the practice composer does not show its target in words");
-  if (!/aim for \$\{it\.wordRange\[0\]\}–\$\{it\.wordRange\[1\]\} words/.test(rc)) add("W1", "the mock runner does not show its target in words");
+  if (!/\$\{wordTargetLabel\(it\.wordRange\)\}/.test(rc)) add("W1", "the mock runner does not show its target in words");
   for (const ex of ["NORSKPROVE_A1A2", "NORSKPROVE_A2B1", "NORSKPROVE_B1B2", "BERGENSTEST"]) {
     const u = w.units?.[ex];
     if (!u || !u.source.startsWith("https://") || !/^\d{4}-\d{2}-\d{2}$/.test(u.read)) add("W1", `${ex} has no official writing-unit record (URL + date)`);
@@ -285,7 +285,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "m8-audio": ["M8", (w) => { const { f, it } = firstBank(w, "LISTENING"); w.missingAudio.add((w.project(it) as Any).audioUrl); void f; }],
   "w1-chars": ["W1", (w) => swap(w, COMPOSER, "const wordCount = countWords(text);", "const wordCount = text.trim().length;")],
   "w1-label": ["W1", (w) => swap(w, COMPOSER, "{d.charBand.max} {BAND_UNIT}", "{d.charBand.max}")],
-  "w1-runner-label": ["W1", (w) => swap(w, RUNNER, "${it.wordRange[1]} words", "${it.wordRange[1]}")],
+  "w1-runner-label": ["W1", (w) => swap(w, RUNNER, "${wordTargetLabel(it.wordRange)}", "${it.wordRange}")],
   "w1-dash": ["W1", (w) => { w.countWords = (s) => (s.trim() ? s.trim().split(/\s+/).length : 0); }],
   "w1-no-source": ["W1", (w) => { w.units = { ...(w.units ?? {}) }; delete w.units.BERGENSTEST; }],
   "w2-route": ["W2", (w) => swap(w, ROUTE, "if (gradableLength(response) < MIN_GRADE_CHARS) {", "if (response.length < 20) {")],

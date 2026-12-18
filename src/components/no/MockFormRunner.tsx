@@ -23,7 +23,7 @@
 //   points. Never an official result, never a pass or fail.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { MockClientItem, MockFormMeta, MockMark, MockReveal } from "@/lib/no/mocks";
-import { sectionItems } from "@/lib/no/mock-sections";
+import { sectionItems, wordTargetLabel } from "@/lib/no/mock-sections";
 import type { PlayState } from "@/lib/no/play-once";
 import { clearMock, resolveAway, resumeView, saveDeadline, saveState, type AwayChoice, type ResumeView } from "@/lib/no/mock-clock";
 import { PlayOnceFragment } from "./PlayOnceFragment";
@@ -396,7 +396,7 @@ function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; te
         className="w-full rounded-lg border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-ink"
       />
       <p className="text-xs text-almi-text-muted">
-        {n} words{it.wordRange ? ` · aim for ${it.wordRange[0]}–${it.wordRange[1]} words` : ""}
+        {n} words{it.wordRange ? ` · ${wordTargetLabel(it.wordRange)}` : ""}
         {text.trim() && gradableLength(text) < MIN_GRADE_CHARS ? ` · AI feedback needs at least ${MIN_GRADE_CHARS} characters of real words` : ""}
       </p>
     </div>
