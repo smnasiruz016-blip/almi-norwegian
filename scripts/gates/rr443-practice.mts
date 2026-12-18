@@ -6,11 +6,12 @@
 //                                                        ITS OWN rule (faults that restore old files read them from
 //                                                        commit 0cf7906, main before this change)
 //
-//  P1 REACH    for every exam × skill, a learner's rounds 0 … ⌈pool ÷ n⌉−1 together show EVERY item of the pool, so all
+//  P1 REACH    for every exam × skill, a learner who does each day's set sees EVERY item of the pool in ⌈pool ÷ n⌉ days
+//              (RR-463: the sweep reads the learner's history), so all
 //              320 items (MATCHING, CLOZE and the 80 civics questions included) can appear (it used to be 112 of 320)
-//  P2 VARIED   two learners do not get the same first set, and the next round is a different set
+//  P2 VARIED   two learners do not get the same first set, and "Next set" is a different set
 //  P3 PAGES    no page calls the unseeded pickPractice(); the practice page calls pickPracticeFor with the learner's
-//              id and the day + "Next set" round
+//              id, their attempt history and the "Next set" count (RR-463)
 //  P4 AUDIO    every practice listening item has a non-empty clip at public/audio/no/practice/<id>.mp3, and the player
 //              points at it
 //  P5 NO TTS   no source file uses the browser speech API or the old TtsAudio player, and nothing imports the (dead)
@@ -35,7 +36,7 @@ const OLD_MOCK_PAGE = "src/app/(app)/practice/[exam]/mock/page.tsx";
 const LEARNERS = ["learner-a", "cm0zq9x1p0000abcd", "learner-c"];
 const CLAIM = /full[ -]timed mock|full-length|start full mock|full mock (now )?run|your practice and full mock|A1–A2–3/i;
 
-type Pick = (exam: NorwegianExam, skill: NorwegianSkill, n: number, learner: string, round: number) => NorwegianItemSeed[];
+type Pick = (exam: NorwegianExam, skill: NorwegianSkill, n: number, learner: string, history: readonly string[], skip: number) => NorwegianItemSeed[];
 type Nav = (signedIn: boolean) => readonly { label: string; href: string }[];
 type World = { pick: Pick; files: Map<string, string>; missingClip: Set<string>; clipUrl: (id: string) => string; nav: Nav };
 
@@ -72,20 +73,21 @@ function check(w: World): string[] {
     const all = new Set(pool.map(stableItemId));
     for (const L of LEARNERS) {
       const seen = new Set<string>();
-      for (let r = 0; r < rounds; r++) for (const it of w.pick(e.exam, s, n, L, 1000 + r)) seen.add(stableItemId(it));
+      const history: string[] = [];
+      for (let r = 0; r < rounds; r++) for (const it of w.pick(e.exam, s, n, L, history, 0)) { seen.add(stableItemId(it)); history.push(stableItemId(it)); }
       const missing = [...all].filter((id) => !seen.has(id));
-      if (missing.length) f.push(`P1 REACH    ${e.slug} ${s}: learner ${L} never sees ${missing.length} of ${all.size} items in ${rounds} rounds`);
+      if (missing.length) f.push(`P1 REACH    ${e.slug} ${s}: learner ${L} never sees ${missing.length} of ${all.size} items in ${rounds} days`);
       if (L === LEARNERS[0]) {
         reach += seen.size;
         for (const it of pool) if (seen.has(stableItemId(it))) types.set(it.taskType, (types.get(it.taskType) ?? 0) + 1);
       }
     }
     if (pool.length > n) {
-      const first = LEARNERS.map((L) => w.pick(e.exam, s, n, L, 1000).map(stableItemId).join(","));
+      const first = LEARNERS.map((L) => w.pick(e.exam, s, n, L, [], 0).map(stableItemId).join(","));
       if (new Set(first).size === 1) f.push(`P2 VARIED   ${e.slug} ${s}: every learner gets the same set`);
-      const a = w.pick(e.exam, s, n, LEARNERS[0], 1000).map(stableItemId).join(",");
-      const b = w.pick(e.exam, s, n, LEARNERS[0], 1001).map(stableItemId).join(",");
-      if (a === b) f.push(`P2 VARIED   ${e.slug} ${s}: the next round is the same set`);
+      const a = w.pick(e.exam, s, n, LEARNERS[0], [], 0).map(stableItemId).join(",");
+      const b = w.pick(e.exam, s, n, LEARNERS[0], [], 1).map(stableItemId).join(",");
+      if (a === b) f.push(`P2 VARIED   ${e.slug} ${s}: "Next set" is the same set`);
     }
   }
   if (reach !== total) f.push(`P1 REACH    a learner can reach ${reach} of ${total} practice items`);
@@ -93,7 +95,7 @@ function check(w: World): string[] {
   // P3
   for (const [p, s] of w.files) if (p.startsWith("src/app/") && /\bpickPractice\(/.test(code(s))) f.push(`P3 PAGES    ${p} calls the unseeded pickPractice()`);
   const page = code(w.files.get(SKILL_PAGE) ?? "");
-  if (!/pickPracticeFor\([^)]*user\.id,\s*practiceDay\(\)\s*\+\s*setNo\)/.test(page)) f.push("P3 PAGES    the practice page does not call pickPracticeFor(…, user.id, practiceDay() + setNo)");
+  if (!/pickPracticeFor\([^)]*user\.id,\s*history,\s*setNo\)/.test(page)) f.push("P3 PAGES    the practice page does not call pickPracticeFor(…, user.id, history, setNo)");
   // P4
   for (const it of getItems({}).filter((i) => i.skill === "LISTENING")) {
     const id = stableItemId(it);
@@ -137,9 +139,9 @@ const before = (p: string) => execFileSync("git", ["show", `${BEFORE}:${p}`], { 
 const firstListening = () => stableItemId(getItems({}).find((i) => i.skill === "LISTENING")!);
 
 const FAULTS: Record<string, [string, (w: World) => void]> = {
-  "frozen-round": ["P1", (w) => { w.pick = (e, s, n, L) => pickPracticeFor(e, s, n, L, 0); }],
+  "frozen-round": ["P1", (w) => { w.pick = (e, s, n, L) => pickPracticeFor(e, s, n, L, [], 0); }],
   "first-n": ["P1", (w) => { w.pick = (e, s, n) => getItems({ exam: e, skill: s }).slice(0, n); }],
-  "same-for-all": ["P2", (w) => { w.pick = (e, s, n, _L, r) => pickPracticeFor(e, s, n, "everyone", r); }],
+  "same-for-all": ["P2", (w) => { w.pick = (e, s, n, _L, h, k) => pickPracticeFor(e, s, n, "everyone", h, k); }],
   "unseeded-page": ["P3", (w) => { w.files.set(SKILL_PAGE, before(SKILL_PAGE)); }],
   "missing-clip": ["P4", (w) => { w.missingClip.add(firstListening()); }],
   "wrong-url": ["P4", (w) => { w.clipUrl = (id) => `/audio/no/${id}.mp3`; }],

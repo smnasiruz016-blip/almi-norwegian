@@ -20,6 +20,7 @@ import {
   type ProductiveItem,
   type AiFeedback,
 } from "./shared";
+import { BAND_UNIT, MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/no/word-count";
 
 const RATINGS = ["CLEAR", "BORDERLINE", "BELOW"] as const;
 const RATING_LABEL: Record<string, string> = {
@@ -83,7 +84,8 @@ export function ProductiveComposer({
   const d = useMemo(() => readDisplay(item), [item]);
   const writing = isWritingType(item.taskType);
   const isLast = step === items.length - 1;
-  const canGrade = text.trim().length >= 20;
+  // RR-458b D2: the AI floor counts real words only (a row of dashes is not an answer), the same rule as /api/no/grade
+  const canGrade = gradableLength(text) >= MIN_GRADE_CHARS;
 
   async function getFeedback() {
     if (aiBusy || saved || !canGrade) return;
@@ -145,8 +147,9 @@ export function ProductiveComposer({
     );
   }
 
-  const charCount = text.trim().length;
-  const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
+  // RR-458b D1: the official Norskprøven lengths are in words, and `charBand` holds a WORD target (see word-count.ts)
+  const wordCount = countWords(text);
+  const inBand = d.charBand ? wordCount >= d.charBand.min && wordCount <= d.charBand.max : true;
 
   return (
     <div className="space-y-5">
@@ -198,10 +201,10 @@ export function ProductiveComposer({
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
             {writing && d.charBand ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
-                {charCount} characters · target {d.charBand.min}–{d.charBand.max}
+                {wordCount} words · target {d.charBand.min}–{d.charBand.max} {BAND_UNIT}
               </span>
             ) : writing ? (
-              <span className="text-almi-text-muted">{charCount} characters</span>
+              <span className="text-almi-text-muted">{wordCount} words</span>
             ) : (
               <span className="text-almi-text-muted">
                 {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}{" "}
@@ -210,6 +213,12 @@ export function ProductiveComposer({
             )}
           </div>
         </div>
+
+        {!saved && !canGrade && text.trim() ? (
+          <p className="text-xs text-almi-text-muted">
+            AI feedback needs a fuller answer: at least {MIN_GRADE_CHARS} characters of real words (dashes and dots do not count).
+          </p>
+        ) : null}
 
         {selfRate && !saved && (
           <fieldset>

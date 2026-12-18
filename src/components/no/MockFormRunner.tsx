@@ -1,28 +1,36 @@
 "use client";
 
-// RR-443 · the runner for the four AlmiNorwegian mocks: Statsborgerprøven-style A and B, the Norskprøven B1–B2-style
-// written mock, and the Muntlig B1 practice mock.
+// RR-443 · the runner for the AlmiNorwegian mocks: Statsborgerprøven-style A and B, the Norskprøven B1–B2-style written
+// mock and the Muntlig B1 practice mock; RR-458 adds the Norskprøven A1–A2 and A2–B1 written mocks, the Bergenstesten
+// mock and the Samfunnskunnskapsprøven mock (built from the practice bank).
 //
 // - The mock runs as STEPS, each on its own countdown to a fixed end time (a slow tab cannot stretch it). At 0:00 the
-//   step closes on its own and the next one opens; after the last step the mock is submitted automatically. The
-//   learner may end a step early.
-//     · clock "section": one step per section (Statsborgerprøven 60 min; Norskprøven Reading 60, Listening 45,
-//       Writing 75 min).
+//   step closes on its own ("Time is up for this section") and the next one opens; after the last step the mock is
+//   submitted automatically. The learner may end a step early.
+//     · clock "section": one step per section, on that section's minutes.
 //     · clock "task" (Muntlig): one step per task, on that task's speaking seconds (30–90 s).
+// - RR-458 A2 · the deadline survives a reload: it is stored per mock and section in localStorage, with the answers so far
+//   (lib/no/mock-clock.ts). Back on the page with time left, the start page offers "Resume mock" or "Start a new mock".
+//   Back AFTER the deadline, nothing is submitted silently: "Time ran out for this section while you were away", with
+//   "Submit what I had" or "Start this section again".
 // - Listening: each fragment plays ONCE after about 25 s of reading time (PlayOnceFragment). No transcript during the mock.
 // - Speaking answers are TYPED (what you would say) and graded as text, as everywhere in AlmiNorwegian. The page says so.
 // - Nothing is marked until Finish. Then /api/no/mock/submit marks the objective questions against server-held keys and
-//   returns the review material; each writing/speaking answer goes to the EXISTING AI grader (/api/no/grade).
-// - The review shows raw results (x of N; for Statsborgerprøven "x of 32 (the real test needs 24)" as information), every
-//   question with the right option and its explanation, transcripts, and each task's model answer and marking points.
-//   Never an official result, never a pass or fail.
+//   returns the review material; each writing/speaking answer goes to the EXISTING AI grader (/api/no/grade), only if it
+//   holds at least MIN_GRADE_CHARS characters of real words (RR-458b D2: a row of dashes never reaches the AI).
+// - The review shows raw results (x of N; for the knowledge tests "x of N (the real test needs 24/26)" as information),
+//   every question with the right option and its explanation, transcripts, and each task's model answer and marking
+//   points. Never an official result, never a pass or fail.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { MockClientItem, MockFormMeta, MockMark, MockReveal } from "@/lib/no/mocks";
+import { sectionItems, wordTargetLabel } from "@/lib/no/mock-sections";
 import type { PlayState } from "@/lib/no/play-once";
+import { clearMock, resolveAway, resumeView, saveDeadline, saveState, type AwayChoice, type ResumeView } from "@/lib/no/mock-clock";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
+import { countWords, gradableLength, MIN_GRADE_CHARS } from "@/lib/no/word-count";
 
-type Phase = "intro" | "running" | "marking" | "done";
+type Phase = "intro" | "away" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
 interface Step { key: string; label: string; seconds: number; items: MockClientItem[] }
 
@@ -32,7 +40,10 @@ const clock = (s: number) => {
   const ss = String(s % 60).padStart(2, "0");
   return h ? `${h}:${String(m).padStart(2, "0")}:${ss}` : `${m}:${ss}`;
 };
-const words = (t: string) => (t.trim() ? t.trim().split(/\s+/).length : 0);
+const words = countWords; // RR-456: a word must contain a letter or a digit
+// a fragment that had started when the page was left counts as played (no second hearing); one still in its reading time
+// may start again
+const restorePlay = (s: string): PlayState => (s === "starting" || s === "playing" || s === "played" ? "played" : "ready");
 
 export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMeta; items: MockClientItem[]; readSeconds: number }) {
   const sections = form.sections;
@@ -44,10 +55,11 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
       key: s.skill,
       label: `${s.labelNo} (${i + 1}/${sections.length})`,
       seconds: s.minutes * 60,
-      items: items.filter((it) => it.skill === s.skill),
+      items: sectionItems(items, s),
     }));
   }, [form.clock, items, sections]);
-  const hasListening = sections.some((s) => s.skill === "LISTENING");
+  const stepKeys = useMemo(() => steps.map((s) => s.key), [steps]);
+  const hasListening = items.some((i) => i.skill === "LISTENING");
   const hasSpeaking = sections.some((s) => s.skill === "SPEAKING");
   const hasProductive = items.some((i) => !i.objective);
 
@@ -62,6 +74,8 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
   const [reveal, setReveal] = useState<Map<string, MockReveal>>(new Map());
   const [ai, setAi] = useState<Record<string, AiResult>>({});
   const [error, setError] = useState<string | null>(null);
+  const [saved, setSaved] = useState<ResumeView>({ kind: "none" });
+  const [timeUp, setTimeUp] = useState(false);
   const answersRef = useRef(answers);
   answersRef.current = answers;
   const textsRef = useRef(texts);
@@ -71,6 +85,36 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
   const step = steps[idx];
   const remaining = phase === "running" ? Math.max(0, Math.ceil((endsAt - now) / 1000)) : 0;
   const last = idx === steps.length - 1;
+
+  // an unfinished mock in this browser: time left → Resume / Start new; deadline passed while away → the learner chooses
+  useEffect(() => {
+    const v = resumeView(window.localStorage, form.slug, stepKeys, Date.now());
+    setSaved(v);
+    if (v.kind === "expired") {
+      restore(v.saved);
+      setPhase("away");
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [form.slug, stepKeys]);
+
+  function restore(s: { idx: number; answers: Record<string, Record<string, string>>; texts: Record<string, string>; plays: Record<string, string> }) {
+    setIdx(s.idx);
+    setAnswers(s.answers);
+    setTexts(s.texts);
+    setPlays(Object.fromEntries(Object.entries(s.plays).map(([k, v]) => [k, restorePlay(v)])));
+  }
+
+  // the answers so far, kept with the mock (resume after a reload; "Submit what I had")
+  useEffect(() => {
+    if (phase === "running" || phase === "away") saveState(window.localStorage, form.slug, { idx, answers, texts, plays });
+  }, [answers, form.slug, idx, phase, plays, texts]);
+
+  function openStep(i: number, deadline: number) {
+    saveDeadline(window.localStorage, form.slug, steps[i].key, deadline);
+    setIdx(i);
+    setEndsAt(deadline);
+    setNow(Date.now());
+  }
 
   const finish = useCallback(async () => {
     setPhase("marking");
@@ -86,6 +130,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
       setMarks(data.marks ?? []);
       setReveal(new Map((data.reveal ?? []).map((r) => [r.itemId, r])));
       setPhase("done");
+      clearMock(window.localStorage, form.slug, stepKeys);
       // each writing/speaking answer → the existing AI grader, a few at a time
       const queue = items.filter((i) => !i.objective);
       const work = async () => {
@@ -93,7 +138,8 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
           const id = it.id;
           const text = (textsRef.current[id] ?? "").trim();
           if (!text) { setAi((a) => ({ ...a, [id]: { status: "empty" } })); continue; }
-          if (text.length < 20) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
+          // RR-458b D2: real words only, the same floor as /api/no/grade
+          if (gradableLength(text) < MIN_GRADE_CHARS) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
           const speaking = it.skill === "SPEAKING";
           const r = await gradeProductive({
             itemId: id,
@@ -109,21 +155,22 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
       setError(e instanceof Error ? e.message : String(e));
       setPhase("running");
     }
-  }, [form.slug, items]);
+  }, [form.slug, items, stepKeys]);
 
   const endStep = useCallback(() => {
     if (closing.current) return;
     closing.current = true;
+    // at 0:00 while the learner is here: "Time is up for this section" (a press of the button before then is not)
+    setTimeUp(Date.now() >= endsAt);
     if (last) {
       void finish();
     } else {
-      setIdx((i) => i + 1);
-      setEndsAt(Date.now() + steps[idx + 1].seconds * 1000);
-      setNow(Date.now());
+      openStep(idx + 1, Date.now() + steps[idx + 1].seconds * 1000);
     }
     window.scrollTo({ top: 0 });
     setTimeout(() => (closing.current = false), 300);
-  }, [finish, idx, last, steps]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [endsAt, finish, idx, last, steps]);
 
   useEffect(() => {
     if (phase !== "running") return;
@@ -136,9 +183,40 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
   }, [endStep, endsAt, now, phase]);
 
   function start() {
-    setIdx(0);
-    setEndsAt(Date.now() + steps[0].seconds * 1000);
+    clearMock(window.localStorage, form.slug, stepKeys);
+    setAnswers({});
+    setTexts({});
+    setPlays({});
+    setTimeUp(false);
+    setSaved({ kind: "none" });
+    openStep(0, Date.now() + steps[0].seconds * 1000);
+    setPhase("running");
+  }
+
+  function resume() {
+    if (saved.kind !== "running") return;
+    restore(saved.saved);
+    setEndsAt(saved.endsAt);
     setNow(Date.now());
+    setPhase("running");
+  }
+
+  // the learner's explicit choice for a section whose time ran out while they were away (never automatic)
+  function chooseAway(choice: AwayChoice) {
+    const out = resolveAway(choice, idx, steps.map((s) => s.seconds), Date.now());
+    setTimeUp(false);
+    if (out.next === "finish") {
+      void finish();
+      return;
+    }
+    if (choice === "restart") {
+      // the section starts again from the beginning: its answers and fragments are cleared
+      const ids = new Set(steps[idx].items.map((i) => i.id));
+      setAnswers((a) => Object.fromEntries(Object.entries(a).filter(([k]) => !ids.has(k))));
+      setTexts((t) => Object.fromEntries(Object.entries(t).filter(([k]) => !ids.has(k))));
+      setPlays((p) => Object.fromEntries(Object.entries(p).filter(([k]) => !ids.has(k))));
+    }
+    openStep(out.idx, out.endsAt);
     setPhase("running");
   }
 
@@ -149,7 +227,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
         <ul className="mt-3 space-y-1 text-sm text-almi-text">
           {sections.map((s) => (
             <li key={s.skill}>
-              {s.labelNo} · {s.label}: {countOf(items.filter((i) => i.skill === s.skill))}
+              {s.labelNo} · {s.label}: {countOf(sectionItems(items, s))}
               {form.clock === "task" ? ", each with its own speaking time (30–90 seconds)" : `, ${s.minutes} minutes`}
             </li>
           ))}
@@ -158,15 +236,54 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
           {form.clock === "task"
             ? "Each task has its own countdown, which starts when the task opens. At 0:00 the task closes and the next one opens; after the last task your answers are submitted automatically. "
             : `${sections.length > 1 ? "Each part has its own clock" : "The clock starts"} when you press Start. When it reaches 0:00 ${sections.length > 1 ? "the part closes and the next one opens; after the last part" : ""} your answers are submitted automatically. `}
+          The clock keeps running if you leave the page; if its time runs out while you are away, you choose what happens. {" "}
           {hasListening ? `In Lytteforståelse each fragment plays once, after ${readSeconds} seconds of reading time, with no replay and no transcript. ` : ""}
           {hasSpeaking ? "Speaking answers are typed: write what you would say. They are graded as text, not as speech. " : ""}
           Nothing is marked until the end. Then you see your raw result, the explanations
           {hasListening ? ", the transcripts" : ""}
-          {hasProductive ? ", model answers, marking points and AI feedback on your answers" : ""}.
-          {form.passMark ? ` The real Statsborgerprøven has 32 questions and needs ${form.passMark} correct; your result here is shown as practice, not as a pass or fail.` : " This is a practice mock, not an official result and not a pass or fail."}
+          {hasProductive ? ", model answers or marking points and AI feedback on your answers" : ""}.
+          {form.passMark && form.realTest
+            ? ` The real ${form.realTest.name} has ${form.realTest.total} questions, ${form.realTest.scored} of them scored, and needs ${form.passMark} correct; your result here is shown as practice, not as a pass or fail.`
+            : " This is a practice mock, not an official result and not a pass or fail."}
         </p>
-        <button onClick={start} className="mt-5 rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep">
-          Start the mock
+        {saved.kind === "running" ? (
+          <div className="mt-5 flex flex-wrap gap-3">
+            <button onClick={resume} className="rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep">
+              Resume mock
+            </button>
+            <button onClick={start} className="rounded-full border border-almi-bg-peach px-7 py-3 font-semibold text-almi-ink">
+              Start a new mock
+            </button>
+          </div>
+        ) : (
+          <button onClick={start} className="mt-5 rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            Start the mock
+          </button>
+        )}
+        {saved.kind === "running" ? (
+          <p className="mt-2 text-xs text-almi-text-muted">You have an unfinished mock in this browser; its clock is still running.</p>
+        ) : null}
+      </div>
+    );
+  }
+
+  if (phase === "away") {
+    return (
+      <div role="alert" className="rounded-2xl border border-almi-coral/50 bg-almi-paper p-6">
+        <p className="font-semibold text-almi-ink">Time ran out for this section while you were away</p>
+        <p className="mt-2 text-sm text-almi-text">
+          {form.name} · {step.label}. Nothing has been submitted. Choose what happens to this section.
+        </p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <button onClick={() => chooseAway("submit")} className="rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            Submit what I had
+          </button>
+          <button onClick={() => chooseAway("restart")} className="rounded-full border border-almi-bg-peach px-7 py-3 font-semibold text-almi-ink">
+            Start this section again
+          </button>
+        </div>
+        <button onClick={start} className="mt-4 text-sm font-semibold text-almi-coral hover:underline">
+          Or start a new mock
         </button>
       </div>
     );
@@ -176,6 +293,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
 
   const list = step.items;
   const busy = Object.values(plays).some((s) => s === "reading" || s === "starting" || s === "playing");
+  const locked = phase !== "running" || remaining === 0;
   return (
     <div>
       <div className="sticky top-0 z-10 mb-5 flex items-center justify-between gap-3 rounded-xl border border-almi-bg-peach bg-almi-paper/95 px-4 py-3 backdrop-blur">
@@ -186,6 +304,11 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
           {clock(remaining)}
         </span>
       </div>
+      {timeUp ? (
+        <p role="status" className="mb-5 rounded-xl bg-almi-accent/15 px-4 py-3 text-sm font-semibold text-almi-ink">
+          Time is up for this section. Your answers in it count{phase === "marking" ? "; the mock is being marked." : "; the next section has started."}
+        </p>
+      ) : null}
       <div className="space-y-5">
         {list.map((it, i) => (
           <div key={it.id}>
@@ -219,7 +342,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
                             type="radio"
                             name={`${it.id}:${q.id}`}
                             checked={answers[it.id]?.[q.id] === o.id}
-                            disabled={phase !== "running"}
+                            disabled={locked}
                             onChange={() => setAnswers((a) => ({ ...a, [it.id]: { ...(a[it.id] ?? {}), [q.id]: o.id } }))}
                           />
                           <span className="text-almi-text">{o.text}</span>
@@ -229,7 +352,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
                   </fieldset>
                 ))
               ) : (
-                <ProductiveTask it={it} text={texts[it.id] ?? ""} disabled={phase !== "running"} onText={(t) => setTexts((x) => ({ ...x, [it.id]: t }))} />
+                <ProductiveTask it={it} text={texts[it.id] ?? ""} disabled={locked} onText={(t) => setTexts((x) => ({ ...x, [it.id]: t }))} />
               )}
             </div>
           </div>
@@ -250,7 +373,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
 function countOf(list: MockClientItem[]): string {
   const q = list.reduce((n, i) => n + (i.objective ? (i.questions?.length ?? 0) : 0), 0);
   const t = list.filter((i) => !i.objective).length;
-  return q ? `${q} questions` : `${t} tasks`;
+  return q ? `${list.length} tasks, ${q} questions` : `${t} tasks`;
 }
 
 function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; text: string; disabled: boolean; onText: (t: string) => void }) {
@@ -273,7 +396,8 @@ function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; te
         className="w-full rounded-lg border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-ink"
       />
       <p className="text-xs text-almi-text-muted">
-        {n} words{it.wordRange ? ` · aim for ${it.wordRange[0]}–${it.wordRange[1]}` : ""}
+        {n} words{it.wordRange ? ` · ${wordTargetLabel(it.wordRange)}` : ""}
+        {text.trim() && gradableLength(text) < MIN_GRADE_CHARS ? ` · AI feedback needs at least ${MIN_GRADE_CHARS} characters of real words` : ""}
       </p>
     </div>
   );
@@ -304,7 +428,7 @@ function Review({
         <table className="mt-3 w-full text-sm">
           <tbody>
             {form.sections.map((s) => {
-              const its = items.filter((i) => i.skill === s.skill);
+              const its = sectionItems(items, s);
               if (its.some((i) => i.objective)) {
                 const ms = marks.filter((m) => its.some((i) => i.id === m.itemId));
                 const right = ms.filter((m) => m.correct).length;
@@ -377,8 +501,14 @@ function Review({
                   <AiLine r={ai[it.id]} />
                   {r?.modelAnswer ? (
                     <div className="rounded-lg bg-almi-bg-peach/30 p-3">
-                      <p className="font-semibold text-almi-ink">Model answer</p>
-                      <p className="mt-1 whitespace-pre-line text-almi-text">{r.modelAnswer.text}</p>
+                      {r.modelAnswer.comingSoon ? (
+                        <p className="font-semibold text-almi-ink" data-testid="model-answer-coming-soon">Model answer coming soon</p>
+                      ) : r.modelAnswer.text ? (
+                        <>
+                          <p className="font-semibold text-almi-ink">Model answer</p>
+                          <p className="mt-1 whitespace-pre-line text-almi-text">{r.modelAnswer.text}</p>
+                        </>
+                      ) : null}
                       <p className="mt-2 font-semibold text-almi-ink">Marking points</p>
                       <ul className="list-disc pl-5 text-almi-text">
                         {r.modelAnswer.markingPoints.map((p) => <li key={p}>{p}</li>)}
@@ -397,8 +527,8 @@ function Review({
 function AiLine({ r }: { r?: AiResult }) {
   if (!r) return <p className="text-almi-text-muted">AI feedback: on its way…</p>;
   if (r.status === "empty") return <p className="text-almi-text-muted">AI feedback: no answer was written.</p>;
-  if (r.status === "short") return <p className="text-almi-text-muted">AI feedback: the answer is too short to grade (under 20 characters).</p>;
-  if (r.status === "unavailable") return <p className="text-almi-text-muted">AI feedback is not available right now. Compare your answer with the model answer below.</p>;
+  if (r.status === "short") return <p className="text-almi-text-muted">AI feedback: the answer is too short to grade (under {MIN_GRADE_CHARS} characters of real words).</p>;
+  if (r.status === "unavailable") return <p className="text-almi-text-muted">AI feedback is not available right now. Compare your answer with the model answer or marking points below.</p>;
   if (r.status === "error") return <p className="text-almi-coral-deep">AI feedback: {r.message}</p>;
   const f = r.feedback;
   return (

@@ -2,7 +2,7 @@
 // mock where one exists (RR-443). Reading/Listening are free; productive skills carry a Pro badge.
 
 import Link from "next/link";
-import { MOCK_FORMS } from "@/lib/no/mocks";
+import { MOCK_FORMS, isShortMock } from "@/lib/no/mocks";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { examBySlug, SKILL_LABELS } from "@/lib/no/registry";
@@ -76,7 +76,7 @@ export default async function ExamPage({
         </div>
       </section>
 
-      {/* RR-443: only the exams that HAVE a timed mock show one. The old card offered a "full timed mock" for every exam,
+      {/* RR-458: every exam has a timed mock now. RR-443: only the exams that HAVE a timed mock show one. The old card offered a "full timed mock" for every exam,
           which was neither full-length nor timed. */}
       {MOCK_FORMS.filter((f) => f.examSlug === exam.slug).map((f) => (
         <Link
@@ -96,7 +96,7 @@ export default async function ExamPage({
               <p className="mt-2 max-w-xl text-sm text-almi-text">
                 {f.clock === "task"
                   ? "16 speaking tasks, each on its own countdown; answers are typed and graded as text."
-                  : `${f.sections.map((s) => `${s.label} ${s.minutes} min`).join(" · ")}, with a visible countdown.`}{" "}
+                  : `${f.sections.map((s) => `${s.label} ${s.minutes} min`).join(" · ")}, with a visible countdown${isShortMock(f) ? " (a short mock: fewer tasks than the real test)" : ""}.`}{" "}
                 Raw results with explanations at the end, never an official UDI or HK-dir result.
               </p>
             </div>

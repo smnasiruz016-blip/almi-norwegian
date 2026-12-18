@@ -10,9 +10,26 @@ import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { examBySlug, SKILL_LABELS } from "@/lib/no/registry";
 import { isFreeSkill } from "@/lib/no/types";
 import type { NorwegianSkill } from "@/lib/no/types";
-import { pickPracticeFor, practiceDay, stableItemId } from "@/lib/no/items";
+import { pickPracticeFor, practicePoolIds, stableItemId } from "@/lib/no/items";
+import { prisma } from "@/lib/prisma";
 import { PracticeRunner } from "@/components/no/PracticeRunner";
 import { ProductiveComposer } from "@/components/no/ProductiveComposer";
+
+/** RR-463 · the learner's submitted attempts on one pool, oldest first (the sweep's history). A read failure gives an
+ *  empty history (the learner's order from the start), never an error page. */
+async function doneItemIds(userId: string, poolIds: string[]): Promise<string[]> {
+  try {
+    const rows = await prisma.norwegianAttempt.findMany({
+      where: { userId, itemId: { in: poolIds }, submittedAt: { not: null } },
+      orderBy: { createdAt: "asc" },
+      select: { itemId: true },
+    });
+    return rows.map((r) => r.itemId);
+  } catch (e) {
+    console.error("[practice] attempts not read", e instanceof Error ? e.message : String(e));
+    return [];
+  }
+}
 
 export default async function SkillRunnerPage({
   params,
@@ -38,10 +55,14 @@ export default async function SkillRunnerPage({
   const label = SKILL_LABELS[skill];
   const objective = isFreeSkill(skill);
   const locked = !objective && !hasPracticeAccess(user);
-  // RR-443: a set of its own for each learner, changing daily and on "Next set" (pickPracticeFor), so every item of the
-  // bank can appear. Before, every learner saw the same first items (112 of 320 reachable).
+  // RR-443: a set of its own for each learner, so every item of the bank can appear. RR-463: a SWEEP over the learner's
+  // own order: the set is the items they have not done yet in this round (their submitted attempts on this pool, oldest
+  // first), so nothing comes back on a later day until every item has been done; "Next set" moves on through the
+  // undone items.
   const setNo = Math.min(999, Math.max(0, Number.parseInt((await searchParams).set ?? "0", 10) || 0));
-  const items = locked ? [] : pickPracticeFor(exam.exam, skill, objective ? 8 : 4, user.id, practiceDay() + setNo);
+  const history = locked ? [] : await doneItemIds(user.id, practicePoolIds(exam.exam, skill));
+  const items = locked ? [] : pickPracticeFor(exam.exam, skill, objective ? 8 : 4, user.id, history, setNo);
+  const setKey = items.map((it) => stableItemId(it)).join(",");
   const aiKind = skill === "WRITING" || skill === "SPEAKING" ? skill : undefined;
 
   return (
@@ -69,7 +90,7 @@ export default async function SkillRunnerPage({
         </div>
       ) : objective ? (
         <PracticeRunner
-          key={`${practiceDay()}-${setNo}`}
+          key={setKey}
           examName={exam.name}
           skill={skill}
           goalCefr={exam.goalBySkill?.[skill as keyof typeof exam.goalBySkill]}
@@ -90,7 +111,7 @@ export default async function SkillRunnerPage({
         />
       ) : (
         <ProductiveComposer
-          key={`${practiceDay()}-${setNo}`}
+          key={setKey}
           examName={exam.name}
           skill={skill}
           items={items.map((it) => ({

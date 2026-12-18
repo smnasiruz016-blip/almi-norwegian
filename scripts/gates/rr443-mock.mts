@@ -18,11 +18,13 @@
 //  D8 NO TTS    no module reachable from the mock pages uses the browser speech API, TtsAudio, or a TTS/AI SDK
 //  D9 NO LEAK   what a mock page sends holds no answer, explanation, transcript, model answer or marking point
 //  D10 ACCESS   the mock page and its marking route check hasPaidAccess; practice /api/no/submit refuses mock items
-//  D11 TIMES    Statsborgerprøven 60 min; Norskprøven Reading 60, Listening 45, Writing 75; Muntlig one clock per task
+//  D11 TIMES    Statsborgerprøven 60 min; Norskprøven B1–B2 Reading 75, Listening 60, Writing 120 (RR-463: the official
+//               HK-dir times, was the RR-443 command's 60/45/75); Muntlig one clock per task
 //               on the task's own speaking seconds
 //  D12 CLOCK    the runner shows a countdown (role="timer"), ends a step when it reaches 0, and the last step's end
 //               submits the mock; the mock route is posted once, with the whole form
-//  D13 RESULT   raw results only: Statsborgerprøven says "x of 32 (the real test needs 24)"; no pass/fail verdict
+//  D13 RESULT   raw results only: Statsborgerprøven says "x of 32 (the real test needs 24)" (RR-458: Samfunnskunnskapsprøven
+//               26); no pass/fail verdict
 //  D14 AI       writing/speaking answers go to the existing AI grader (gradeProductive → /api/no/grade); no self-rating
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -38,7 +40,7 @@ const PLAYER = "src/components/no/PlayOnceFragment.tsx";
 const LIVE_IMPORT = /^(@anthropic-ai\/sdk|openai|@ai-sdk\/|ai$|edge-tts|microsoft-cognitiveservices-speech-sdk|@google-cloud\/text-to-speech|elevenlabs)/;
 const SPEECH_API = /\bspeechSynthesis\b|\bSpeechSynthesisUtterance\b/;
 const OPTIONS: Record<string, number> = { READING: 4, LISTENING: 3, KNOWLEDGE: 3 };
-const MINUTES: Record<string, number[]> = { "statsborgerproven-a": [60], "statsborgerproven-b": [60], "norskprove-b1b2": [60, 45, 75] };
+const MINUTES: Record<string, number[]> = { "statsborgerproven-a": [60], "statsborgerproven-b": [60], "norskprove-b1b2": [75, 60, 120] };
 const FORM_QUESTIONS: Record<string, number> = { "statsborgerproven-a": 32, "statsborgerproven-b": 32 };
 
 type Summary = Record<string, { counts: Record<string, number> }>;
@@ -156,9 +158,13 @@ function check(w: World): string[] {
   if (/<audio\b|\bcontrols\b|\bloop\b|currentTime\s*=(?!=)|playbackRate/.test(player)) f.push("D5 ONCE      PlayOnceFragment has a control, loop, seek or speed change");
   if (!/mayPlay\(/.test(player)) f.push("D5 ONCE      PlayOnceFragment does not ask mayPlay() before playing");
   // D6
+  // RR-465 (owner, 18 Dec 2026): only these two tasks, whose pack answers were written for the old lengths, may show
+  // "Model answer coming soon" instead of a model answer; any other task without one is still a failure
+  const COMING_SOON = new Set(["NO-SK-MA-01", "NO-SK-MA-02"]);
   for (const it of w.mock.filter((i) => i.skill === "WRITING" || i.skill === "SPEAKING")) {
     const m = it.payload.modelAnswer;
-    if (!m?.text?.trim()) f.push(`D6 MODEL     ${it.title} has no model answer`);
+    if (m?.comingSoon && !COMING_SOON.has(it.title)) f.push(`D6 MODEL     ${it.title} says "coming soon" but only ${[...COMING_SOON].join("/")} may`);
+    if (!m?.text?.trim() && !(m?.comingSoon && COMING_SOON.has(it.title))) f.push(`D6 MODEL     ${it.title} has no model answer`);
     if (!(m?.markingPoints ?? []).length) f.push(`D6 MODEL     ${it.title} has no marking points`);
   }
   if (!/modelAnswer/.test(review) || !/markingPoints/.test(review)) f.push("D6 MODEL     the review does not show the model answer and marking points");
@@ -204,6 +210,7 @@ function check(w: World): string[] {
       continue;
     }
     if (form.clock !== "section") f.push(`D11 TIMES    ${form.slug} is not clocked per section`);
+    if (!(form.slug in MINUTES)) continue; // RR-458: the bank-built mocks are timed by the official table in rr458-mocks.mts
     const got = form.sections.map((s) => s.minutes).join("/");
     if (got !== (MINUTES[form.slug] ?? []).join("/")) f.push(`D11 TIMES    ${form.slug} minutes ${got}, expected ${(MINUTES[form.slug] ?? []).join("/")}`);
   }
@@ -217,7 +224,7 @@ function check(w: World): string[] {
   if ((rc.match(/fetch\("\/api\/no\/mock\/submit"/g) ?? []).length !== 1 || !/form:\s*form\.slug,\s*answers:\s*answersRef\.current/.test(rc)) f.push("D12 CLOCK    the mock is not posted once with the whole form");
   // D13
   for (const form of w.forms) {
-    const want = form.exam === "STATSBORGERPROVEN" ? 24 : null;
+    const want = form.exam === "STATSBORGERPROVEN" ? 24 : form.exam === "SAMFUNNSKUNNSKAP" ? 26 : null; // RR-458: HK-dir 26 of 34
     if (form.passMark !== want) f.push(`D13 RESULT   ${form.slug} pass mark ${form.passMark}, expected ${want}`);
   }
   if (!/\{right\} of \{ms\.length\}/.test(review) || !/the real test needs \$\{form\.passMark\}/.test(review)) f.push("D13 RESULT   the review does not show \"x of N (the real test needs 24)\"");
@@ -266,6 +273,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "live-transcript": ["D5", (w) => patch(w, RUNNER, (s) => s.replace("{it.passages?.map(", "{(it as any).audioScript}{it.passages?.map("))],
   seek: ["D5", (w) => patch(w, PLAYER, (s) => s.replace("a.play()", "a.currentTime = 0; a.play()"))],
   model: ["D6", (w) => { delete firstOf(w, "SPEAKING").payload.modelAnswer; }],
+  "model-coming-soon-other": ["D6", (w) => { const m = firstOf(w, "SPEAKING").payload.modelAnswer!; m.text = ""; m.comingSoon = true; }],
   "review-model": ["D6", (w) => patch(w, RUNNER, (s) => s.replace(/markingPoints/g, "points"))],
   duplicate: ["D7", (w) => { w.mock.push(clone(w.mock[0])); }],
   "practice-title": ["D7", (w) => { w.mock[0].title = [...practiceTitles][0]; }],
