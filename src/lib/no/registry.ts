@@ -37,7 +37,6 @@ export interface ExamMeta {
   skills: NorwegianSkill[];
   knowledge?: boolean; // true = society/citizenship MCQ test (single KNOWLEDGE module)
   lead?: boolean; // citizenship-relevant (Norskprøven B1–B2) — the lead hook
-  mockMinutes: number; // full timed mock duration guidance
 }
 
 // The exams are administered under the HK-dir (the Directorate for Higher Education and Skills);
@@ -79,12 +78,12 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
   {
     exam: "NORSKPROVE_A1A2", track: "GETTING_STARTED", slug: "norskprove-a1a2", name: "Norskprøven A1–A2", cefr: "A1–A2",
     blurb: "The first step on the Norskprøven ladder — everyday Norwegian for work and family life.",
-    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 150,
+    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"],
   },
   {
     exam: "NORSKPROVE_A2B1", track: "PERMANENT_RESIDENCE", slug: "norskprove-a2b1", name: "Norskprøven A2–B1", cefr: "A2–B1",
     blurb: "The A2–B1 Norwegian exam commonly required for permanent residence — Reading, Listening, Written Presentation and Speaking.",
-    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 180,
+    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"],
   },
   {
     exam: "NORSKPROVE_B1B2", track: "CITIZENSHIP", slug: "norskprove-b1b2", name: "Norskprøven B1–B2", cefr: "B1–B2",
@@ -93,12 +92,12 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
     // get no goal here rather than a borrowed one.
     goalBySkill: { SPEAKING: "B1" },
     blurb: "The B1–B2 Norwegian exam taken on the citizenship path — Reading, Listening, Written Presentation and Speaking. Citizenship asks for B1 in the oral part; confirm your own case with UDI.",
-    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], lead: true, mockMinutes: 240,
+    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], lead: true,
   },
   {
     exam: "BERGENSTEST", track: "UNIVERSITY", slug: "bergenstesten", name: "Bergenstesten", cefr: "Higher level",
     blurb: "The higher-level Norwegian test for admission to Norwegian-taught university programmes.",
-    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 300,
+    skills: ["READING", "LISTENING", "WRITING", "SPEAKING"],
   },
 ];
 
@@ -110,12 +109,12 @@ export const KNOWLEDGE_EXAMS: ExamMeta[] = [
   {
     exam: "STATSBORGERPROVEN", track: "CITIZENSHIP", slug: "statsborgerproven", name: "Statsborgerprøven", cefr: "Knowledge test",
     blurb: "The Norwegian citizenship knowledge test — society, history and culture, in multiple-choice form. Required for citizenship in addition to Norskprøven B1–B2.",
-    skills: ["KNOWLEDGE"], knowledge: true, mockMinutes: 30,
+    skills: ["KNOWLEDGE"], knowledge: true,
   },
   {
     exam: "SAMFUNNSKUNNSKAP", track: "PERMANENT_RESIDENCE", slug: "samfunnskunnskapsproven", name: "Samfunnskunnskapsprøven", cefr: "Knowledge test",
     blurb: "The active-citizenship knowledge test used on the permanent-residence path — everyday Norwegian society, in multiple-choice form.",
-    skills: ["KNOWLEDGE"], knowledge: true, mockMinutes: 30,
+    skills: ["KNOWLEDGE"], knowledge: true,
   },
 ];
 

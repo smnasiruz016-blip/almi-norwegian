@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess } from "@/lib/billing/plans";
-import { LISTEN_READ_SECONDS, MOCK_FORMS, mockFormBySlug, mockItemsOf, toClientItem } from "@/lib/no/mocks";
+import { LISTEN_READ_SECONDS, MOCK_FORMS, mockFormBySlug, mockItemsOf, realTestLine, sectionCounts, shortMockNotes, toClientItem } from "@/lib/no/mocks";
 import { MockFormRunner } from "@/components/no/MockFormRunner";
 
 export const dynamic = "force-dynamic";
@@ -26,6 +26,9 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
   const user = await getCurrentUser();
   const items = mockItemsOf(form);
   const total = form.sections.reduce((n, s) => n + s.minutes, 0);
+  const short = shortMockNotes(form);
+  const fromBank = form.source === "bank";
+  const hasModel = items.some((i) => i.payload.modelAnswer?.text);
 
   return (
     <div className="flex flex-1 flex-col bg-almi-bg">
@@ -38,26 +41,48 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
           {form.clock === "task"
             ? `${items.length} speaking tasks, each with its own countdown (about ${total} minutes in all).`
             : `${form.sections.length > 1 ? `${form.sections.length} timed parts` : "One timed part"}, ${total} minutes in all.`}{" "}
-          A visible countdown; at zero your answers are submitted.{" "}
+          A visible countdown; at zero the section ends and your answers in it count.{" "}
           {form.exam === "MUNTLIG_B1"
             ? "At the end: AI feedback on each answer, with the model answer and marking points."
-            : `Raw results at the end, with explanations${form.exam === "STATSBORGERPROVEN" ? "" : ", model answers and marking points"}.`}
-          {form.passMark
-            ? ` The real Statsborgerprøven has 32 questions and needs ${form.passMark} correct; this is practice, not an official result.`
-            : " A practice mock, not an official result and not a pass or fail."}
+            : `Raw results at the end${items.some((i) => i.payload.questions?.some((q) => q.explanation)) ? ", with explanations" : ", with the right answers"}${items.some((i) => !i.payload.questions) ? (hasModel ? ", model answers and marking points" : ", marking points and AI feedback") : ""}.`}{" "}
+          {realTestLine(form) ?? "A practice mock, not an official result and not a pass or fail."}
         </p>
         <ul className="mt-3 space-y-0.5 text-sm text-almi-text">
           {form.sections.map((s) => {
-            const its = items.filter((i) => i.skill === s.skill);
-            const q = its.reduce((n, i) => n + (i.payload.questions?.length ?? 0), 0);
+            const c = sectionCounts(form, s);
             return (
               <li key={s.skill}>
-                {s.labelNo} · {s.label}: {q ? `${q} questions` : `${its.length} tasks`}
+                {s.labelNo} · {s.label}: {c.objective ? `${c.tasks} tasks, ${c.questions} questions` : `${c.tasks} ${c.tasks === 1 ? "task" : "tasks"}`}
                 {form.clock === "task" ? "" : `, ${s.minutes} minutes`}
+                {s.officialTime ? ` (the real section: ${s.officialTasks ? `about ${s.officialTasks} ${s.skill === "KNOWLEDGE" ? "scored questions" : "tasks"}, ` : ""}${s.officialTime})` : ""}
               </li>
             );
           })}
         </ul>
+        {short.length ? (
+          <p className="mt-3 rounded-xl bg-almi-accent/15 px-4 py-3 text-sm text-almi-ink">
+            <span className="font-semibold">Short mock.</span> {short.join("; ")}.
+          </p>
+        ) : null}
+        {form.notIncluded?.length ? (
+          <p className="mt-3 text-xs text-almi-text-muted">Not part of this mock: {form.notIncluded.join("; ")}.</p>
+        ) : null}
+        {fromBank ? (
+          <p className="mt-3 text-xs text-almi-text-muted">
+            Built from the AlmiNorwegian practice bank, so you may have seen some of these tasks in practice.
+          </p>
+        ) : null}
+        {form.official?.length ? (
+          <p className="mt-3 text-xs text-almi-text-muted">
+            Structure and timing from the official pages (read {form.official[0].read}):{" "}
+            {form.official.map((o, i) => (
+              <span key={o.url}>
+                {i ? " · " : ""}
+                <a href={o.url} className="underline" rel="noopener noreferrer" target="_blank">{new URL(o.url).hostname}</a>
+              </span>
+            ))}
+          </p>
+        ) : null}
         {form.sections.some((s) => s.skill === "LISTENING") ? (
           <p className="mt-3 text-xs text-almi-text-muted">Listening is audio only and each fragment plays once.</p>
         ) : null}

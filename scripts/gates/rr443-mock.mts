@@ -22,7 +22,8 @@
 //               on the task's own speaking seconds
 //  D12 CLOCK    the runner shows a countdown (role="timer"), ends a step when it reaches 0, and the last step's end
 //               submits the mock; the mock route is posted once, with the whole form
-//  D13 RESULT   raw results only: Statsborgerprøven says "x of 32 (the real test needs 24)"; no pass/fail verdict
+//  D13 RESULT   raw results only: Statsborgerprøven says "x of 32 (the real test needs 24)" (RR-458: Samfunnskunnskapsprøven
+//               26); no pass/fail verdict
 //  D14 AI       writing/speaking answers go to the existing AI grader (gradeProductive → /api/no/grade); no self-rating
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -204,6 +205,7 @@ function check(w: World): string[] {
       continue;
     }
     if (form.clock !== "section") f.push(`D11 TIMES    ${form.slug} is not clocked per section`);
+    if (!(form.slug in MINUTES)) continue; // RR-458: the bank-built mocks are timed by the official table in rr458-mocks.mts
     const got = form.sections.map((s) => s.minutes).join("/");
     if (got !== (MINUTES[form.slug] ?? []).join("/")) f.push(`D11 TIMES    ${form.slug} minutes ${got}, expected ${(MINUTES[form.slug] ?? []).join("/")}`);
   }
@@ -217,7 +219,7 @@ function check(w: World): string[] {
   if ((rc.match(/fetch\("\/api\/no\/mock\/submit"/g) ?? []).length !== 1 || !/form:\s*form\.slug,\s*answers:\s*answersRef\.current/.test(rc)) f.push("D12 CLOCK    the mock is not posted once with the whole form");
   // D13
   for (const form of w.forms) {
-    const want = form.exam === "STATSBORGERPROVEN" ? 24 : null;
+    const want = form.exam === "STATSBORGERPROVEN" ? 24 : form.exam === "SAMFUNNSKUNNSKAP" ? 26 : null; // RR-458: HK-dir 26 of 34
     if (form.passMark !== want) f.push(`D13 RESULT   ${form.slug} pass mark ${form.passMark}, expected ${want}`);
   }
   if (!/\{right\} of \{ms\.length\}/.test(review) || !/the real test needs \$\{form\.passMark\}/.test(review)) f.push("D13 RESULT   the review does not show \"x of N (the real test needs 24)\"");

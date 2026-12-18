@@ -144,6 +144,6 @@ export type ObjectiveAnswer =
 export interface ProductivePayload {
   stimulus?: string; // context / situation (NB)
   criteria: string[]; // what the answer must show (feeds AI feedback)
-  charBand?: { min: number; max: number }; // writing length guidance
+  charBand?: { min: number; max: number }; // writing length guidance, in WORDS despite the name (RR-458b D1, word-count.ts)
   minSeconds?: number; // speaking guidance
 }

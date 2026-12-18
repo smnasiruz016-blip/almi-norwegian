@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/no/registry";
+import { mockListLine } from "@/lib/no/mocks";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
@@ -48,7 +49,7 @@ const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across every track",
   "Free, unlimited auto-marked Reading, Listening and knowledge-test practice",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official UDI result",
-  "Timed mocks: Statsborgerprøven-style A and B, a Norskprøven B1–B2-style written mock and a Muntlig B1 speaking mock",
+  `A timed mock for every exam: ${mockListLine()}`,
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
