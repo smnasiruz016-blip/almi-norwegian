@@ -20,6 +20,7 @@ import type {
 } from "./types";
 import { stableItemId } from "./item-id";
 import { MOCK_SEEDS } from "./mocks";
+import { sweepKey, sweepSet } from "./sweep";
 
 /** A single authored item, matching the NorwegianItem content fields (no DB id). */
 export interface NorwegianItemSeed {
@@ -235,25 +236,29 @@ export function pickPractice(
 }
 
 /**
- * RR-443 · the whole bank, reachable. pickPractice() was called with no seed, so every learner saw the same first items
- * of each exam + skill (112 of 320). This gives each learner their own order of the WHOLE pool (seeded by learner,
- * exam and skill) and walks it in windows: the round (the day number, plus "Next set") moves the window, so over
- * successive rounds every item of the pool appears. Deterministic: no Math.random.
+ * RR-443 · the whole bank, reachable: each learner has their own order of the WHOLE pool (seeded by learner, exam and
+ * skill). RR-463 · a SWEEP (src/lib/no/sweep.ts): the set is the first items of that order the learner has not done in
+ * their current round (`history` = the item ids of their submitted attempts, oldest first), so no item comes back on a
+ * later day until every item of the pool has been done. `skip` = "Next set" presses: it moves on through the undone items.
+ * (RR-443 moved a window by the day number, which repeated the previous day's "Next set" and skipped windows on days
+ * away.) Deterministic: no Math.random.
  */
 export function pickPracticeFor(
   exam: NorwegianExam,
   skill: NorwegianSkill,
   n: number,
   learnerId: string,
-  round: number,
+  history: readonly string[],
+  skip: number,
 ): NorwegianItemSeed[] {
-  const pool = stableShuffle(getItems({ exam, skill }), hashSeed(`${learnerId}|${exam}:${skill}`));
-  const size = Math.min(Math.max(0, n), pool.length);
-  if (!size) return [];
-  const r = Math.max(0, Math.floor(round));
-  const start = ((r % pool.length) * size) % pool.length;
-  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length]);
+  const pool = getItems({ exam, skill });
+  const byId = new Map(pool.map((it) => [stableItemId(it), it]));
+  const ids = sweepSet({ ids: [...byId.keys()], history, seedKey: sweepKey(learnerId, exam, skill), n, skip });
+  return ids.map((id) => byId.get(id)!);
 }
+
+/** RR-463 · the stable ids of one exam + skill pool (to read the learner's attempts on it). */
+export const practicePoolIds = (exam: NorwegianExam, skill: NorwegianSkill) => getItems({ exam, skill }).map(stableItemId);
 
 /** The day number used as the base practice round: it changes once a day (UTC). */
 export const practiceDay = (now: Date = new Date()) => Math.floor(now.getTime() / 86_400_000);

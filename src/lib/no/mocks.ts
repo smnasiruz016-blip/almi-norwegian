@@ -105,14 +105,21 @@ export interface MockFormMeta {
   notIncluded?: string[];
   /** RR-458: where each official number comes from. */
   official?: OfficialSource[];
+  /** RR-463: pack items (by title) this form leaves out, so the form matches the official structure (the pack keeps them). */
+  omitTitles?: string[];
 }
 
 const READ = "2026-12-18";
 const HKDIR = "https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2";
 export const OFFICIAL = {
   reading: { url: `${HKDIR}/about-the-reading-test`, read: READ, facts: "75 minutes for the whole reading test; two pre-tests of 7–8 tasks, then a main test of about 20 tasks at A1–A2, A2–B1 or B1–B2" },
-  listening: { url: `${HKDIR}/about-the-listening-test`, read: READ, facts: "30–60 minutes; two pre-tests of 7–8 tasks, then a main test of about 20 tasks" },
-  writing: { url: `${HKDIR}/about-the-writing-test`, read: READ, facts: "A1–A2 and A2–B1: 3 tasks in 90 minutes; B1–B2: 2 tasks in 120 minutes; lengths in words" },
+  // RR-463 (read again 2026-12-18): "The listening test lasts between 30 and 60 minutes. The length of the test depends on
+  // which pre-tests and which main test you get." The page gives no separate time per level.
+  listening: { url: `${HKDIR}/about-the-listening-test`, read: READ, facts: "30–60 minutes (the length depends on the pre-tests and main test you get; no time per level); two pre-tests of 7–8 tasks, then a main test of about 20 tasks" },
+  // RR-463 (read again 2026-12-18): B1–B2 "Task 1: Write an e-mail where you give reasons for opinions (around 80 words or
+  // more)", "Task 2: Argue your point of view (choose between two tasks, write around 250 - 350 words)", "You have two hours
+  // for these two tasks." / "The B1-B2 test lasts 2 hours".
+  writing: { url: `${HKDIR}/about-the-writing-test`, read: READ, facts: "A1–A2 and A2–B1: 3 tasks in 90 minutes; B1–B2: 2 tasks in 120 minutes (an e-mail giving reasons for opinions, about 80 words or more; arguing a point of view, about 250–350 words); lengths in words" },
   oral: { url: `${HKDIR}/about-the-oral-communication-test`, read: READ, facts: "about 20–25 minutes, normally in pairs with examiners" },
   samfunn: { url: "https://prove.hkdir.no/en/social-studies-test/read-about-the-test-social-studies", read: READ, facts: "38 questions, 34 of them scored; at most 60 minutes; 26 correct to pass; three options, one correct" },
   statsborger: { url: "https://prove.hkdir.no/en/norwegian-citizenship-test/read-about-the-test-citizenship-test", read: READ, facts: "36 questions, 32 of them scored; at most 60 minutes; 24 correct to pass; three options, one correct" },
@@ -133,7 +140,19 @@ const NORSKPROVE_WRITTEN = (level: "A1–A2" | "A2–B1", exam: "NORSKPROVE_A1A2
   official: [OFFICIAL.reading, OFFICIAL.listening, OFFICIAL.writing, OFFICIAL.oral],
 });
 
-// Section times from the RR-443 command (pack forms) and the official pages (bank forms, RR-458).
+/** RR-463 · the Norskprøven B1–B2 mock on the official HK-dir structure and times (owner decision 18 Dec 2026; it used the
+ *  RR-443 command's 60 / 45 / 75 minutes and 3 writing tasks). Sources, read 2026-12-18:
+ *    Reading 75 minutes      https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-reading-test
+ *    Listening 30–60 minutes https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-listening-test
+ *      (no time per level; the mock gives the official maximum, 60, the longest the real test can last)
+ *    Writing 2 tasks, 120 minutes (2 hours) https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-writing-test
+ *  The two writing tasks are the pack's e-mail giving reasons (NO-SK-MA-01, official task 1) and its opinion piece with
+ *  arguments (NO-SK-MA-02, official task 2); the pack's third task (NO-SK-MA-03, a description) is left out of the form. */
+export const B1B2_MINUTES = { reading: 75, listening: 60, writing: 120 } as const;
+export const B1B2_WRITING_TASKS = 2;
+
+// Section times from the RR-443 command (Statsborgerprøven pack forms) and the official pages (RR-458 bank forms; RR-463
+// Norskprøven B1–B2).
 export const MOCK_FORMS: MockFormMeta[] = [
   {
     slug: "statsborgerproven-a", exam: "STATSBORGERPROVEN", form: "A", name: "Statsborgerprøven-style mock A", kind: "Knowledge test",
@@ -151,10 +170,13 @@ export const MOCK_FORMS: MockFormMeta[] = [
     slug: "norskprove-b1b2", exam: "NORSKPROVE_B1B2", form: "A", name: "Norskprøven B1–B2-style written mock", kind: "Reading, Listening, Writing",
     passMark: null, examSlug: "norskprove-b1b2", clock: "section", source: "pack",
     sections: [
-      { skill: "READING", labelNo: "Leseforståelse", label: "Reading", minutes: 60 },
-      { skill: "LISTENING", labelNo: "Lytteforståelse", label: "Listening", minutes: 45 },
-      { skill: "WRITING", labelNo: "Skriftlig framstilling", label: "Writing", minutes: 75 },
+      { skill: "READING", labelNo: "Leseforståelse", label: "Reading", minutes: B1B2_MINUTES.reading, officialTasks: 20, officialTime: "75 minutes" },
+      { skill: "LISTENING", labelNo: "Lytteforståelse", label: "Listening", minutes: B1B2_MINUTES.listening, officialTasks: 20, officialTime: "30–60 minutes" },
+      { skill: "WRITING", labelNo: "Skriftlig framstilling", label: "Writing", minutes: B1B2_MINUTES.writing, officialTasks: B1B2_WRITING_TASKS, officialTime: "2 hours" },
     ],
+    omitTitles: ["NO-SK-MA-03"],
+    notIncluded: ["the two short pre-tests that route you to a level (this mock is the main test at B1–B2)", "the oral test (practise it in the Muntlig B1 mock)"],
+    official: [OFFICIAL.reading, OFFICIAL.listening, OFFICIAL.writing, OFFICIAL.oral],
   },
   {
     slug: "muntlig-b1", exam: "MUNTLIG_B1", form: "A", name: "Muntlig B1 practice mock", kind: "Speaking (typed)",
@@ -326,10 +348,10 @@ function bankForm(slug: string): BankSeed[] {
 
 export const BANK_MOCK_ITEMS: MockItem[] = MOCK_FORMS.filter((f) => f.source === "bank").flatMap((f) => bankForm(f.slug).map((s) => fromBank(s, f)));
 
-export const mockItemsOf = (f: Pick<MockFormMeta, "exam" | "form"> & { source?: MockFormMeta["source"] }) =>
+export const mockItemsOf = (f: Pick<MockFormMeta, "exam" | "form"> & { source?: MockFormMeta["source"]; omitTitles?: string[] }) =>
   f.source === "bank"
     ? BANK_MOCK_ITEMS.filter((i) => i.exam === f.exam && i.mockForm === f.form)
-    : MOCK_ITEMS.filter((i) => i.exam === f.exam && i.mockForm === f.form);
+    : MOCK_ITEMS.filter((i) => i.exam === f.exam && i.mockForm === f.form && !(f.omitTitles ?? []).includes(i.title));
 
 const MOCK_IDS = new Map(MOCK_ITEMS.map((it) => [mockId(it), it]));
 // a bank objective item in a mock is marked only with its whole form (its id exists nowhere else)
@@ -422,7 +444,7 @@ export interface MockReveal {
 
 /** Mark every objective question of one form against the server-held keys. `answers` is {itemId: {questionId:
  *  optionId}} from the browser; nothing else from the request is used. A question left blank is wrong. */
-export function gradeMockObjective(f: Pick<MockFormMeta, "exam" | "form" | "source">, answers: Record<string, Record<string, string>>) {
+export function gradeMockObjective(f: Pick<MockFormMeta, "exam" | "form" | "source" | "omitTitles">,answers: Record<string, Record<string, string>>) {
   const marks: MockMark[] = [];
   const reveal: MockReveal[] = [];
   for (const it of mockItemsOf(f)) {

@@ -18,7 +18,8 @@
 //  D8 NO TTS    no module reachable from the mock pages uses the browser speech API, TtsAudio, or a TTS/AI SDK
 //  D9 NO LEAK   what a mock page sends holds no answer, explanation, transcript, model answer or marking point
 //  D10 ACCESS   the mock page and its marking route check hasPaidAccess; practice /api/no/submit refuses mock items
-//  D11 TIMES    Statsborgerprøven 60 min; Norskprøven Reading 60, Listening 45, Writing 75; Muntlig one clock per task
+//  D11 TIMES    Statsborgerprøven 60 min; Norskprøven B1–B2 Reading 75, Listening 60, Writing 120 (RR-463: the official
+//               HK-dir times, was the RR-443 command's 60/45/75); Muntlig one clock per task
 //               on the task's own speaking seconds
 //  D12 CLOCK    the runner shows a countdown (role="timer"), ends a step when it reaches 0, and the last step's end
 //               submits the mock; the mock route is posted once, with the whole form
@@ -39,7 +40,7 @@ const PLAYER = "src/components/no/PlayOnceFragment.tsx";
 const LIVE_IMPORT = /^(@anthropic-ai\/sdk|openai|@ai-sdk\/|ai$|edge-tts|microsoft-cognitiveservices-speech-sdk|@google-cloud\/text-to-speech|elevenlabs)/;
 const SPEECH_API = /\bspeechSynthesis\b|\bSpeechSynthesisUtterance\b/;
 const OPTIONS: Record<string, number> = { READING: 4, LISTENING: 3, KNOWLEDGE: 3 };
-const MINUTES: Record<string, number[]> = { "statsborgerproven-a": [60], "statsborgerproven-b": [60], "norskprove-b1b2": [60, 45, 75] };
+const MINUTES: Record<string, number[]> = { "statsborgerproven-a": [60], "statsborgerproven-b": [60], "norskprove-b1b2": [75, 60, 120] };
 const FORM_QUESTIONS: Record<string, number> = { "statsborgerproven-a": 32, "statsborgerproven-b": 32 };
 
 type Summary = Record<string, { counts: Record<string, number> }>;

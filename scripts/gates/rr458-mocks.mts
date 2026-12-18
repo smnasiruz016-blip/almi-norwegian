@@ -40,14 +40,15 @@ const FILES = [RUNNER, COMPOSER, ROUTE, REDIRECT, ...LIST_PAGES, "src/app/mock/[
 
 // the official times, read 18 Dec 2026 (also recorded in src/lib/no/mocks.ts OFFICIAL)
 //  reading 75 min:   https://prove.hkdir.no/en/norwegian-language-test-a1-b2/read-about-the-test-norwegian-A1-B2/about-the-reading-test
-//  listening 30–60:  …/about-the-listening-test (45 sits inside the range)
-//  writing 90 min (A1–A2, A2–B1, 3 tasks): …/about-the-writing-test
+//  listening 30–60:  …/about-the-listening-test (45 sits inside the range; RR-463 B1–B2: 60, the official maximum)
+//  writing 90 min (A1–A2, A2–B1, 3 tasks); 120 min (B1–B2, 2 tasks, RR-463): …/about-the-writing-test
 //  Bergenstesten two parts of 2.5 hours: https://www.folkeuniversitetet.no/en/bergenstesten
 //  Samfunnskunnskapsprøven 60 min, 34 scored of 38, 26 to pass: https://prove.hkdir.no/en/social-studies-test/read-about-the-test-social-studies
 //  Statsborgerprøven 60 min, 32 scored of 36, 24 to pass: https://prove.hkdir.no/en/norwegian-citizenship-test/read-about-the-test-citizenship-test
 const OFFICIAL_MINUTES: Record<string, number[]> = {
   "norskprove-a1a2": [75, 45, 90],
   "norskprove-a2b1": [75, 45, 90],
+  "norskprove-b1b2": [75, 60, 120],
   bergenstesten: [150, 150],
   samfunnskunnskapsproven: [60],
   "statsborgerproven-a": [60],
