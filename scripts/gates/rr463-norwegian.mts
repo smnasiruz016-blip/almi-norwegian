@@ -61,7 +61,7 @@ const WORDS = [
   { title: "NO-SK-MA-02", range: [250, 350], text: "(rundt 250–350 ord)", label: "250–350 words", old: "(120–180 ord)" },
 ];
 // the 320 practice ids at abd0634/df3ea3d (RR-463 changes no practice item): their digest
-const PRACTICE_DIGEST = "6d927ca80b7f04e3";
+const PRACTICE_DIGEST = "2d65a9e4587205e7"; // RR-487: one id moved on purpose, the question that still named Harald V as the King
 
 /** One set, as the practice page asks for it on `day` after `skip` "Next set" presses, with the learner's history. The
  *  RR-443 picker (5 arguments: …, learner, round) took the round = day + "Next set"; the sweep (6: …, learner, history,

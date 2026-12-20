@@ -1049,7 +1049,7 @@
        "options": [
         {
          "id": "a",
-         "text": "Harald V"
+         "text": "Haakon VIII"
         },
         {
          "id": "b",
@@ -1061,7 +1061,7 @@
         }
        ],
        "answer": "a",
-       "explanation": "Harald V, king since 1991."
+       "explanation": "Haakon VIII, king since 28 August 2026."
       }
      ]
     }

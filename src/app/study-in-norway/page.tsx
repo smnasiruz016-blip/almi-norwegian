@@ -15,8 +15,8 @@ export default function StudyHub() {
         <h1 className="text-3xl font-semibold text-almi-ink sm:text-4xl">Study in Norway</h1>
         <p className="mt-3 max-w-2xl text-base text-almi-text">
           Whatever you plan to study in Norway, the step students most often underestimate is the
-          Norwegian-language requirement — Norwegian-taught programmes typically expect around B2, and the
-          Bergenstesten is a common gateway for Norwegian-taught programmes. Choose a field to see the language pathway
+          Norwegian-language requirement — Norwegian-taught programmes typically expect around B2, and some
+          ask for Norskprøven C1 or Bergenstesten. Choose a field to see the language pathway
           and practise honestly for the Norwegian exams — the Norskprøven ladder and Bergenstesten.
         </p>
         <ul className="mt-8 grid gap-3 sm:grid-cols-2">

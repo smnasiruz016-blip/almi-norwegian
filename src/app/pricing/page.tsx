@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
 import { mockListLine } from "@/lib/no/mocks";
+import { PACK_LINE } from "@/lib/no/pack-2026";
 // Family GlobalHeader + GlobalFooter come from the root layout.
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
@@ -13,10 +14,11 @@ export const metadata: Metadata = {
 };
 
 const FEATURES = [
-  "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
-  `A timed mock for every exam, with a countdown: ${mockListLine()}`,
+  "Honest AI feedback on writing and speaking (the AI reads speaking answers as text)",
+  `${PACK_LINE}, with recorded voices, timers and model answers`,
+  `More timed practice: ${mockListLine()}`,
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
-  "Every track — Norskprøven A1–A2, A2–B1 and B1–B2, Bergenstesten, and the Statsborgerprøven / Samfunnskunnskapsprøven knowledge tests",
+  "Every track — Norskprøven A1–A2, A2–B1, B1–B2 and C1, Bergenstesten, and the Statsborgerprøven / Samfunnskunnskapsprøven knowledge tests",
   "100% original material — never copied from official exam papers",
   "Cancel anytime from your account",
 ];

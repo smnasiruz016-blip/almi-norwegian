@@ -1,0 +1,1772 @@
+{
+  "pack": "AlmiNorwegian oral practice pack 2026-12",
+  "built": "2026-12-18",
+  "format_source": "HK-dir oral test page (specs N5). Oral test is mostly paired, ~20–25 min, assessed on fluency, pronunciation, vocabulary, grammar.",
+  "note_en": "Model answers are condensed exemplars of the content and language of a strong answer at the level; in the real test the examiner/partner adds follow-up questions, so speaking time is longer than the model read-aloud. A1–A2, A2–B1, B1–B2 follow the official paper parts. B2–C1 is AlmiNorwegian bridge practice towards Norskprøven C1 Part 2 and must NOT be labelled as an official Norskprøve paper.",
+  "voices": [
+    "nb-NO-PernilleNeural",
+    "nb-NO-FinnNeural"
+  ],
+  "audio_policy": "All prompts, partner lines and model answers are pre-rendered by CC with free Edge TTS voices (no runtime/paid TTS).",
+  "levels": [
+    {
+      "level": "A1-A2",
+      "paper_nb": "Norskprøven A1–A2 muntlig",
+      "official_paper": true,
+      "model_words_target_by_type": {
+        "picture": [
+          40,
+          95
+        ],
+        "opinion": [
+          40,
+          95
+        ],
+        "compare": [
+          40,
+          95
+        ],
+        "discuss": [
+          40,
+          95
+        ]
+      },
+      "tasks": [
+        {
+          "id": "OR-A1A2-01",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Beskrive et bilde (2–3 min)",
+          "prompt_nb": "Se på bildet. Fortell hva du ser.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "Et kjøkken om morgenen. En mor og to barn sitter ved bordet. På bordet er det brød, ost, melk og et fat med epler. En klokke på veggen viser halv åtte. Ute er det mørkt og det snør.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "På bildet ser jeg et kjøkken. Det er morgen, klokka er halv åtte. En mor og to barn sitter ved bordet. De spiser frokost. Jeg ser brød, ost og melk på bordet. Det er også epler. Ute er det mørkt, og det snør. Jeg tror det er vinter. Barna skal kanskje gå på skolen snart. Moren ser litt trøtt ut.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 60,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "A1–A2: short main clauses, present tense, everyday nouns (frokost, bord, vinter). One simple guess ('Jeg tror…') lifts it towards A2.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-02",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Beskrive et bilde (2–3 min)",
+          "prompt_nb": "Se på bildet. Hva skjer her?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "En bussholdeplass i en by. Fem personer venter. En mann har paraply, fordi det regner. En kvinne ser på mobilen. En liten gutt holder pappa i hånden. Bussen kommer, den er rød.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Dette er en bussholdeplass i en by. Det regner, og en mann har paraply. Fem personer venter på bussen. En kvinne ser på mobilen sin. En liten gutt holder pappaen sin i hånden. Nå kommer bussen. Den er rød. Jeg tar også buss hver dag. Jeg tar buss til jobben, og det tar tjue minutter.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 55,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Describe who/what/where; link to own life in one sentence. Possessives (mobilen sin, pappaen sin) are a good A2 marker.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-03",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Beskrive et bilde (2–3 min)",
+          "prompt_nb": "Se på bildet. Beskriv personene og stedet.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En park om sommeren. To venninner sitter på et teppe på gresset. De drikker kaffe og spiser is. En hund løper etter en ball. I bakgrunnen er det trær og en innsjø. Sola skinner.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Bildet viser en park om sommeren. Sola skinner, og det er varmt. To kvinner sitter på et teppe på gresset. De drikker kaffe og spiser is. Jeg tror de er venninner. De smiler og prater. En hund løper etter en ball. Bak dem ser jeg trær og en innsjø. Jeg liker å gå i parken om sommeren.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 57,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Weather, place, activity, feelings. Keep word order after adverbs (Bak dem ser jeg…) — inversion is an A2 strength.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-04",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Beskrive et bilde (2–3 min)",
+          "prompt_nb": "Se på bildet. Fortell om butikken.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "En liten matbutikk. En mann står ved kassen og betaler med kort. Kassereren smiler. I kurven har mannen poteter, fisk og en pose kaffe. Ved døren står et skilt: «Tilbud: bananer 15 kroner kiloen».",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Her ser jeg en liten matbutikk. En mann står ved kassen. Han betaler med kort. Kassereren smiler til ham. I kurven har mannen poteter, fisk og kaffe. Kanskje han skal lage middag. Ved døren er det et skilt. Det står at bananer koster femten kroner kiloen. Det er billig. Jeg handler mat to ganger i uka.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 56,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Numbers and prices said aloud; 'Det står at…' to report a sign. Clear pronunciation of kr/kilo matters.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-05",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Liker du å bo i Norge? Hvorfor eller hvorfor ikke?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Ja, jeg liker å bo i Norge. Naturen er veldig fin, og det er trygt her. Jeg liker å gå på tur i skogen. Men vinteren er lang og mørk, og det er kaldt. Det er også dyrt å kjøpe mat. Jeg har gode kolleger, og de hjelper meg med norsk. Derfor er jeg glad for å bo her.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 59,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Opinion + 2–3 simple reasons with og/men/derfor. A2 = gives a reason, not just yes/no.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-06",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Hva liker du å gjøre i fritiden?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "I fritiden liker jeg å lage mat. Jeg lager ofte mat fra hjemlandet mitt, og noen ganger lager jeg fiskesuppe. Jeg liker også å gå tur med vennene mine. Om sommeren sykler jeg. Om vinteren ser jeg film hjemme. I helgen ringer jeg til familien min. Det er viktig for meg.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 51,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Frequency words (ofte, noen ganger, om sommeren) and inversion after time phrases.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-07",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Hva er viktig for deg i en jobb?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "For meg er det viktig å ha hyggelige kolleger. Jeg vil også ha en god sjef. Lønnen er viktig, fordi jeg må betale husleie. Jeg liker å jobbe om dagen, ikke om natten. Jeg vil gjerne lære nye ting på jobben. Nå jobber jeg i en barnehage, og jeg liker det.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 51,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "'fordi' + reason; modal verbs (vil, må) with infinitive without 'å'.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-08",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Hvilken årstid liker du best? Hvorfor?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Jeg liker sommeren best. Da er det lyst nesten hele døgnet. Det er varmt, og jeg kan bade i sjøen. Jeg har også ferie om sommeren. Høsten er fin, men det regner mye. Vinteren liker jeg ikke så godt, fordi det er mørkt. Men barna mine liker snø!",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 48,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Comparison words (best, ikke så godt) and a contrast with men.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-09",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign livet i byen og livet på landet. Hvor vil du helst bo?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "I byen er det mange butikker og mye buss. Det er lett å finne jobb. Men det er mye støy og mange biler. På landet er det rolig og stille. Det er mye natur. Men det er langt til butikken, og du trenger bil. Jeg vil helst bo i en liten by. Da har jeg både natur og butikker.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 59,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Two sides with men; a short conclusion ('Jeg vil helst…'). Simple comparatives are welcome.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-10",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign mat i Norge og mat i hjemlandet ditt.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "I Norge spiser folk mye brød. Til frokost og lunsj spiser de brødskiver med ost eller pålegg. Middag spiser de tidlig, klokka fem. I hjemlandet mitt spiser vi ris hver dag. Vi spiser middag sent, kanskje klokka åtte. Maten er mer krydret hos oss. Jeg liker norsk fisk, men jeg savner maten fra hjemlandet.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 54,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Describe habits with present tense; 'mer krydret' as a simple comparative; feeling verb (savner).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-11",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Er det bedre å ta buss eller å kjøre bil? Sammenlign.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Buss er billigere enn bil. Du kan lese eller hvile på bussen. Det er også bra for miljøet. Men bussen går ikke alltid når du vil. Med bil er det lett å handle mye mat. Bil er raskere, men det er dyrt med bensin og parkering. Jeg tar buss til jobben og bil i helgene.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 55,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Comparatives (billigere, raskere) + 'enn'. Ending with own practice shows task control.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-12",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign sommer og vinter i Norge.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Om sommeren er det lyst og varmt. Folk er mye ute, og mange har ferie. Om vinteren er det mørkt og kaldt. Det snør, og vi går på ski. Sommeren er lettere for meg, men vinteren er også fin når sola skinner på snøen. Om vinteren drikker jeg mye te.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 50,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Contrast pairs (lyst/mørkt, varmt/kaldt). Inversion after 'Om sommeren/Om vinteren'.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-13",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Samtale i par (2–3 min)",
+          "prompt_nb": "Dere skal planlegge en tur sammen på lørdag. Snakk sammen.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hei! Skal vi gjøre noe sammen på lørdag?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Jeg vil gjerne gå på tur i skogen. Hva synes du?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Når skal vi møtes?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Ja, jeg tar med kaffe og kanelboller."
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Ja, gjerne! Hva vil du gjøre? Tur i skogen er fint, men hva med været? Hvis det regner, kan vi gå på kino. Vi kan møtes klokka elleve ved bussholdeplassen. Jeg tar med matpakke og termos. Tar du med kaffe? Bra, da sees vi på lørdag!",
+          "model_answer_turns_nb": [
+            "Ja, gjerne! Hva vil du gjøre?",
+            "Tur i skogen er fint, men hva med været? Hvis det regner, kan vi gå på kino.",
+            "Vi kan møtes klokka elleve ved bussholdeplassen. Jeg tar med matpakke og termos. Tar du med kaffe?",
+            "Bra, da sees vi på lørdag!"
+          ],
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 46,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "A1–A2 pair task: ask and answer, suggest (kan vi…), agree on time/place. Short turns are fine; questions back to the partner matter.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-14",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Samtale i par (2–3 min)",
+          "prompt_nb": "Dere skal kjøpe en gave til en kollega som har bursdag. Snakk sammen.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Kari har bursdag på fredag. Hva skal vi kjøpe?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Kanskje blomster? Eller sjokolade?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Hvor mye skal vi bruke?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Ja, det er greit. En bok er en god idé."
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Ja, vi må kjøpe noe. Kari liker å lese, så kanskje en bok? Blomster er fint, men de varer ikke lenge. Vi kan bruke to hundre kroner hver. Er det greit for deg? Fint. Jeg kan gå i bokhandelen i morgen, og så kan du kjøpe et kort.",
+          "model_answer_turns_nb": [
+            "Ja, vi må kjøpe noe. Kari liker å lese, så kanskje en bok?",
+            "Blomster er fint, men de varer ikke lenge.",
+            "Vi kan bruke to hundre kroner hver. Er det greit for deg?",
+            "Fint. Jeg kan gå i bokhandelen i morgen, og så kan du kjøpe et kort."
+          ],
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 48,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Suggest, reject politely (men…), agree on price and roles.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A1A2-15",
+          "level": "A1-A2",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Samtale i par (2–3 min)",
+          "prompt_nb": "Dere er nye naboer. Presenter dere for hverandre og snakk om nabolaget.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hei, jeg heter Finn. Jeg bor i nummer fire. Bor du her også?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvor lenge har du bodd her?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Vet du hvor nærmeste butikk er?"
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Hei, Finn! Jeg heter Amina. Ja, jeg bor i nummer seks. Jeg har bodd her i to måneder. Jeg kommer fra Somalia, og jeg jobber på et sykehjem. Ja, butikken ligger rett rundt hjørnet, ved siden av apoteket. Den er åpen til klokka elleve. Hvor jobber du?",
+          "model_answer_turns_nb": [
+            "Hei, Finn! Jeg heter Amina. Ja, jeg bor i nummer seks.",
+            "Jeg har bodd her i to måneder. Jeg kommer fra Somalia, og jeg jobber på et sykehjem.",
+            "Ja, butikken ligger rett rundt hjørnet, ved siden av apoteket. Den er åpen til klokka elleve. Hvor jobber du?"
+          ],
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 47,
+          "model_words_target": [
+            40,
+            95
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Presenting oneself (part 1 skill) inside a pair dialogue; prepositions of place (ved siden av, rundt hjørnet).",
+          "tts_prerender": true
+        }
+      ]
+    },
+    {
+      "level": "A2-B1",
+      "paper_nb": "Norskprøven A2–B1 muntlig",
+      "official_paper": true,
+      "model_words_target_by_type": {
+        "picture": [
+          55,
+          150
+        ],
+        "opinion": [
+          55,
+          150
+        ],
+        "compare": [
+          55,
+          150
+        ],
+        "discuss": [
+          55,
+          150
+        ]
+      },
+      "tasks": [
+        {
+          "id": "OR-A2B1-01",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Snakke om et tema, med bilde som støtte (2–3 min)",
+          "prompt_nb": "Se på bildet. Beskriv det, og fortell hva du tenker om situasjonen.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "Et venterom hos fastlegen. Seks personer sitter og venter. En eldre kvinne holder en krykke. En ung far prøver å roe en baby som gråter. På veggen henger en plakat om influensavaksine. En skjerm viser kønummer 23.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Bildet viser et venterom hos fastlegen. Seks personer sitter og venter, og noen ser slitne ut. En eldre kvinne har en krykke, så hun har kanskje skadet foten. En ung far prøver å roe babyen sin, som gråter. På veggen henger det en plakat om influensavaksine. Jeg tror mange venter lenge her, og det kan være stressende, særlig når man er syk. Selv må jeg ofte vente en halvtime hos legen min, selv om jeg har time. Likevel er jeg fornøyd med fastlegen, fordi hun tar seg god tid.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 89,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "A2–B1: description + interpretation (så hun har kanskje…) + personal experience in past/present. Connectors selv om, likevel, fordi.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-02",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Snakke om et tema, med bilde som støtte (2–3 min)",
+          "prompt_nb": "Se på bildet. Hva skjer, og hvorfor tror du det skjer?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En gate på 17. mai. Barn går i tog med flagg. Et skolekorps spiller. Mange voksne står langs veien og vinker. Noen har på seg bunad. Det er sol, og en gutt spiser pølse.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Dette er 17. mai, nasjonaldagen i Norge. Barna går i barnetog og vifter med flagg, og et skolekorps spiller musikk. Langs veien står mange voksne og vinker, og flere har på seg bunad. Det er sol, og en gutt spiser pølse. Jeg tror folk feirer fordi dagen handler om Grunnloven fra 1814. Første gangen jeg så barnetoget, ble jeg overrasket over hvor mange som var ute. Nå går barna mine i toget selv, og vi spiser is etterpå.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 78,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Explain cause (fordi dagen handler om…), past experience (Første gangen jeg så…, ble jeg…), culture vocabulary (barnetog, bunad, korps).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-03",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Snakke om et tema, med bilde som støtte (2–3 min)",
+          "prompt_nb": "Se på bildet. Beskriv arbeidsplassen og stemningen.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "Et åpent kontorlandskap. Åtte pulter. To personer har hodetelefoner. En gruppe står ved en tavle og diskuterer. Ved vinduet er det et kjøkken med kaffemaskin. En kvinne spiser lunsj alene foran PC-en.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Bildet viser et åpent kontorlandskap med åtte pulter. Noen har hodetelefoner, sannsynligvis fordi det er mye lyd i rommet. En gruppe står ved en tavle og diskuterer et prosjekt, mens en kvinne spiser lunsj alene foran PC-en. Stemningen virker travel, men ganske uformell. Jeg har jobbet på et lignende kontor, og jeg syntes det var vanskelig å konsentrere seg. På den andre siden var det lett å spørre kollegene om hjelp. Jeg ville kanskje foreslått noen stille rom.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 78,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Use of mens/sannsynligvis/virker; balanced view (på den andre siden); conditional (ville foreslått) is a B1 marker.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-04",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Snakke om et tema, med bilde som støtte (2–3 min)",
+          "prompt_nb": "Se på bildet. Fortell hva du ser, og knytt det til ditt eget liv.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En hyttetur på fjellet om vinteren. En familie går på ski. Faren drar en pulk med et lite barn i. I bakgrunnen ligger en liten hytte med røyk fra pipa. Himmelen er blå.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Her ser vi en familie på skitur på fjellet. Faren drar en pulk, og i pulken sitter et lite barn godt pakket inn. Bak dem ligger det en hytte med røyk fra pipa, så noen har sikkert fyrt i ovnen. Himmelen er blå, og det ser ut som en perfekt vinterdag. Jeg lærte å gå på ski for tre år siden, og i begynnelsen falt jeg hele tiden. Nå synes jeg det er morsomt, men jeg går fortsatt ikke så fort. Hyttetur er en typisk norsk tradisjon, og jeg forstår godt hvorfor folk liker det.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 95,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Inference (så noen har sikkert…), past tense narrative, culture comment.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-05",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Mening med begrunnelse (2–3 min)",
+          "prompt_nb": "Bør alle barn gå i barnehage? Begrunn meningen din.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Jeg mener at de fleste barn har godt av å gå i barnehage, men jeg synes ikke det bør være obligatorisk. I barnehagen lærer barna å leke med andre, og barn med foreldre fra andre land lærer norsk tidlig. Det gjør skolestarten lettere. Samtidig er familier forskjellige. Noen foreldre vil være hjemme litt lenger, og det må være lov. Mine to barn begynte i barnehagen da de var ett år, og de snakker nå bedre norsk enn meg! Derfor anbefaler jeg barnehage, men valget bør ligge hos familien.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 88,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Clear position + 2 reasons + counter-point (Samtidig…) + example + conclusion. B1 'mener at / synes ikke'.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-06",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Mening med begrunnelse (2–3 min)",
+          "prompt_nb": "Er det viktig å lære norsk når man bor i Norge? Hvorfor?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Ja, jeg mener det er svært viktig. For det første er det lettere å få jobb når man snakker norsk, selv om mange nordmenn kan engelsk. For det andre blir det enklere å forstå brev fra Nav, skolen og legen. Dessuten blir man bedre kjent med kollegene når man kan småprate i lunsjen. Jeg merket stor forskjell da jeg begynte å snakke norsk på jobben. Det tar tid, og det er ikke alltid lett, men det lønner seg.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 78,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Ordered reasons (For det første / For det andre / Dessuten); concession with selv om; personal evidence.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-07",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Mening med begrunnelse (2–3 min)",
+          "prompt_nb": "Hva mener du om å bruke mobiltelefon i skoletiden?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Jeg synes elevene ikke bør bruke mobilen i timene. Mobilen tar mye oppmerksomhet, og det er vanskelig å konsentrere seg når det plinger hele tiden. I friminuttet er det også bedre at barna leker eller snakker sammen. På den annen side kan mobilen være nyttig hvis læreren bruker den i undervisningen, for eksempel til å ta bilder i naturfag. Så jeg mener mobilen bør ligge i sekken, med mindre læreren sier noe annet.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 73,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Opinion with balancing (På den annen side), example (for eksempel), conditional (med mindre).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-08",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Mening med begrunnelse (2–3 min)",
+          "prompt_nb": "Bør butikker være åpne på søndager? Hva tenker du?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Jeg er egentlig imot at alle butikker skal ha åpent på søndag. Søndagen er en fridag for mange, og de som jobber i butikk, trenger også tid med familien. Dessuten blir det roligere i byen. Men jeg forstår at det kan være praktisk, spesielt for folk som jobber mye i uka. Små butikker som selger mat, kan gjerne være åpne. Da får man kjøpt melk og brød hvis man trenger det.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 71,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Position + reason for workers + concession + compromise proposal.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-09",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign å leie og å eie bolig. Hva passer best for deg?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Når man leier, er det lettere å flytte, og man trenger ikke å betale for reparasjoner. Men husleien kan bli høyere, og utleieren kan si opp kontrakten. Når man eier, bygger man opp sparepenger i boligen, og man kan pusse opp som man vil. Til gjengjeld må man ha egenkapital, og renta kan øke. Akkurat nå leier jeg, fordi jeg ikke har nok egenkapital. Men målet mitt er å kjøpe en liten leilighet om noen år.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 76,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Structured comparison with 'Når man… / Til gjengjeld'. Housing vocabulary (egenkapital, utleier, pusse opp).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-10",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign å handle på nett og i butikk.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Å handle på nett er praktisk, fordi man kan gjøre det hjemme når som helst. Ofte er det også billigere, og man kan sammenligne priser. Dessuten har man angrerett i fjorten dager. I butikken kan man derimot se og prøve varene, og man får hjelp av en selger. Dessuten støtter man lokale butikker. Jeg kjøper klær i butikk, fordi jeg vil prøve dem, men elektronikk kjøper jeg ofte på nett.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 70,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Comparison with derimot; reasons with fordi; consumer vocabulary.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-11",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign skolen i Norge med skolen i et annet land du kjenner.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "I Norge er skolen ganske uformell. Elevene sier fornavnet til læreren, og det er mye gruppearbeid. Barna får ikke karakterer på barneskolen. Da jeg gikk på skolen i Eritrea, var det strengere. Vi sto opp når læreren kom inn, og vi hadde prøver hver uke. Begge systemene har fordeler. Den norske skolen gjør barna selvstendige, mens den skolen jeg gikk på, lærte oss mye disiplin.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 65,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Present vs past (Da jeg gikk… var det…), contrast with mens, balanced conclusion.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-12",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Snakke om et tema (2–3 min)",
+          "prompt_nb": "Sammenlign å jobbe hjemme og å jobbe på kontoret.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Hjemmekontor sparer tid, siden man ikke trenger å reise til jobben. Det er også roligere, og man kan jobbe i sitt eget tempo. Men man kan føle seg ensom, og det er lett å jobbe for mye. På kontoret møter man kollegene, og det er enklere å samarbeide og spørre om hjelp. Jeg liker best en blanding, for eksempel to dager hjemme og tre dager på kontoret.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 67,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "siden/men/og; a practical compromise as conclusion.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-13",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Samtale i par (5–7 min)",
+          "prompt_nb": "Dere skal planlegge en fest for klassen. Diskuter hvor, når og hva dere skal spise.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg synes vi skal ha festen på en restaurant. Hva synes du?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Restaurant er kanskje dyrt, ja. Men hvor skal vi være da?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Og hva med maten? Ikke alle spiser kjøtt."
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Når passer det best, tror du?"
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Restaurant høres hyggelig ut, men jeg er redd det blir for dyrt for noen. Vi kan låne klasserommet eller et rom på biblioteket. Da blir det gratis. Det er et godt poeng. Hva om alle tar med en rett fra hjemlandet sitt? Da får vi mat fra mange land, og vi kan merke rettene, for eksempel «vegetar» eller «uten svinekjøtt». Jeg tror fredag ettermiddag passer best, for da har de fleste fri dagen etter. Skal vi spørre de andre i morgen?",
+          "model_answer_turns_nb": [
+            "Restaurant høres hyggelig ut, men jeg er redd det blir for dyrt for noen.",
+            "Vi kan låne klasserommet eller et rom på biblioteket. Da blir det gratis.",
+            "Det er et godt poeng. Hva om alle tar med en rett fra hjemlandet sitt? Da får vi mat fra mange land, og vi kan merke rettene, for eksempel «vegetar» eller «uten svinekjøtt».",
+            "Jeg tror fredag ettermiddag passer best, for da har de fleste fri dagen etter. Skal vi spørre de andre i morgen?"
+          ],
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 81,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "A2–B1 pair (5–7 min): propose, object politely, build on partner's idea, reach a decision, include others.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-14",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Samtale i par (5–7 min)",
+          "prompt_nb": "Dere skal velge en aktivitet for å bli bedre kjent med nabolaget. Snakk sammen.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Jeg kjenner nesten ingen i blokka vår. Gjør du?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Kanskje vi kunne organisere noe? Hva foreslår du?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Tror du folk vil komme?"
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Nei, jeg hilser bare på noen i trappa. Vi kunne arrangere en dugnad i hagen en lørdag. Da rydder vi sammen, og etterpå kan vi grille. Jeg tror flere kommer hvis vi henger opp et oppslag og skriver det i Facebook-gruppa. Barna kan også hjelpe til, og da kommer foreldrene. Skal vi snakke med styret i borettslaget først?",
+          "model_answer_turns_nb": [
+            "Nei, jeg hilser bare på noen i trappa.",
+            "Vi kunne arrangere en dugnad i hagen en lørdag. Da rydder vi sammen, og etterpå kan vi grille.",
+            "Jeg tror flere kommer hvis vi henger opp et oppslag og skriver det i Facebook-gruppa. Barna kan også hjelpe til, og da kommer foreldrene. Skal vi snakke med styret i borettslaget først?"
+          ],
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 58,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Suggestions with kunne; dugnad/borettslag vocabulary; plan concrete steps.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-A2B1-15",
+          "level": "A2-B1",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Samtale i par (5–7 min)",
+          "prompt_nb": "Dere skal gi råd til en venn som nettopp har flyttet til Norge. Diskuter de viktigste rådene.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "En venn av meg kommer til Norge neste måned. Hva er det viktigste rådet du vil gi?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Hva med jobb? Hvordan kan han finne jobb?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Og vinteren? Den er jo tøff."
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Først må han registrere seg og få fødselsnummer, ellers blir alt vanskelig. Så synes jeg han skal begynne på norskkurs med en gang. Han kan registrere seg hos Nav og lage en CV på norsk. Det hjalp meg mye å jobbe som frivillig, fordi jeg fikk referanser. Ja, han bør kjøpe gode vintersko og ullklær. Og han må gå ut selv om det er mørkt, ellers blir han lei seg. Kanskje vi kan ta ham med på skitur?",
+          "model_answer_turns_nb": [
+            "Først må han registrere seg og få fødselsnummer, ellers blir alt vanskelig. Så synes jeg han skal begynne på norskkurs med en gang.",
+            "Han kan registrere seg hos Nav og lage en CV på norsk. Det hjalp meg mye å jobbe som frivillig, fordi jeg fikk referanser.",
+            "Ja, han bør kjøpe gode vintersko og ullklær. Og han må gå ut selv om det er mørkt, ellers blir han lei seg. Kanskje vi kan ta ham med på skitur?"
+          ],
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 78,
+          "model_words_target": [
+            55,
+            150
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Ordering advice (Først… Så…), modal verbs (må, bør), conditional consequences (ellers…).",
+          "tts_prerender": true
+        }
+      ]
+    },
+    {
+      "level": "B1-B2",
+      "paper_nb": "Norskprøven B1–B2 muntlig",
+      "official_paper": true,
+      "model_words_target_by_type": {
+        "picture": [
+          70,
+          230
+        ],
+        "opinion": [
+          150,
+          260
+        ],
+        "compare": [
+          70,
+          230
+        ],
+        "discuss": [
+          70,
+          230
+        ]
+      },
+      "tasks": [
+        {
+          "id": "OR-B1B2-01",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Mening, med bilde som utgangspunkt (2–3 min)",
+          "prompt_nb": "Se på bildet. Beskriv kort hva du ser, og drøft hva bildet sier om samfunnet vårt.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En kafé der nesten alle sitter alene med mobil eller PC. Ved ett bord sitter to eldre menn og spiller sjakk og ler. En plakat på veggen sier: «Ingen wifi – snakk sammen!».",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Bildet viser en kafé hvor nesten alle sitter alene, bøyd over mobilen eller PC-en. Det eneste unntaket er to eldre menn som spiller sjakk og ler. Ironisk nok henger det en plakat på veggen som oppfordrer folk til å snakke sammen. Jeg tolker bildet som en kommentar til hvordan teknologien har endret de sosiale vanene våre. Vi er tilgjengelige for alle hele tiden, men kanskje mindre til stede der vi faktisk er. Samtidig vil jeg ikke romantisere fortiden; mange av dem som sitter alene, jobber kanskje, eller holder kontakt med familie i utlandet. For min del er mobilen helt avgjørende for å snakke med foreldrene mine. Likevel tror jeg vi har godt av noen skjermfrie soner, slik denne kafeen prøver å skape.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 122,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "B1–B2: move from description to interpretation (Jeg tolker…), nuance (Samtidig vil jeg ikke…), varied syntax and register.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-02",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Mening, med bilde som utgangspunkt (2–3 min)",
+          "prompt_nb": "Se på bildet. Hva viser det, og hvilke utfordringer illustrerer det?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "En liten bygd ved en fjord. Skolen har et skilt: «Nedlagt 2024». Ved bussholdeplassen står en ruteplan med to avganger om dagen. En ung kvinne bærer en flyttekasse inn i en bil.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Bildet viser en liten bygd ved en fjord, og flere detaljer forteller om fraflytting. Skolen er nedlagt, bussen går bare to ganger om dagen, og en ung kvinne bærer flyttekasser inn i en bil. Jeg tror bildet illustrerer en ond sirkel: Når unge mennesker flytter, mister bygda grunnlaget for tjenester, og når tjenestene forsvinner, blir det enda vanskeligere å bli boende. Samtidig finnes det muligheter. Med hjemmekontor kan flere jobbe fra distriktene, forutsatt at det finnes godt bredbånd. Etter min mening bør kommunene satse på barnefamilier, for eksempel med rimelige tomter og fleksibel barnehage. Det er tross alt i distriktene at mye av verdiskapingen skjer.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 105,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Cause–effect chain (Når…, blir…), conditional (forutsatt at), recommendation with 'bør'.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-03",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Mening, med bilde som utgangspunkt (2–3 min)",
+          "prompt_nb": "Se på bildet. Beskriv det, og si hva du mener om temaet det tar opp.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En gjenbruksstasjon en lørdag. Folk leverer møbler, klær og elektronikk. En stor container er full av sofaer i god stand. Ved inngangen er det en bytteboks der folk henter gratis bøker og leker.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Her ser vi en travel gjenbruksstasjon. Folk leverer alt fra klær til elektronikk, og en container er full av sofaer som tilsynelatende er i god stand. Ved inngangen står det en bytteboks der man kan hente bøker og leker gratis. Bildet tar opp hvordan vi forbruker. På den ene siden er det positivt at folk sorterer og leverer avfallet riktig. På den andre siden viser de mange sofaene at vi kaster ting lenge før de er utslitt. Jeg mener at gjenbruk må bli enklere og mer attraktivt enn å kjøpe nytt, for eksempel gjennom flere byttebokser og reparasjonsverksteder. Selv kjøpte jeg nesten alle møblene mine brukt, og det var bra både for lommeboka og for miljøet.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 116,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Two-sided evaluation; adverbs like tilsynelatende; a concrete proposal.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-04",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "picture",
+          "maps_to_nb": "Mening, med bilde som utgangspunkt (2–3 min)",
+          "prompt_nb": "Se på bildet. Hva forteller det om arbeidslivet?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "En byggeplass tidlig om morgenen. Arbeiderne har hjelm og refleksvest. På et skilt står det på norsk, polsk og litauisk: «Sikkerhet først». En verneombudsvest henger på en krok.",
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Bildet viser en byggeplass tidlig om morgenen. Arbeiderne har hjelm og refleksvest, og et skilt med teksten «Sikkerhet først» står på tre språk: norsk, polsk og litauisk. Det sier mye om dagens arbeidsliv. Mange bransjer er avhengige av arbeidskraft fra andre land, og da blir språk et sikkerhetsspørsmål. Hvis man ikke forstår en advarsel, kan det få alvorlige følger. Det er positivt at arbeidsgiveren har tenkt på dette, og at det finnes et verneombud på plassen. Likevel mener jeg at arbeidsgivere også bør tilby norskopplæring, slik at arbeiderne kan delta fullt ut både i arbeidslivet og i samfunnet.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 98,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Inference from detail to general claim; conditional consequences; balanced conclusion with Likevel.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-05",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Ta stilling til en påstand (4–6 min, med forberedelse)",
+          "prompt_nb": "Ta stilling til påstanden: «Alle som bor i Norge, burde ha plikt til å lære norsk.»",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 120,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Jeg er langt på vei enig i påstanden, men jeg vil nyansere ordet «plikt». Det er ingen tvil om at norskkunnskaper er nøkkelen til arbeid, utdanning og deltakelse i demokratiet. Uten språket blir man avhengig av andre, for eksempel når man skal forstå et vedtak fra Nav eller snakke med læreren til barna sine. Derfor er det rimelig at samfunnet stiller krav, særlig når det samtidig tilbyr gratis opplæring. Samtidig må vi huske at situasjonen er ulik. En forsker som er i Norge i to år, eller en eldre person som har flyktet fra krig, har andre forutsetninger enn en ung arbeidsinnvandrer. En absolutt plikt for alle kan derfor bli urettferdig. Dessuten bør kravet følges av fleksible kurs, for eksempel på kveldstid og på nett, slik at det er mulig å kombinere norskopplæring med jobb og familie. Min konklusjon er at det bør være en sterk forventning og et godt tilbud, og at plikten bør knyttes til konkrete rettigheter, slik som permanent opphold og statsborgerskap.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 165,
+          "model_words_target": [
+            150,
+            260
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Position-taking (4–6 min) with qualification (vil nyansere), argument, counter-argument, differentiated conclusion. Register: semi-formal.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-06",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Ta stilling til en påstand (4–6 min, med forberedelse)",
+          "prompt_nb": "Ta stilling til påstanden: «Sosiale medier gjør mer skade enn nytte.»",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 120,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Jeg er bare delvis enig. Mange peker på at sosiale medier kan skape press, særlig blant unge som sammenligner seg med perfekte bilder. I tillegg spres falske nyheter raskt, og algoritmene belønner det som vekker sterke følelser. Likevel mener jeg det er for enkelt å si at skadene er større enn nytten. For mange innvandrere er sosiale medier den viktigste kontakten med familien, og frivillige organisasjoner bruker dem til å samle folk. Problemet er ikke teknologien i seg selv, men hvordan vi bruker den. Derfor bør skolen lære barn kildekritikk, og plattformene må ta større ansvar for innholdet. Jeg ser det også i min egen hverdag. Gjennom en Facebook-gruppe for foreldre i nabolaget fikk jeg vite om leksehjelp, fotballtrening og loppemarked, og jeg ble kjent med flere naboer. Uten den gruppa hadde det tatt mye lenger tid å finne meg til rette. Samtidig merker jeg at jeg bruker mer tid på mobilen enn jeg ønsker, så jeg har slått av varslene om kvelden. Konklusjonen min er at nytten kan være større enn skaden, forutsatt at vi bruker mediene bevisst.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 179,
+          "model_words_target": [
+            150,
+            260
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Partial agreement, concession (Likevel), reframing (Problemet er ikke… men…), conditional conclusion.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-07",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Ta stilling til en påstand (4–6 min, med forberedelse)",
+          "prompt_nb": "Ta stilling til påstanden: «Det burde være gratis å reise kollektivt.»",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 120,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Ved første øyekast virker gratis kollektivtransport som en god idé. Flere ville latt bilen stå, luftkvaliteten i byene ville blitt bedre, og folk med lav inntekt ville fått lettere tilgang til jobb og fritidsaktiviteter. Likevel er jeg skeptisk til at det skal være helt gratis. Billettinntektene betaler en del av driften, og hvis de forsvinner, må pengene tas fra andre gode formål, som skole eller eldreomsorg. Dessuten er pris ikke det eneste som avgjør om folk tar bussen; mange velger bilen fordi bussen går for sjelden eller ikke går dit de skal. Jeg tror det er smartere å satse på hyppigere avganger og billigere månedskort for barn, studenter og pensjonister. Da får vi mye av effekten uten å svekke økonomien. I tillegg bør bussene være pålitelige og ha god plass til barnevogner og rullestoler. Når kollektivtransporten oppleves som det enkleste valget, vil flere bruke den, selv om billetten koster litt. Kvalitet betyr med andre ord ofte mer enn pris.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 159,
+          "model_words_target": [
+            150,
+            260
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Hypothetical forms (ville latt, ville blitt), cost–benefit reasoning, alternative proposal.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-08",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "opinion",
+          "maps_to_nb": "Ta stilling til en påstand (4–6 min, med forberedelse)",
+          "prompt_nb": "Ta stilling til påstanden: «Eldre mennesker bør bo hjemme så lenge som mulig.»",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 120,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Jeg er i utgangspunktet enig. De fleste ønsker å bo hjemme, i trygge omgivelser og nær naboer og familie, og det er ofte både billigere og bedre for livskvaliteten. Med hjemmesykepleie, trygghetsalarm og ny teknologi er det mulig for mange å klare seg lenge. Men «så lenge som mulig» må ikke bety «uansett hva det koster». Noen eldre blir ensomme og isolerte hjemme, og pårørende kan bli utslitt. Jeg har selv sett hvordan en nabo ble mer og mer alene etter at kona døde. For henne ville et omsorgsboligtilbud med fellesskap vært bedre. Det handler også om de ansatte i hjemmetjenesten. Hvis de bare har noen få minutter hos hver bruker, blir det lite tid til samtale og omsorg. Da kan «å bo hjemme» i praksis bety å sitte alene det meste av døgnet. Et godt tilbud må derfor også inneholde dagsenter, besøksvenner og transport, slik at eldre kan delta i fellesskapet. Derfor mener jeg at målet bør være at eldre bor der de har det best, ikke nødvendigvis hjemme.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 170,
+          "model_words_target": [
+            150,
+            260
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Agreement with limits; personal example; reformulated goal as conclusion.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-09",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Mening (2–3 min)",
+          "prompt_nb": "Sammenlign fordeler og ulemper ved å ta høyere utdanning og ved å gå rett ut i arbeid.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "Høyere utdanning gir ofte flere valgmuligheter senere i livet og kan føre til høyere lønn. Man får tid til å fordype seg og bygge et faglig nettverk. Ulempen er at det tar flere år, og mange tar opp studielån. Å gå rett ut i arbeid gir derimot inntekt og praktisk erfaring med en gang, og innenfor mange fagområder er det stor etterspørsel etter fagarbeidere. På den andre siden kan det bli vanskeligere å bytte retning senere. Etter min mening finnes det ikke ett riktig svar; det avhenger av interesser og livssituasjon. I Norge er det heldigvis mulig å ta utdanning også senere i livet.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 104,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Balanced comparison, hedged conclusion (det avhenger av…), relevant vocabulary (fordype seg, fagarbeider).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-10",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Mening (2–3 min)",
+          "prompt_nb": "Sammenlign hvordan man feirer høytider i Norge og i et land du kjenner godt.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "I Norge er jula den store familiehøytiden. Folk pynter tidlig, og mange spiser ribbe eller pinnekjøtt på julaften. Det er en ganske rolig feiring i hjemmet. I Syria, der jeg vokste opp, var den største høytiden id. Da var hele nabolaget i bevegelse; vi besøkte slektninger fra morgen til kveld, og barna fikk penger og nye klær. Felles for begge er at maten og familien står i sentrum. Forskjellen er kanskje at feiringen i Norge er mer privat, mens den jeg kjenner fra Syria, er mer offentlig og utadvendt. Nå feirer vi begge deler, og barna mine synes de er heldige.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 101,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Comparison via 'Felles for begge… Forskjellen er…'; relative clauses; past habitual.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-11",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Mening (2–3 min)",
+          "prompt_nb": "Sammenlign å bo i blokk og i enebolig.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "En leilighet i blokk er gjerne billigere, og den ligger ofte sentralt, nær kollektivtransport og butikker. Vedlikehold av tak og fasade deles med de andre, så man slipper mye arbeid. Til gjengjeld har man mindre plass og kan bli forstyrret av naboene. En enebolig gir mer privatliv og ofte en hage, noe som passer godt for barnefamilier. Samtidig er den dyr, og eieren må ta ansvar for alt vedlikehold selv. Personlig foretrekker jeg blokk så lenge barna er små, fordi vi har en lekeplass i borettslaget og korte avstander til skolen.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 91,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Comparison with gjerne/til gjengjeld/samtidig; relative 'noe som'.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-12",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "compare",
+          "maps_to_nb": "Mening (2–3 min)",
+          "prompt_nb": "Sammenlign å lære et språk på kurs og å lære det gjennom arbeid og hverdagsliv.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 0,
+          "target_speaking_seconds": 150,
+          "model_answer_nb": "På kurs får man en systematisk innføring i grammatikk og uttale, og læreren kan rette feil. Det gir et godt fundament. Ulempen er at klasserommet ikke alltid ligner på virkeligheten; folk snakker fortere og bruker dialekt ute i samfunnet. Gjennom arbeid og hverdagsliv lærer man derimot språket i bruk, og man blir tvunget til å kommunisere. Men det er lett å lære feil som sitter, hvis ingen retter dem. Jeg tror den beste løsningen er en kombinasjon. Selv lærte jeg mest da jeg hadde praksisplass samtidig som jeg gikk på kurs om kvelden.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 93,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Advantages/disadvantages for both; recommendation; personal evidence.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-13",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Meningsutveksling i par (5–7 min)",
+          "prompt_nb": "Utveksle meninger: Bør kommunen bruke penger på en ny svømmehall eller på flere lærere?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Jeg synes kommunen må prioritere svømmehallen. Mange barn kan ikke svømme."
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Men er ikke lærere viktigere for framtida til barna?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Kunne man finne en løsning der man gjør litt av begge deler?"
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Det er et viktig poeng. Svømmeferdigheter kan redde liv, og det er bekymringsfullt hvis mange barn ikke kan svømme. Likevel heller jeg mot flere lærere. Lærertettheten påvirker hver eneste skoledag, mens en svømmehall brukes noen timer i uka. Ja, jeg mener det. Hvis klassene er for store, får de svakeste elevene for lite hjelp. Kanskje. Kommunen kunne samarbeide med nabokommunen om en felles svømmehall og samtidig ansette flere lærere. Da blir kostnaden lavere. Hva tror du innbyggerne ville sagt til det?",
+          "model_answer_turns_nb": [
+            "Det er et viktig poeng. Svømmeferdigheter kan redde liv, og det er bekymringsfullt hvis mange barn ikke kan svømme. Likevel heller jeg mot flere lærere. Lærertettheten påvirker hver eneste skoledag, mens en svømmehall brukes noen timer i uka.",
+            "Ja, jeg mener det. Hvis klassene er for store, får de svakeste elevene for lite hjelp.",
+            "Kanskje. Kommunen kunne samarbeide med nabokommunen om en felles svømmehall og samtidig ansette flere lærere. Da blir kostnaden lavere. Hva tror du innbyggerne ville sagt til det?"
+          ],
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 81,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "B1–B2 exchange of views: acknowledge partner, take a stance, argue, propose compromise, invite response.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-14",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Meningsutveksling i par (5–7 min)",
+          "prompt_nb": "Utveksle meninger: Er det riktig at skolen gir mindre lekser?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Barna mine har nesten ikke lekser lenger. Jeg synes det er dumt."
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Men noen familier har ikke tid eller mulighet til å hjelpe med lekser."
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Så hva er løsningen, tror du?"
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Jeg skjønner hva du mener. Lekser kan gi repetisjon, og foreldrene får se hva barna jobber med. Ja, og det er nettopp derfor jeg er positiv til færre lekser. Hvis læringen avhenger av hjelp hjemme, får barn med høyt utdannede foreldre en fordel. Skolen skal jo utjevne forskjeller. Jeg tror skolen kan gi mer tid til øving i skoletiden, for eksempel leksehjelp på slutten av dagen. Lesing hjemme bør likevel fortsette, for det kan alle gjøre.",
+          "model_answer_turns_nb": [
+            "Jeg skjønner hva du mener. Lekser kan gi repetisjon, og foreldrene får se hva barna jobber med.",
+            "Ja, og det er nettopp derfor jeg er positiv til færre lekser. Hvis læringen avhenger av hjelp hjemme, får barn med høyt utdannede foreldre en fordel. Skolen skal jo utjevne forskjeller.",
+            "Jeg tror skolen kan gi mer tid til øving i skoletiden, for eksempel leksehjelp på slutten av dagen. Lesing hjemme bør likevel fortsette, for det kan alle gjøre."
+          ],
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 76,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Understanding the other view, equity argument, concrete compromise.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B1B2-15",
+          "level": "B1-B2",
+          "official_paper": true,
+          "type": "discuss",
+          "maps_to_nb": "Meningsutveksling i par (5–7 min)",
+          "prompt_nb": "Utveksle meninger: Skal det være lov å ha elsparkesykler til utleie i sentrum?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Elsparkesyklene ligger overalt. Jeg synes de bør forbys."
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Men de er jo et miljøvennlig alternativ til bilen?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvordan kan man løse problemet med ulykker?"
+            }
+          ],
+          "prep_seconds": 0,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Jeg forstår irritasjonen, særlig for blinde og folk med rullestol som snubler i dem. Likevel tror jeg forbud er for drastisk. Ja, i hvert fall hvis de erstatter bilturer. Men mange av turene erstatter kanskje en gåtur eller en trikketur, så miljøgevinsten kan være mindre enn man tror. Jeg ville innført faste parkeringsplasser, lavere fartsgrense i sentrum og strengere kontroll av promillekjøring. Da beholder vi fordelene og reduserer ulempene. Kunne du godtatt en slik løsning?",
+          "model_answer_turns_nb": [
+            "Jeg forstår irritasjonen, særlig for blinde og folk med rullestol som snubler i dem. Likevel tror jeg forbud er for drastisk.",
+            "Ja, i hvert fall hvis de erstatter bilturer. Men mange av turene erstatter kanskje en gåtur eller en trikketur, så miljøgevinsten kan være mindre enn man tror.",
+            "Jeg ville innført faste parkeringsplasser, lavere fartsgrense i sentrum og strengere kontroll av promillekjøring. Da beholder vi fordelene og reduserer ulempene. Kunne du godtatt en slik løsning?"
+          ],
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 75,
+          "model_words_target": [
+            70,
+            230
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Hedging (kanskje), conditional proposals, inviting agreement.",
+          "tts_prerender": true
+        }
+      ]
+    },
+    {
+      "level": "B2-C1",
+      "paper_nb": "AlmiNorwegian bro mot C1 (ikke en offisiell Norskprøve-del)",
+      "official_paper": false,
+      "model_words_target_by_type": {
+        "picture": [
+          110,
+          300
+        ],
+        "opinion": [
+          170,
+          320
+        ],
+        "compare": [
+          170,
+          320
+        ],
+        "discuss": [
+          90,
+          300
+        ]
+      },
+      "tasks": [
+        {
+          "id": "OR-B2C1-01",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "picture",
+          "maps_to_nb": "Bro mot C1: tolke og drøfte et bilde",
+          "prompt_nb": "Bildet beskrives nedenfor. Tolk bildet og drøft hvilke samfunnsspørsmål det reiser.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "Et sykehjem. En robot med skjerm står ved sengen til en eldre kvinne og viser et videoanrop med barnebarnet hennes. I døråpningen står en pleier med telefonen i hånden og ser på klokka.",
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 240,
+          "model_answer_nb": "Bildet framstiller et sykehjemsrom der en robot formidler et videoanrop mellom en eldre kvinne og barnebarnet hennes, mens en pleier står i døråpningen og ser på klokka. Motivet er tvetydig, og det er nettopp det som gjør det interessant. På den ene siden kan teknologien tolkes som en velsignelse: Den gjør det mulig for familien å være til stede tross geografisk avstand, og den kan avlaste personalet. På den andre siden kan pleierens blikk mot klokka leses som et tegn på tidspress, og roboten som et symptom på en omsorgssektor som ikke lenger har tid til menneskelig nærhet. Spørsmålet bildet reiser, er dermed ikke om vi skal bruke velferdsteknologi, men hva den skal erstatte. Etter mitt skjønn bør teknologien frigjøre tid til omsorg, ikke legitimere at den reduseres. Gitt den demografiske utviklingen, med flere eldre og færre yrkesaktive, er dette et av de viktigste prioriteringsspørsmålene i årene som kommer.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 149,
+          "model_words_target": [
+            110,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "C1 bridge: interpretation of ambiguity, abstract framing (Spørsmålet … er ikke om … men …), precise vocabulary (avlaste, legitimere, prioriteringsspørsmål), cohesive argument.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-02",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "picture",
+          "maps_to_nb": "Bro mot C1: tolke og drøfte et bilde",
+          "prompt_nb": "Bildet beskrives nedenfor. Hva uttrykker det, og hvordan vurderer du budskapet?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En plakat fra en kampanje: Et stort, grønt fotavtrykk som er laget av hundrevis av små flybilletter. Teksten sier: «Hvor langt er langt nok?»",
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 240,
+          "model_answer_nb": "Plakaten spiller på begrepet «fotavtrykk» på en effektfull måte: Et grønt fotavtrykk, som vanligvis assosieres med bærekraft, er satt sammen av flybilletter, altså et av de mest klimabelastende forbruksvalgene vi tar som enkeltpersoner. Spørsmålet «Hvor langt er langt nok?» kan forstås både bokstavelig, om reiseavstand, og billedlig, om hvor mye vi er villige til å forbruke før vi tar konsekvensene alvorlig. Jeg synes budskapet er treffende fordi det utfordrer selvbildet til mange som oppfatter seg som miljøbevisste, men som flyr mye. Samtidig er kampanjen noe moraliserende. Den legger ansvaret på individet, mens de store utslippskuttene i stor grad avhenger av politiske rammer, for eksempel avgifter og utbygging av tog. Effektiv klimapolitikk krever etter min mening begge deler: bevisste forbrukere og strukturer som gjør det klimavennlige valget til det enkleste.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 129,
+          "model_words_target": [
+            110,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Analysis of rhetoric (spiller på, bokstavelig/billedlig), evaluation with reservation, individual vs structural argument.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-03",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "picture",
+          "maps_to_nb": "Bro mot C1: tolke og drøfte et bilde",
+          "prompt_nb": "Bildet beskrives nedenfor. Drøft hva situasjonen sier om språk og integrering.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": "Et legekontor. En lege, en pasient og en tolk som deltar på skjerm. Pasienten ser usikker ut. På bordet ligger en brosjyre på lettlest norsk.",
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 240,
+          "model_answer_nb": "Situasjonen på bildet illustrerer hvor sentralt språk er for likeverdige tjenester. Legen, pasienten og en skjermtolk forsøker å oppnå felles forståelse, men pasientens usikre uttrykk antyder at kommunikasjonen ikke er friksjonsfri. Bruk av kvalifisert tolk er et viktig rettssikkerhetsprinsipp i helsetjenesten; misforståelser om diagnose eller medisinering kan få alvorlige følger. Samtidig viser brosjyren på lettlest norsk at målet også er at pasienten etter hvert skal klare seg selv. Her ligger et dilemma: For lite tolkebruk kan svekke pasientsikkerheten, mens for mye kan i verste fall redusere motivasjonen til å lære norsk. Jeg mener likevel at sikkerheten må veie tyngst i helsesituasjoner. Språkopplæringen må skje andre steder, men begge deler bør ses i sammenheng som ledd i samme integreringspolitikk.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 118,
+          "model_words_target": [
+            110,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Dilemma framing, weighing principles (veie tyngst), formal register.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-04",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "picture",
+          "maps_to_nb": "Bro mot C1: tolke og drøfte et bilde",
+          "prompt_nb": "Bildet beskrives nedenfor. Tolk bildet og vurder om utviklingen det viser, er positiv.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": "En gammel fabrikkhall er gjort om til et kulturhus med bibliotek, kafé og arbeidsplasser for gründere. Utenfor står en informasjonstavle om fabrikkens historie fra 1890 til 1990.",
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 240,
+          "model_answer_nb": "Bildet viser en tidligere fabrikkhall som har fått nytt liv som kulturhus, med bibliotek, kafé og kontorplasser for gründere, mens en informasjonstavle minner om industrihistorien. Det illustrerer overgangen fra et samfunn basert på industriproduksjon til et samfunn der kunnskap, tjenester og kultur står sterkere. Jeg vurderer gjenbruken som overveiende positiv. Den bevarer kulturminner, den er mer ressursvennlig enn å rive og bygge nytt, og den skaper møteplasser som er åpne for alle. Likevel bør man ikke overse at slike prosjekter av og til bidrar til gentrifisering, der boligprisene stiger og de opprinnelige innbyggerne presses ut. Et vellykket kulturhus bør derfor ikke bare være et utstillingsvindu for den nye økonomien, men også et sted der de som bodde der før, kjenner seg igjen.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 122,
+          "model_words_target": [
+            110,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Historical framing, overall evaluation with a reservation, advanced vocabulary (gentrifisering, kulturminner).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-05",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "opinion",
+          "maps_to_nb": "Bro mot C1: argumentere for eller mot en påstand (jf. C1 del 2, oppgave 3)",
+          "prompt_nb": "Argumenter for eller mot påstanden: «Kunstig intelligens vil gjøre det unødvendig å lære fremmedspråk.»",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Jeg er uenig i påstanden, selv om jeg anerkjenner at maskinoversettelse har blitt imponerende god. I mange praktiske situasjoner, for eksempel når man skal bestille mat eller lese en bruksanvisning, er verktøyene allerede tilstrekkelige. Men språk er langt mer enn overføring av informasjon. Gjennom språket får vi tilgang til humor, undertekst og kulturelle referanser som en oversettelse ofte mister. Dessuten bygger tillit mellom mennesker i stor grad på at man gjør en innsats for å forstå hverandre direkte; en samtale gjennom en app blir sjelden like personlig. Det finnes også et demokratisk argument: Den som er avhengig av et verktøy for å forstå samfunnet rundt seg, er sårbar for feil og manipulasjon. Endelig er språklæring en kognitiv og personlig investering i seg selv. Den som lærer et nytt språk, trener hukommelse og oppmerksomhet og får et nytt perspektiv på sitt eget morsmål. Slike gevinster kan ikke delegeres til en maskin. Kunstig intelligens vil sannsynligvis endre hvordan vi lærer språk, men den vil ikke gjøre språklæring overflødig. Snarere tvert imot kan den gjøre læringen mer tilgjengelig.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 175,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "C1-style argument: concession, several distinct arguments (cultural, relational, democratic), nuanced conclusion (Snarere tvert imot).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-06",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "opinion",
+          "maps_to_nb": "Bro mot C1: argumentere for eller mot en påstand (jf. C1 del 2, oppgave 3)",
+          "prompt_nb": "Argumenter for eller mot påstanden: «Fire dagers arbeidsuke bør innføres for alle.»",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Påstanden er forlokkende, men formuleringen «for alle» gjør at jeg må stille meg kritisk. Det finnes gode argumenter for kortere arbeidsuke: Tilhengerne viser til forsøk som tyder på at produktiviteten kan opprettholdes, og mer fritid kan gi bedre helse og mer likestilt fordeling av omsorgsarbeid. I kunnskapsyrker der resultatet ikke måles i timer, kan modellen trolig fungere godt. Men i sektorer som helse, skole og transport er arbeidet knyttet til tid og bemanning. Der vil en fire dagers uke enten kreve flere ansatte, som vi allerede mangler, eller føre til dårligere tjenester. En generell innføring kan dermed forsterke bemanningskrisen. Det er også verdt å merke seg at et lovpålagt krav kan svekke partenes ansvar for å finne gode lokale løsninger, og at bedrifter i konkurranseutsatte bransjer kan få problemer hvis kostnadene øker raskere enn hos konkurrentene i utlandet. Samtidig bør forsøk med kortere arbeidstid oppmuntres, slik at vi får et bedre kunnskapsgrunnlag. Jeg mener derfor at arbeidstid bør avtales bransjevis gjennom trepartssamarbeidet, slik norsk arbeidsliv tradisjonelt har løst slike spørsmål, framfor gjennom en universell regel.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 175,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Critique of the claim's scope, sector-based reasoning, institutional solution; hedging (antyder, trolig).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-07",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "opinion",
+          "maps_to_nb": "Bro mot C1: argumentere for eller mot en påstand (jf. C1 del 2, oppgave 3)",
+          "prompt_nb": "Argumenter for eller mot påstanden: «Skolen bør legge mindre vekt på karakterer.»",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Jeg slutter meg i hovedsak til påstanden. Karakterer gir en enkel og sammenlignbar tilbakemelding, og de er nødvendige ved opptak til videre utdanning. Men når karakteren blir det viktigste, risikerer vi at elevene lærer for prøven snarere enn for forståelsen. Mange elever opplever dessuten et prestasjonspress som går ut over både motivasjon og psykisk helse. Underveisvurdering, der læreren forklarer hva eleven mestrer og hva som er neste steg, regnes av mange fagfolk som et godt redskap for læring. Samtidig vil jeg advare mot å fjerne karakterer helt i ungdomsskolen; uten dem blir opptaket til videregående mindre forutsigbart og kanskje mer urettferdig. Et annet poeng er at karakterer gir begrenset informasjon. Tallet 4 forteller lite om hva eleven faktisk mestrer, og hva som må forbedres. En presis kommentar, skriftlig eller muntlig, gir eleven et langt bedre grunnlag for å arbeide videre. Det gjelder ikke minst for elever som strever. Min konklusjon er derfor at skolen bør vektlegge læringsfremmende tilbakemelding i hverdagen, men beholde karakterene som et avsluttende og nøkternt mål. Slik får vi det beste fra begge systemene.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 177,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Weighted agreement, evidence reference without invented numbers, warning against extreme solution, precise conclusion.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-08",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "opinion",
+          "maps_to_nb": "Bro mot C1: argumentere for eller mot en påstand (jf. C1 del 2, oppgave 3)",
+          "prompt_nb": "Argumenter for eller mot påstanden: «Turisme gjør mer skade enn nytte i norske lokalsamfunn.»",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Etter min vurdering er påstanden for unyansert. Det er ubestridelig at masseturisme kan belaste små samfunn: Smale veier blir overfylt, naturstier slites ned, og boligmarkedet presses når leiligheter brukes til korttidsutleie. Innbyggerne kan oppleve at stedet deres blir en kulisse. Likevel er turisme i mange distrikter et av få næringsgrunnlag som gjør det mulig å opprettholde butikker, restauranter og arbeidsplasser hele året. Spørsmålet er derfor ikke om turisme er bra eller dårlig, men hvordan den styres. Lokale besøksbidrag, kanalisering av trafikk og krav til miljøsertifisering er eksempler på virkemidler som kan sikre at gevinsten blir værende lokalt, samtidig som belastningen begrenses. Det virker også som om innbyggernes holdning til turismen i stor grad avhenger av om de opplever å ha innflytelse. Når lokalsamfunnet selv er med på å bestemme hvor mange som skal komme, hvor de skal parkere og hvilke steder som skal skjermes, øker trolig aksepten. Turismen bør derfor forvaltes nedenfra, ikke bare markedsføres ovenfra. Med god forvaltning kan turismen være en ressurs snarere enn en byrde. Det forutsetter imidlertid at kommunene får verktøy og ressurser til å styre utviklingen.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 181,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Reframing the question, concrete policy instruments, formal cohesion.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-09",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "compare",
+          "maps_to_nb": "Bro mot C1: sammenligne synspunkter",
+          "prompt_nb": "Sammenlign synet på arbeid i Norge med synet på arbeid i et annet samfunn du kjenner. Drøft forskjellene.",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "I Norge står arbeid sentralt både økonomisk og moralsk; arbeidslinja innebærer at det skal lønne seg å jobbe, og velferdsordningene er bygd rundt den. Samtidig er norsk arbeidsliv kjennetegnet av flate strukturer, høy grad av tillit og en forventning om balanse mellom jobb og fritid. I Polen, der jeg arbeidet i ti år, opplevde jeg et mer hierarkisk arbeidsliv. Lederen tok beslutningene, og overtid var nærmest en selvfølge for å vise lojalitet. Begge modellene har styrker. Den norske gir rom for medvirkning og selvstendighet, mens den polske, slik jeg kjente den, ga tydelige ansvarslinjer. Forskjellene kan trolig forklares med ulik historie, fagforeningenes stilling og velferdsstatens rolle. Samtidig er det viktig ikke å overdrive forskjellene. Også i Norge finnes det hierarkiske arbeidsplasser, og også i Polen har mange bedrifter blitt flatere og mer internasjonale de siste tiårene. Generaliseringer om nasjonale arbeidskulturer bør derfor brukes med forsiktighet. Personlig har jeg satt pris på den norske tilliten, selv om det tok tid å venne seg til at sjefen spør om min mening. Begge erfaringene har likevel gjort meg til en bedre arbeidstaker.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 179,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Comparison with explanatory hypotheses, cultural reflection, precise concepts (arbeidslinja, medvirkning).",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-10",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "compare",
+          "maps_to_nb": "Bro mot C1: sammenligne synspunkter",
+          "prompt_nb": "Sammenlign argumentene for og mot å senke stemmerettsalderen til 16 år ved lokalvalg.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Tilhengerne av lavere stemmerettsalder peker på at 16-åringer allerede tar viktige valg, betaler skatt hvis de jobber, og er direkte berørt av kommunale beslutninger om skole, kollektivtransport og fritidstilbud. De hevder også at tidlig deltakelse kan skape varige stemmevaner. Motstanderne mener på sin side at myndighetsalderen bør henge sammen med stemmeretten; hvis man ikke er myndig, bør man heller ikke velge dem som styrer. Noen frykter dessuten at unge velgere blir lettere påvirket. Det finnes også et praktisk argument. Ved lokalvalg kan unge velgere løfte saker som ellers lett blir oversett, som tilbud for ungdom, skoleveier og kollektivtransport på kveldstid. Motstanderne vil imidlertid hevde at slike interesser allerede ivaretas gjennom ungdomsråd og elevråd. Etter min mening er argumentet om berørthet sterkt ved lokalvalg, der sakene ligger nær hverdagen. Samtidig er prinsippet om sammenheng mellom rettigheter og myndighet tungtveiende. Jeg heller mot å tillate stemmerett for 16-åringer ved lokalvalg, men ikke ved stortingsvalg. Uansett bør skolen styrke opplæringen i demokrati, slik at unge velgere er godt forberedt når de får stemmerett.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 170,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Reported argumentation (peker på, hevder, mener på sin side), evaluation of argument strength, differentiated position.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-11",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "compare",
+          "maps_to_nb": "Bro mot C1: sammenligne synspunkter",
+          "prompt_nb": "Sammenlign privat og offentlig finansiering av kultur. Hvilken modell foretrekker du?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "Offentlig finansiering gir kulturlivet en viss uavhengighet av markedet. Den gjør det mulig å satse på smale uttrykk, minoritetsspråk og distriktene, som ellers ikke ville fått publikum nok til å bære seg økonomisk. Ulempen er at politikere og byråkrater får innflytelse over hva som regnes som verdifull kultur, og at kulturlivet blir sårbart for budsjettkutt. Privat finansiering, gjennom sponsorer, stiftelser eller billettinntekter, kan gi større dynamikk og publikumsorientering. Men den kan også føre til at kommersielle hensyn styrer, og at sponsorer unngår kontroversielle prosjekter. Et tredje hensyn er tilgjengelighet. Offentlig støtte kan holde billettprisene nede og sikre et tilbud også utenfor de store byene, mens en ren markedsmodell lett fører til at kulturen konsentreres der publikum og kjøpekraft er størst. Samtidig kan private aktører bidra med nyskaping og risikovilje som offentlige institusjoner ikke alltid har. Jeg foretrekker en blandingsmodell med et solid offentlig grunnlag og armlengdes avstand mellom politikk og faglige beslutninger, supplert med privat støtte der det ikke truer den kunstneriske friheten. Kultur er et fellesgode, og finansieringen bør speile det.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 172,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Systematic comparison, key concept (armlengdes avstand), clear preference with conditions.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-12",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "compare",
+          "maps_to_nb": "Bro mot C1: sammenligne synspunkter",
+          "prompt_nb": "Sammenlign det å bo i et land med høy tillit og det å bo i et land med lav tillit til myndighetene.",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": null,
+          "prep_seconds": 300,
+          "target_speaking_seconds": 300,
+          "model_answer_nb": "I et høytillitssamfunn som Norge kan myndighetene i stor grad basere seg på frivillig etterlevelse; folk betaler skatt, følger smittevernråd og leverer inn hittegods uten stor kontroll. Det reduserer kostnader og gjør hverdagen enklere. I et lavtillitssamfunn må både stat og innbyggere bruke mer energi på å sikre seg: Man stoler mer på familie og nettverk enn på institusjoner, og korrupsjon kan bli en strategi for å få ting gjort. Jeg har erfaring fra begge, og overgangen var påfallende. Det tok tid før jeg turte å ringe en offentlig etat uten å kjenne noen der. Høy tillit har likevel en bakside. Den kan gjøre oss naive overfor svindel, og den kan føre til at nyankomne, som har gode grunner til å være skeptiske, blir misforstått når de stiller kritiske spørsmål. Samtidig er tillit ikke en naturlov. Den bygges over tid gjennom åpenhet og rettferdig behandling, og den kan svekkes hvis innbyggerne opplever at reglene ikke gjelder likt for alle. Derfor er åpenhet og likebehandling den beste investeringen et samfunn kan gjøre i sin egen tillit.",
+          "model_answer_turns_nb": null,
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 175,
+          "model_words_target": [
+            170,
+            320
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Contrastive analysis, abstract nouns (etterlevelse, tillit), personal reflection, conditional warning.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-13",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "discuss",
+          "maps_to_nb": "Bro mot C1: drøfting med samtalepartner",
+          "prompt_nb": "Drøft med samtalepartneren: Bør staten regulere hvor mye barn bruker skjerm?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg mener staten bør innføre klare regler, for eksempel en aldersgrense for sosiale medier."
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Men er ikke dette foreldrenes ansvar?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Hvordan skulle en aldersgrense i så fall håndheves?"
+            }
+          ],
+          "prep_seconds": 300,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Jeg skjønner bekymringen, og jeg er enig i at dette ikke kan overlates til den enkelte familie alene. Plattformene er utviklet for å fange oppmerksomhet, og foreldre står ofte svakt mot det. Foreldrene har selvsagt hovedansvaret, men nettopp derfor trenger de drahjelp. En nasjonal aldersgrense kan fungere som en felles norm, slik at ingen barn blir den eneste uten tilgang. Det er den svake siden ved forslaget. Sikker aldersverifisering reiser personvernspørsmål, og barn er flinke til å omgå sperrer. Jeg tror likevel at en grense, kombinert med krav til plattformene om å verifisere alder på en personvernvennlig måte, vil ha en normerende effekt, selv om den ikke blir perfekt håndhevet. Ser du noen bedre alternativer?",
+          "model_answer_turns_nb": [
+            "Jeg skjønner bekymringen, og jeg er enig i at dette ikke kan overlates til den enkelte familie alene. Plattformene er utviklet for å fange oppmerksomhet, og foreldre står ofte svakt mot det.",
+            "Foreldrene har selvsagt hovedansvaret, men nettopp derfor trenger de drahjelp. En nasjonal aldersgrense kan fungere som en felles norm, slik at ingen barn blir den eneste uten tilgang.",
+            "Det er den svake siden ved forslaget. Sikker aldersverifisering reiser personvernspørsmål, og barn er flinke til å omgå sperrer. Jeg tror likevel at en grense, kombinert med krav til plattformene om å verifisere alder på en personvernvennlig måte, vil ha en normerende effekt, selv om den ikke blir perfekt håndhevet. Ser du noen bedre alternativer?"
+          ],
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 115,
+          "model_words_target": [
+            90,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "C1 bridge discussion: concede, add nuance, address implementation, invite counter-proposals.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-14",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "discuss",
+          "maps_to_nb": "Bro mot C1: drøfting med samtalepartner",
+          "prompt_nb": "Drøft med samtalepartneren: Er det riktig å bygge vindkraft i uberørt natur?",
+          "prompt_voice": "nb-NO-PernilleNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Vi trenger mer fornybar energi. Da må vi akseptere vindturbiner i naturen."
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Men naturinngrep er jo også et klimaproblem, er det ikke?"
+            },
+            {
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvor går grensen, synes du?"
+            }
+          ],
+          "prep_seconds": 300,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Jeg deler målet om mer fornybar energi, men jeg er ikke sikker på at vindkraft på land er det beste virkemiddelet overalt. Nettopp. Inngrep i myr og fjellområder kan frigjøre karbon og ødelegge leveområder, og i reindriftsområder berører det samiske rettigheter direkte. Jeg mener grensen går ved områder som er viktige for naturmangfold, friluftsliv eller urfolks næringer. Der bør vi heller satse på energieffektivisering, oppgradering av eksisterende vannkraft og havvind. Utbygging bør skje der naturen allerede er påvirket, og med reell lokal medvirkning. Kan du se for deg et kompromiss der kommunene får mer av inntektene?",
+          "model_answer_turns_nb": [
+            "Jeg deler målet om mer fornybar energi, men jeg er ikke sikker på at vindkraft på land er det beste virkemiddelet overalt.",
+            "Nettopp. Inngrep i myr og fjellområder kan frigjøre karbon og ødelegge leveområder, og i reindriftsområder berører det samiske rettigheter direkte.",
+            "Jeg mener grensen går ved områder som er viktige for naturmangfold, friluftsliv eller urfolks næringer. Der bør vi heller satse på energieffektivisering, oppgradering av eksisterende vannkraft og havvind. Utbygging bør skje der naturen allerede er påvirket, og med reell lokal medvirkning. Kan du se for deg et kompromiss der kommunene får mer av inntektene?"
+          ],
+          "model_voice": "nb-NO-PernilleNeural",
+          "model_word_count": 96,
+          "model_words_target": [
+            90,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Weighing climate vs nature, reference to Sami rights in general terms, criteria-based limit, proposal.",
+          "tts_prerender": true
+        },
+        {
+          "id": "OR-B2C1-15",
+          "level": "B2-C1",
+          "official_paper": false,
+          "type": "discuss",
+          "maps_to_nb": "Bro mot C1: drøfting med samtalepartner",
+          "prompt_nb": "Drøft med samtalepartneren: Bør det være lettere for arbeidsinnvandrere å få godkjent utdanningen sin?",
+          "prompt_voice": "nb-NO-FinnNeural",
+          "picture_brief_nb": null,
+          "partner_lines": [
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg kjenner en ingeniør som jobber som renholder fordi utdanningen ikke er godkjent."
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Men vi må jo sikre at kvaliteten er god nok?"
+            },
+            {
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Hva burde endres, mener du?"
+            }
+          ],
+          "prep_seconds": 300,
+          "target_speaking_seconds": 360,
+          "model_answer_nb": "Det er dessverre et kjent mønster, og det er sløsing både for den enkelte og for samfunnet. Selvfølgelig. Kvalitetssikring er nødvendig, særlig i yrker der feil kan få alvorlige følger, som i helse og bygg. Men kvalitetskravet bør ikke bli en unødvendig barriere. For det første bør saksbehandlingen gå raskere. For det andre bør det finnes flere kompletterende kurs, slik at man kan ta det som mangler, i stedet for å begynne på nytt. Og for det tredje bør arbeidsgivere få støtte til å ansette folk mens godkjenningen pågår. Da utnytter vi kompetansen bedre, uten å senke kravene. Er du enig i at det er mulig å forene disse hensynene?",
+          "model_answer_turns_nb": [
+            "Det er dessverre et kjent mønster, og det er sløsing både for den enkelte og for samfunnet.",
+            "Selvfølgelig. Kvalitetssikring er nødvendig, særlig i yrker der feil kan få alvorlige følger, som i helse og bygg. Men kvalitetskravet bør ikke bli en unødvendig barriere.",
+            "For det første bør saksbehandlingen gå raskere. For det andre bør det finnes flere kompletterende kurs, slik at man kan ta det som mangler, i stedet for å begynne på nytt. Og for det tredje bør arbeidsgivere få støtte til å ansette folk mens godkjenningen pågår. Da utnytter vi kompetansen bedre, uten å senke kravene. Er du enig i at det er mulig å forene disse hensynene?"
+          ],
+          "model_voice": "nb-NO-FinnNeural",
+          "model_word_count": 110,
+          "model_words_target": [
+            90,
+            300
+          ],
+          "criteria_en": "Assessed (HK-dir oral): fluency, pronunciation, vocabulary, grammar — plus task completion.",
+          "criterion_note_en": "Structured proposals, reconciling two values (kvalitet og inkludering), formal turn-taking.",
+          "tts_prerender": true
+        }
+      ]
+    }
+  ]
+}

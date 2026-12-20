@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { ALL_EXAMS } from "@/lib/no/registry";
 import { MOCK_FORMS } from "@/lib/no/mocks";
+import { PACK_MOCKS } from "@/lib/no/pack-2026";
 
 const SITE = "https://alminorwegian.almiworld.com";
 const LASTMOD = "2026-07-12";
@@ -25,10 +26,10 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
   void (await id); // Only shard 0 exists, but `id` must still be awaited (see above).
 
   // Shard 0 — core marketing + auth + exam hub/levels: the keep-set, all prerendered static pages.
-  const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-norway", "/work-in-norway", "/requirements/norway/norskprove-b1b2-citizenship"]
+  const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-norway", "/work-in-norway", "/requirements/norway/norskprove-b1b2-citizenship", "/requirements/norway/which-test", "/exams/facts", "/exams/norskprove-c1"]
     .map((p) => entry(p, p === "" ? 1 : 0.7));
   const levels = ALL_EXAMS.map((e) => entry(`/exams/${e.slug}`, 0.8));
   // RR-443: the public mock pages (the list and one page per mock; the runner itself needs the paid plan).
-  const mocks = ["/mock", ...MOCK_FORMS.map((f) => `/mock/${f.slug}`)].map((p) => entry(p, 0.7));
+  const mocks = ["/mock", ...MOCK_FORMS.map((f) => `/mock/${f.slug}`), ...PACK_MOCKS.map((m) => `/mock/full/${m.page.slug}`)].map((p) => entry(p, 0.7));
   return [...core, ...levels, ...mocks];
 }

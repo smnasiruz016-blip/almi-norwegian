@@ -89,8 +89,8 @@
     "title": "The reigning monarch",
     "prompt": "Choose the correct answer.",
     "payload": {
-      "question": "Who has been the King of Norway since 1991?",
-      "options": ["Olav V", "Haakon VII", "Harald V", "Crown Prince Haakon"]
+      "question": "Who became King of Norway in 2026?",
+      "options": ["Olav V", "Haakon VII", "Haakon VIII", "Harald V"]
     },
     "answer": { "type": "MCQ_SINGLE", "correctIndex": 2 },
     "maxPoints": 1

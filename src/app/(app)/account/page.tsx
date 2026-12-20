@@ -143,7 +143,7 @@ export default async function AccountPage({
       <section className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 shadow-sm">
         <h2 className="text-lg font-semibold text-almi-ink">Which exam are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          Pick Norskprøven B1–B2 (citizenship, B1–B2), Norskprøven A2–B1 (residence, A2–B1), Norskprøven A1–A2 (getting started), Bergenstesten (university), or a knowledge test. This sets the default for your practice. You can
+          Pick a Norskprøven paper, Bergenstesten or a knowledge test. This sets the default for your practice. You can
           change it any time.
         </p>
         <form action={setExam} className="mt-4 flex flex-wrap items-center gap-3">
@@ -153,14 +153,14 @@ export default async function AccountPage({
             className="min-h-[40px] rounded-md border border-almi-bg-peach bg-almi-bg px-3 py-2 text-sm text-almi-ink"
           >
             <option value="">Not set</option>
-            <optgroup label="Citizenship — Norskprøven B1–B2 + Statsborgerprøven">
+            <optgroup label="Citizenship">
               {ALL_EXAMS.filter((e) => e.track === "CITIZENSHIP").map((e) => (
                 <option key={e.exam} value={e.exam}>
                   {e.name} · {e.cefr}
                 </option>
               ))}
             </optgroup>
-            <optgroup label="Permanent residence — Norskprøven A2–B1 + Samfunnskunnskapsprøven">
+            <optgroup label="Permanent residence">
               {ALL_EXAMS.filter((e) => e.track === "PERMANENT_RESIDENCE").map((e) => (
                 <option key={e.exam} value={e.exam}>
                   {e.name} · {e.cefr}
@@ -174,7 +174,7 @@ export default async function AccountPage({
                 </option>
               ))}
             </optgroup>
-            <optgroup label="University admission — Bergenstesten">
+            <optgroup label="University admission">
               {ALL_EXAMS.filter((e) => e.track === "UNIVERSITY").map((e) => (
                 <option key={e.exam} value={e.exam}>
                   {e.name} · {e.cefr}

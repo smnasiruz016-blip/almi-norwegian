@@ -20,6 +20,7 @@ import type {
 } from "./types";
 import { stableItemId } from "./item-id";
 import { MOCK_SEEDS, mockSeedById } from "./mocks";
+import { packSeedById } from "./pack-2026";
 import { sweepKey, sweepSet } from "./sweep";
 
 /** A single authored item, matching the NorwegianItem content fields (no DB id). */
@@ -40,6 +41,9 @@ export interface NorwegianItemSeed {
    *  merely describable. NOT part of stableItemId: keying an item to its emne is
    *  classification, not a change to the question, so it must not move the id. */
   area?: NorwegianCivicsArea;
+  /** RR-487: the paper named to the AI grader when it is not the one `exam` stands for (Norskprøven C1 has no value in the
+   *  database enum). NOT part of stableItemId. */
+  examName?: string;
   title: string;
   prompt: string;
   payload: unknown;
@@ -147,7 +151,7 @@ export { stableItemId };
  *  task is found too (MOCK_SEEDS), so the existing AI grader serves the mocks with the same rules and limits. A mock
  *  OBJECTIVE question is graded only by the mock submit route; gradeAttempt() refuses mock ids. */
 export function getItemById(id: string): NorwegianItemSeed | undefined {
-  return allItems().find((it) => stableItemId(it) === id) ?? mockSeedById(id);
+  return allItems().find((it) => stableItemId(it) === id) ?? mockSeedById(id) ?? packSeedById(id); // RR-487: a 2026 mock task, by its pack id
 }
 
 /** The collision check as a PURE function over any item list, so the gate can be shown
