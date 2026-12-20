@@ -9,6 +9,9 @@ export function GlobalFooter() {
       own={[
         { label: "AlmiNorwegian", href: "/" },
         { label: "Practice", href: "/practice" },
+        { label: "Mock tests", href: "/mock" },
+        { label: "Which test do I need?", href: "/requirements/norway/which-test" },
+        { label: "Fees and dates", href: "/exams/facts" },
         { label: "Pricing", href: "/pricing" },
       ]}
     />

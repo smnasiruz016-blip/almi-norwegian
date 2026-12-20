@@ -13,6 +13,7 @@ import type {
   LanguageSkill,
   CefrLevel,
 } from "./types";
+import { CITIZENSHIP_RULE, RESIDENCE_RULE } from "./exam-facts";
 
 export interface ExamMeta {
   exam: NorwegianExam;
@@ -39,7 +40,7 @@ export interface ExamMeta {
   lead?: boolean; // citizenship-relevant (Norskprøven B1–B2) — the lead hook
 }
 
-// The exams are administered under the HK-dir (the Directorate for Higher Education and Skills);
+// HK-dir runs Norskprøven (A1–B2 and C1) and the two knowledge tests; Folkuniversitetet runs Bergenstesten (RR-487);
 // residency and citizenship applications are handled by UDI. We never present a
 // practice score as an official result from either.
 export const AUTHORITY = {
@@ -51,9 +52,9 @@ export const AUTHORITY = {
 // point people to UDI rather than stating fixed residency years or implying a
 // shortcut.
 export const CITIZENSHIP_HEDGE =
-  "Norwegian citizenship commonly requires Norskprøven B1–B2 and the Statsborgerprøven, alongside residency and other conditions. The rules change over time — confirm the current requirements with UDI before you plan.";
+  `${CITIZENSHIP_RULE} There are also residence and other conditions. Confirm your own case with UDI.`;
 export const RESIDENCE_HEDGE =
-  "Permanent residence commonly requires Norskprøven A2–B1 and the Samfunnskunnskapsprøven, alongside residency, employment and other conditions. Confirm the current rules with UDI.";
+  `${RESIDENCE_RULE} There are also residence, income and other conditions. Confirm your own case with UDI.`;
 
 // Per-skill readiness thresholds (honest). The exams are pass/fail against
 // official criteria; we show a per-skill readiness band as an estimate, clearly
@@ -71,9 +72,8 @@ export const SKILL_LABELS: Record<NorwegianSkill, { da: string; en: string }> = 
   KNOWLEDGE: { da: "Samfunnskunnskap", en: "Knowledge" },
 };
 
-// Track A — Norskprøven ladder. Norskprøven B1–B2 (citizenship, B1–B2) is the
-// lead hook: it is the language exam commonly required for Norwegian citizenship.
-// The Statsborgerprøven (Norwegian society knowledge) is required in addition to it.
+// Track A — Norskprøven ladder, and Bergenstesten. Norskprøven B1–B2 is the lead paper: an oral B1 on it meets the
+// citizenship language requirement (so does an oral B1 on the A2–B1 paper).
 export const LANGUAGE_EXAMS: ExamMeta[] = [
   {
     exam: "NORSKPROVE_A1A2", track: "GETTING_STARTED", slug: "norskprove-a1a2", name: "Norskprøven A1–A2", cefr: "A1–A2",
@@ -82,7 +82,7 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
   },
   {
     exam: "NORSKPROVE_A2B1", track: "PERMANENT_RESIDENCE", slug: "norskprove-a2b1", name: "Norskprøven A2–B1", cefr: "A2–B1",
-    blurb: "The A2–B1 Norwegian exam commonly required for permanent residence — Reading, Listening, Written Presentation and Speaking.",
+    blurb: "The A2–B1 paper: Reading, Listening, Writing and Speaking. Permanent residence asks for A2 or higher in the oral part only; citizenship asks for B1 in the oral part.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"],
   },
   {
@@ -91,29 +91,28 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
     // three skills are sat and reported, but carry no citizenship pass mark — so they
     // get no goal here rather than a borrowed one.
     goalBySkill: { SPEAKING: "B1" },
-    blurb: "The B1–B2 Norwegian exam taken on the citizenship path — Reading, Listening, Written Presentation and Speaking. Citizenship asks for B1 in the oral part; confirm your own case with UDI.",
+    blurb: "The B1–B2 paper: Reading, Listening, Writing and Speaking. Citizenship asks for B1 in the oral part only; confirm your own case with UDI.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], lead: true,
   },
   {
     exam: "BERGENSTEST", track: "UNIVERSITY", slug: "bergenstesten", name: "Bergenstesten", cefr: "Higher level",
-    blurb: "The higher-level Norwegian test for admission to Norwegian-taught university programmes.",
+    blurb: "Test i norsk – høyere nivå, run by Folkuniversitetet: a higher-level test used for admission to Norwegian-taught programmes.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"],
   },
 ];
 
 // Track B — Norwegian society / active-citizenship knowledge tests. Multiple-choice,
-// not language proficiency. Statsborgerprøven is required for citizenship in
-// addition to Norskprøven B1–B2; Samfunnskunnskapsprøven is the permanent-residence /
-// active-citizenship knowledge test.
+// not language proficiency. Citizenship asks for ONE of them: Statsborgerprøven, or Samfunnskunnskapsprøven taken in
+// Norwegian. Permanent residence asks for Samfunnskunnskapsprøven.
 export const KNOWLEDGE_EXAMS: ExamMeta[] = [
   {
     exam: "STATSBORGERPROVEN", track: "CITIZENSHIP", slug: "statsborgerproven", name: "Statsborgerprøven", cefr: "Knowledge test",
-    blurb: "The Norwegian citizenship knowledge test — society, history and culture, in multiple-choice form. Required for citizenship in addition to Norskprøven B1–B2.",
+    blurb: "The Norwegian citizenship test: society, history and culture, in multiple-choice form. It is one of two ways to meet the knowledge requirement; the other is the social studies test taken in Norwegian.",
     skills: ["KNOWLEDGE"], knowledge: true,
   },
   {
     exam: "SAMFUNNSKUNNSKAP", track: "PERMANENT_RESIDENCE", slug: "samfunnskunnskapsproven", name: "Samfunnskunnskapsprøven", cefr: "Knowledge test",
-    blurb: "The active-citizenship knowledge test used on the permanent-residence path — everyday Norwegian society, in multiple-choice form.",
+    blurb: "The social studies test: everyday Norwegian society, in multiple-choice form. Permanent residence asks for it, and taken in Norwegian it also counts for citizenship.",
     skills: ["KNOWLEDGE"], knowledge: true,
   },
 ];
@@ -121,7 +120,7 @@ export const KNOWLEDGE_EXAMS: ExamMeta[] = [
 export const ALL_EXAMS: ExamMeta[] = [...LANGUAGE_EXAMS, ...KNOWLEDGE_EXAMS];
 
 // The goal-based "Choose a Test" tree. Each track is a reason someone studies
-// Norwegian; the exams under it are what that goal commonly requires.
+// Norwegian; the exams under it are the papers people take for that goal.
 export interface TrackMeta {
   track: NorwegianTrack;
   label: string; // short UI label
@@ -134,22 +133,22 @@ export interface TrackMeta {
 export const TRACKS: TrackMeta[] = [
   {
     track: "CITIZENSHIP", label: "Norwegian citizenship", goal: "Working toward Norwegian citizenship",
-    requires: "Norskprøven B1–B2 (B1–B2) + Statsborgerprøven",
+    requires: "Oral Norwegian at B1 + Statsborgerprøven (or the social studies test in Norwegian)",
     examSlugs: ["norskprove-b1b2", "statsborgerproven"], lead: true,
   },
   {
     track: "PERMANENT_RESIDENCE", label: "Permanent residence", goal: "Working toward permanent residence",
-    requires: "Norskprøven A2–B1 (A2–B1) + Samfunnskunnskapsprøven",
+    requires: "Oral Norwegian at A2 + Samfunnskunnskapsprøven",
     examSlugs: ["norskprove-a2b1", "samfunnskunnskapsproven"],
   },
   {
     track: "GETTING_STARTED", label: "Getting started", goal: "Starting out in Norwegian",
-    requires: "Norskprøven A1–A2 (A1–A2)",
+    requires: "Norskprøven A1–A2",
     examSlugs: ["norskprove-a1a2"],
   },
   {
     track: "UNIVERSITY", label: "University admission", goal: "Applying to a Norwegian-taught degree",
-    requires: "Bergenstesten (≈C1)",
+    requires: "Norskprøven B2, Norskprøven C1 or Bergenstesten, as your programme asks",
     examSlugs: ["bergenstesten"],
   },
 ];
@@ -177,7 +176,7 @@ export function isKnowledgeExam(exam: NorwegianExam): exam is KnowledgeExam {
   return (KNOWLEDGE_EXAM_IDS as string[]).includes(exam);
 }
 
-/** The lead exam (Norskprøven B1–B2) — the citizenship hook. */
+/** The lead exam (Norskprøven B1–B2). */
 export function leadExam(): ExamMeta {
   return LANGUAGE_EXAMS.find((e) => e.lead) ?? LANGUAGE_EXAMS[2];
 }

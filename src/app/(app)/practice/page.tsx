@@ -1,7 +1,5 @@
-// Practice hub — "Choose a Test". Four goal-based tracks: Citizenship (Prøve i
-// Dansk 3 + Statsborgerprøven), Permanent residence (Norskprøven A2–B1 +
-// Samfunnskunnskapsprøven), Getting started (Norskprøven A1–A2) and University
-// (Bergenstesten). Each card routes to /practice/<slug>. Reading + Listening +
+// Practice hub — "Choose a Test". Four goal-based tracks (lib/no/registry.ts TRACKS): citizenship, permanent residence,
+// getting started and university. Each card routes to /practice/<slug>. Reading + Listening +
 // the knowledge MCQs are free to taste; Writing, Speaking and the timed mock are
 // Pro. Every readout is a practice estimate — never an official UDI or Ministry
 // result.
@@ -59,7 +57,7 @@ export default async function PracticePage() {
         <section key={t.track}>
           <h2 className="text-lg font-semibold text-almi-ink">{t.label}</h2>
           <p className="mt-1 text-sm text-almi-text-muted">
-            {t.goal} — commonly requires {t.requires}. Confirm the current rules with UDI.
+            {t.goal}: {t.requires}.{t.track === "CITIZENSHIP" || t.track === "PERMANENT_RESIDENCE" ? " Confirm your own case with UDI." : ""}
           </p>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {examsByTrack(t.track).map((exam) => (
@@ -68,6 +66,11 @@ export default async function PracticePage() {
           </div>
         </section>
       ))}
+
+      <p className="flex flex-wrap gap-x-6 gap-y-2 font-semibold text-almi-coral-text">
+        <Link href="/mock" className="underline">Full mock tests</Link>
+        <Link href="/requirements/norway/which-test" className="underline">Which test do I need?</Link>
+      </p>
 
       <p className="text-xs text-almi-text-muted">
         Every task here is written from scratch by AlmiNorwegian. We never copy or reproduce official

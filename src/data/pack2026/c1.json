@@ -1,0 +1,841 @@
+{
+  "pack": "AlmiNorwegian Norskprøven C1 pack 2026-12",
+  "built": "2026-12-18",
+  "format_source": "HK-dir C1 page (specs N7), re-read 2026-12-18: Part 1 = listening (conversation heard twice, 1-min pause) + summary ≤350 words; choose 1 of 2 argumentative tasks, 300–400 words; 2 h 30 min. Part 2 = 3 texts, 30 min prep (notes allowed), 15–20 min individual recorded oral: summarise text 1 (~5 min), present texts 2+3 and take a side (~5 min), task 3 claim from examiner. Result: pass/fail only.",
+  "scoring_note_en": "Pass (C1) or fail only; no lower level is awarded. Any AlmiNorwegian estimate must be labelled as an estimate.",
+  "voices": {
+    "Kvinne": "nb-NO-PernilleNeural",
+    "Mann": "nb-NO-FinnNeural"
+  },
+  "audio_policy": "Transcripts are pre-rendered by CC with free Edge TTS voices (no runtime/paid TTS).",
+  "sets": [
+    {
+      "set_id": "C1-S1",
+      "title_nb": "Øvingssett 1",
+      "part1_listening_writing": {
+        "time_minutes": 150,
+        "on_computer": true,
+        "task1_listening_summary": {
+          "title_nb": "Leselyst i skjermens tid",
+          "instruction_nb": "Du skal høre en lang samtale mellom en kvinne og en mann. Du hører samtalen to ganger, med ett minutts pause etter første gang. Skriv et sammenhengende sammendrag (ikke stikkord) av samtalen. Du skal skrive maks 350 ord.",
+          "plays": 2,
+          "pause_after_first_seconds": 60,
+          "max_words": 350,
+          "transcript_turns": [
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Velkommen til samtalen. Jeg heter Marte Lunde og har vært skolebibliotekar på en ungdomsskole i over femten år. Med meg i dag har jeg Ola Bergstrøm, som er forfatter av barnebøker og far til tre. Ola, du har skrevet at du er bekymret for barns leselyst. Hva er det som bekymrer deg?"
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Takk for at jeg fikk komme. Det som bekymrer meg, er ikke at barn leser mindre tekst. Tvert imot leser de antakelig mer enn noen gang, bare i små porsjoner: meldinger, kommentarer, undertekster. Det jeg savner, er den lange, sammenhengende lesingen, der man forsvinner inn i en bok i timevis. Den krever en form for konsentrasjon som jeg tror vi står i fare for å miste."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg kjenner meg igjen i den beskrivelsen. På biblioteket vårt ser jeg at mange elever gir opp en roman etter noen få sider. Samtidig vil jeg advare mot å skylde alt på skjermene. Da jeg begynte i jobben, var det også mange som ikke leste, men de var kanskje mindre synlige."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Det er et godt poeng. Det finnes alltid en fare for å romantisere fortiden. Likevel er det noe nytt i at telefonen konkurrerer om oppmerksomheten hvert eneste minutt. En bok kan ikke sende varsler. Den må velges aktivt, gang på gang."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Nettopp derfor tror jeg skolen har et særlig ansvar. Mange barn møter ikke bøker hjemme, og da blir skolen det eneste stedet der lesing kan bli en vane. Vi har innført en fast lesestund på tjue minutter hver morgen, der alle, også lærerne, leser noe de selv har valgt."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvordan har det fungert?"
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Overraskende godt, faktisk. I begynnelsen var det mye uro, og noen satt bare og bladde. Men etter et par måneder merket vi at det ble roligere. Det viktigste var kanskje at elevene fikk velge selv. Noen leser tegneserier, andre leser fagbøker om fotball eller dyr. Vi har sluttet å skille mellom fin og mindre fin litteratur i den stunden."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Der er vi kanskje litt uenige. Jeg forstår at fritt valg øker motivasjonen, men jeg tror barn også trenger å bli utfordret. Hvis de bare leser det som er lett og kjent, går de glipp av tekster som kan utvide forståelsen deres av verden. Som forfatter opplever jeg at de bøkene barn husker best, ofte er de som var litt vanskelige."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg er enig i at utfordring er nødvendig, men rekkefølgen er avgjørende. Først må leseren oppleve at lesing kan være lystbetont. Deretter kan vi gradvis løfte nivået. Hvis vi begynner med krav, mister vi dem som allerede har et anstrengt forhold til bøker."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Det kan jeg slutte meg til. Hva med foreldrene? Jeg merker selv at jeg sjelden leser bøker foran barna mine. Jeg leser nyheter og e-post på telefonen, og for barna ser det sikkert ut som om jeg gjør det samme som de gjør."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Det er en interessant observasjon. Barn lærer av det de ser, ikke bare av det vi sier. Vi har begynt å invitere foreldre til bokkvelder, der vi anbefaler bøker for hele familien. Oppmøtet har vært varierende, men de som kommer, forteller at det gir nye samtaler hjemme."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "En annen ting jeg vil nevne, er lydbøker. Mange voksne avfeier dem som juks, men jeg mener det er en misforståelse. For barn med lesevansker kan lydbøker være en vei inn i fortellinger de ellers ikke ville fått tilgang til."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Der er jeg helt enig. Vi låner ut både lydbøker og papirbøker, og noen elever bruker begge samtidig. De følger med i teksten mens de lytter. For elever som har norsk som andrespråk, har det vist seg å være særlig nyttig, fordi de hører uttalen og ser ordene på samme tid."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Vi må også snakke om lesing på skjerm. Mange elever leser nå skolebøker digitalt. Opplever du at det er et problem?"
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Jeg er ikke prinsipielt imot skjermlesing, men jeg merker selv at jeg skumleser mer når jeg leser på skjerm. Til lange, krevende tekster foretrekker jeg papir. Kanskje er det lurt at skolen lar elevene erfare begge deler, og snakker med dem om hvordan de leser best."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvis du skulle gitt politikerne ett råd, hva ville det vært?"
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg ville bedt dem om å sikre at alle skoler har et bemannet bibliotek med en fagperson. I dag varierer tilbudet veldig fra kommune til kommune. Et bibliotek uten bibliotekar blir fort et lager. Det er samtalen om bøker som skaper leselyst, ikke bare hyllene."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Mitt råd ville vært å gi forfattere og illustratører bedre muligheter til å besøke skolene. Når elevene møter et menneske som har skrevet en bok, blir litteraturen mindre fjern. Jeg har opplevd at elever som aldri hadde lest en hel bok, sto i kø for å låne min etter et besøk."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Det høres ut som vi i grunnen trekker i samme retning, selv om vi legger vekten litt forskjellig. Du er mer opptatt av utfordringen, jeg er mer opptatt av lysten."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Ja, og kanskje trenger vi begge deler. Lyst uten utfordring blir stillestående, men utfordring uten lyst blir et ork. Takk for en god samtale."
+            }
+          ],
+          "transcript_word_count": 835,
+          "model_summary_nb": "Samtalen handler om barns og unges leselyst i en tid der skjermene konkurrerer om oppmerksomheten. Deltakerne er skolebibliotekar Marte Lunde og barnebokforfatter Ola Bergstrøm.\n\nBergstrøm er ikke bekymret for at barn leser mindre tekst totalt, men for at den lange, sammenhengende lesingen er i ferd med å forsvinne. Han mener telefonen er en ny og stadig tilstedeværende konkurrent. Lunde kjenner igjen problemet, men advarer mot å skylde alt på skjermene og mot å romantisere fortiden.\n\nLunde understreker at skolen har et særlig ansvar, siden mange barn ikke møter bøker hjemme. Skolen hennes har innført en daglig lesestund på tjue minutter der elevene velger tekst selv. Etter en urolig start har tiltaket ført til mer ro. Bergstrøm er enig i at fritt valg kan øke motivasjonen, men mener at barn også må utfordres for å utvide forståelsen sin. Lunde svarer at rekkefølgen er avgjørende: Først må lesingen oppleves som lystbetont, deretter kan nivået heves gradvis.\n\nDe drøfter også foreldrenes rolle. Bergstrøm innrømmer at han sjelden leser bøker foran barna sine, og Lunde peker på at barn lærer av det de ser. Skolen hennes arrangerer derfor bokkvelder for familier. Begge mener at lydbøker er en verdifull vei inn i litteraturen, særlig for elever med lesevansker og for elever med norsk som andrespråk, som kan lytte og lese samtidig. Bergstrøm forteller dessuten at han selv skumleser mer på skjerm og foretrekker papir til krevende tekster.\n\nTil slutt gir de hvert sitt råd til politikerne. Lunde vil sikre at alle skoler har et bemannet bibliotek med en fagperson, mens Bergstrøm ønsker flere forfatterbesøk i skolen. De konkluderer med at de i bunn og grunn er enige, men legger vekten ulikt: Lunde på lyst, Bergstrøm på utfordring. De mener at begge deler trengs.",
+          "model_summary_word_count": 288,
+          "practice_items": [
+            {
+              "q": "Hva er Ola Bergstrøm mest bekymret for?",
+              "options": [
+                "At den lange, sammenhengende lesingen forsvinner",
+                "At barn leser mindre tekst enn før",
+                "At skolebibliotekene blir lagt ned"
+              ],
+              "key": "A",
+              "reason": "He says the problem is not less text, but losing long, continuous reading.",
+              "evidence": "Det jeg savner, er den lange, sammenhengende lesingen",
+              "correct_text": "At den lange, sammenhengende lesingen forsvinner",
+              "id": "C1-S1-L01"
+            },
+            {
+              "q": "Hva advarer Marte Lunde mot tidlig i samtalen?",
+              "options": [
+                "Å skylde alt på skjermene",
+                "Å bruke lydbøker i skolen",
+                "Å la elevene velge bøker selv"
+              ],
+              "key": "A",
+              "reason": "She warns against blaming everything on screens.",
+              "evidence": "Samtidig vil jeg advare mot å skylde alt på skjermene.",
+              "correct_text": "Å skylde alt på skjermene",
+              "id": "C1-S1-L02"
+            },
+            {
+              "q": "Hva mener Bergstrøm er nytt med telefonen?",
+              "options": [
+                "Den konkurrerer om oppmerksomheten hele tiden",
+                "Den er dyrere enn bøker",
+                "Den gjør det umulig å lese lange tekster"
+              ],
+              "key": "A",
+              "reason": "The phone competes for attention every single minute.",
+              "evidence": "telefonen konkurrerer om oppmerksomheten hvert eneste minutt",
+              "correct_text": "Den konkurrerer om oppmerksomheten hele tiden",
+              "id": "C1-S1-L03"
+            },
+            {
+              "q": "Hva var ifølge Lunde kanskje det viktigste ved lesestunden?",
+              "options": [
+                "At lærerne valgte bøkene",
+                "At elevene fikk velge selv",
+                "At stunden varte i en time"
+              ],
+              "key": "B",
+              "reason": "She stresses free choice as the most important factor.",
+              "evidence": "Det viktigste var kanskje at elevene fikk velge selv.",
+              "correct_text": "At elevene fikk velge selv",
+              "id": "C1-S1-L04"
+            },
+            {
+              "q": "Hvor er Lunde og Bergstrøm uenige?",
+              "options": [
+                "Om skolen har ansvar for lesing",
+                "Om lydbøker er nyttige",
+                "Om barn også trenger å bli utfordret i lesingen"
+              ],
+              "key": "C",
+              "reason": "Bergstrøm thinks children also need challenge; Lunde stresses enjoyment first.",
+              "evidence": "jeg tror barn også trenger å bli utfordret",
+              "correct_text": "Om barn også trenger å bli utfordret i lesingen",
+              "id": "C1-S1-L05"
+            },
+            {
+              "q": "Hva sier Bergstrøm om sin egen lesing hjemme?",
+              "options": [
+                "Han leser høyt for barna hver kveld",
+                "Han har sluttet å bruke telefonen",
+                "Han leser sjelden bøker foran barna"
+              ],
+              "key": "C",
+              "reason": "He admits he seldom reads books in front of his children.",
+              "evidence": "Jeg merker selv at jeg sjelden leser bøker foran barna mine.",
+              "correct_text": "Han leser sjelden bøker foran barna",
+              "id": "C1-S1-L06"
+            },
+            {
+              "q": "Hvorfor er lydbøker særlig nyttige for elever med norsk som andrespråk, ifølge Lunde?",
+              "options": [
+                "Lydbøkene er gratis",
+                "De hører uttalen og ser ordene samtidig",
+                "De slipper å lese i det hele tatt"
+              ],
+              "key": "B",
+              "reason": "Listening while following the text gives pronunciation and word forms together.",
+              "evidence": "fordi de hører uttalen og ser ordene på samme tid",
+              "correct_text": "De hører uttalen og ser ordene samtidig",
+              "id": "C1-S1-L07"
+            },
+            {
+              "q": "Hvilket råd gir Lunde til politikerne?",
+              "options": [
+                "Flere forfatterbesøk i skolen",
+                "Et bemannet bibliotek med en fagperson på alle skoler",
+                "Mindre skjermbruk i timene"
+              ],
+              "key": "B",
+              "reason": "She wants every school to have a staffed library with a professional.",
+              "evidence": "alle skoler har et bemannet bibliotek med en fagperson",
+              "correct_text": "Et bemannet bibliotek med en fagperson på alle skoler",
+              "id": "C1-S1-L08"
+            }
+          ],
+          "practice_items_note_en": "Comprehension items are AlmiNorwegian study aids; the real Task 1 has no multiple-choice items."
+        },
+        "task2_argumentative_writing": {
+          "instruction_nb": "Velg én av de to oppgavene. Presenter saken kort, ta stilling og argumenter for synspunktet ditt. Skriv 300–400 ord.",
+          "min_words": 300,
+          "max_words": 400,
+          "options": [
+            {
+              "prompt_nb": "Flere byer har diskutert å stenge sentrum for privatbiler. Bør privatbilen forbys i sentrum av de største byene i Norge? Presenter saken, ta stilling og argumenter.",
+              "model_answer_nb": "Bilfritt sentrum er en av de mest omstridte byutviklingssakene de siste årene. Tilhengerne ser for seg grønne, levende byrom der folk ferdes til fots og på sykkel, mens motstanderne frykter at handelen dør og at sentrum blir utilgjengelig for dem som er avhengige av bil. Spørsmålet berører dermed både klima, folkehelse, næringsliv og likeverd.\n\nEtter min mening bør de største byene i hovedsak stenge sentrum for privatbiler, men med klare unntak. Det sterkeste argumentet for et forbud er at byens mest attraktive arealer i dag i stor grad brukes til kjøring og parkering. Når gater frigjøres, kan de brukes til benker, lekeplasser, uteservering og trær, som gjør byen mer inkluderende for barn, eldre og andre som ikke kjører bil. I tillegg reduseres støy og lokal luftforurensning, noe som har direkte betydning for helsen til dem som bor og arbeider i sentrum.\n\nDet hyppigste motargumentet er at handelen vil lide. Det er en reell bekymring, særlig for små, uavhengige butikker. Men det er ikke gitt at handelen taper: Folk som går eller sykler, kan komme oftere, selv om de handler for mindre hver gang. Et attraktivt byrom kan dessuten trekke folk til sentrum av andre grunner enn handel, og det kan i sin tur gi nye næringsmuligheter.\n\nSamtidig må et forbud utformes slik at det ikke rammer dem som har størst behov for bil. Personer med nedsatt funksjonsevne, varelevering, håndverkere og nødetater må få tilgang. Det må også finnes et godt kollektivtilbud og trygge parkeringsmuligheter ved knutepunkter i utkanten av sentrum, slik at det blir enkelt å bytte transportmiddel.\n\nKonklusjonen min er at bilfritt sentrum er en investering i bedre byer, ikke et angrep på bilistene. Med gjennomtenkte unntak og et sterkt kollektivtilbud kan byene bli både grønnere og mer levende, uten at noen blir stengt ute. Det krever politisk mot, men det er en investering som kommer både dagens og framtidens innbyggere til gode.",
+              "model_word_count": 314
+            },
+            {
+              "prompt_nb": "Bør frivillig arbeid gi rett til skattefradrag? Presenter saken, ta stilling og argumenter.",
+              "model_answer_nb": "Frivillig arbeid er en bærebjelke i det norske samfunnet. Idrettslag, korps, beredskapsorganisasjoner og leksehjelptilbud drives i stor grad av mennesker som gir av tiden sin uten lønn. Når mange organisasjoner melder om at det blir vanskeligere å rekruttere frivillige, er det fristende å foreslå økonomiske insentiver, for eksempel et skattefradrag for dokumenterte frivillige timer. Jeg mener likevel at et slikt fradrag ville vært feil virkemiddel.\n\nFor det første risikerer man å endre selve motivasjonen bak frivilligheten. Mange gjør frivillig arbeid fordi de ønsker å bidra, oppleve fellesskap eller gi noe tilbake. Når innsatsen får en pris, kan den bli oppfattet som en transaksjon. Det er mulig at noen ville begynt å telle timer i stedet for å bidra der det trengs mest.\n\nFor det andre ville et skattefradrag være urettferdig fordelt. Det kommer først og fremst dem til gode som har en inntekt å trekke fradraget fra. Studenter, pensjonister med lav inntekt og arbeidsledige, som utgjør en viktig del av de frivillige, ville fått lite eller ingenting. Ordningen kunne dermed forsterke sosiale forskjeller i stedet for å utjevne dem.\n\nFor det tredje ville kontrollen bli krevende. Frivillig arbeid er mangfoldig og ofte uformelt. Å dokumentere og kontrollere timer ville påført små lag og foreninger et byråkrati som stjeler tid fra selve aktiviteten. Det er nettopp den uformelle karakteren som gjør frivilligheten så tilgjengelig.\n\nDet betyr ikke at samfunnet ikke bør støtte frivilligheten. Tvert imot. Men støtten bør gå til organisasjonene, for eksempel gjennom enklere søknadsordninger, gratis lokaler og kurs for frivillige ledere. Kommunene kan også bidra ved å samordne informasjon om hvilke organisasjoner som trenger hjelp. Slike tiltak senker terskelen for å delta, uten å gjøre innsatsen om til en vare.\n\nKort sagt bør vi verne om frivilligheten ved å gjøre den enklere, ikke ved å betale for den. Frivilligheten bygger på tillit, og den tilliten kan svekkes dersom innsatsen må dokumenteres og kontrolleres av skattemyndighetene.",
+              "model_word_count": 316
+            }
+          ]
+        }
+      },
+      "part2_reading_oral": {
+        "prep_minutes": 30,
+        "exam_minutes": "15–20",
+        "individual_recorded": true,
+        "instruction_nb": "Les de tre tekstene. Forbered oppgave 1 og 2. Du kan ta notater. Etter oppgave 1 og 2 får du en påstand fra eksaminator (oppgave 3).",
+        "texts": [
+          {
+            "id": "T1",
+            "title_nb": "Dugnaden – en tradisjon i endring",
+            "text_nb": "Få ord sies å være så norske som dugnad. Ordet beskriver frivillig, ulønnet arbeid som utføres i fellesskap, gjerne for å ta vare på noe alle har nytte av: en barnehage, en skolegård, en fotballbane eller hagen i et borettslag. Tradisjonen har røtter i bondesamfunnet, der naboer hjalp hverandre med slått, husbygging og andre store oppgaver som ingen klarte alene. Gjensidighet var en nødvendighet, ikke et valg.\n\nI dag har dugnaden en annen funksjon. De fleste oppgavene kunne vært løst av innleide firmaer, og mange ville trolig fått et bedre resultat. Likevel lever tradisjonen videre, og det sier noe om hva dugnaden egentlig handler om. Den er mindre et økonomisk tiltak og mer et sosialt ritual. Når naboer raker løv sammen og deler vafler etterpå, bygger de relasjoner som gjør det lettere å be om hjelp eller si fra senere.\n\nSamtidig er dugnaden under press. Mange familier har travle hverdager, og tid er blitt en knapp ressurs. I enkelte borettslag har man innført dugnadsgebyr for dem som ikke møter, noe som endrer karakteren av det frivillige arbeidet. Andre steder opplever man at det er de samme få som alltid stiller opp, mens resten holder seg borte. Det kan skape irritasjon og en følelse av urettferdighet.\n\nDigitaliseringen har også satt sitt preg på dugnaden. Mange borettslag organiserer i dag oppgavene gjennom apper, der beboerne kan melde seg på konkrete gjøremål og tidspunkter. Det gjør det lettere for folk med skiftarbeid eller små barn å bidra når det passer dem. Kritikere mener imidlertid at noe går tapt når dugnaden deles opp i individuelle oppgaver. Det sosiale elementet, som mange regner som selve kjernen, forutsetter at folk faktisk er til stede samtidig. En dugnad der hver enkelt rydder sin del av hagen på ulike tidspunkter, blir effektiv, men den skaper ikke nødvendigvis fellesskap.\n\nFor nyankomne kan dugnaden både være en inngangsport og en barriere. Den gir en sjelden mulighet til å bli kjent med naboer på en uformell måte. Men forventningene er ofte uuttalte, og den som ikke kjenner kodene, kan oppfattes som lite interessert, selv om vedkommende bare ikke visste hva som ble ventet. Tydelig informasjon og en personlig invitasjon kan derfor gjøre en stor forskjell.\n\nDugnaden er altså ikke en fast størrelse, men en tradisjon som tilpasser seg tiden. Spørsmålet er om den klarer å forbli et fellesskap alle føler seg velkomne i, og ikke bare en plikt for de mest pliktoppfyllende.",
+            "word_count": 401
+          },
+          {
+            "id": "T2",
+            "title_nb": "Avskaff eksamen – vurder læring underveis",
+            "text_nb": "Hver vår sitter tusenvis av elever i gymsaler over hele landet og skriver eksamen. Noen timer skal oppsummere flere års læring. Jeg mener det er på tide å spørre om denne ordningen fortsatt tjener elevene.\n\nEksamen måler først og fremst hvordan en elev presterer på én bestemt dag, under sterkt press. En elev som er syk, nervøs eller har hatt en vanskelig periode hjemme, kan få en karakter som ikke gjenspeiler kunnskapen. Samtidig er det tilfeldig hvilket fag eleven trekkes ut i. Et system som påvirker framtidige utdanningsvalg, bør ikke hvile på slike tilfeldigheter.\n\nEnda viktigere er det at eksamen former undervisningen. Når lærere vet at elevene skal opp til en bestemt type oppgave, blir det fristende å trene på formatet snarere enn å utforske faget. Kreativitet, samarbeid og fordypning taper i konkurransen med pugging.\n\nAlternativet er ikke å senke kravene, men å vurdere elevene bredere og over tid. Mappevurdering, muntlige presentasjoner og praktiske prosjekter kan gi et rikere bilde av hva elevene faktisk kan. Lærerne kjenner elevene sine, og med gode retningslinjer og ekstern kvalitetssikring kan vurderingen bli både rettferdig og pålitelig.\n\nVi har lenge sagt at vi ønsker en skole som fremmer dybdelæring. Da må vi også våge å endre den vurderingsformen som trekker i motsatt retning.",
+            "word_count": 209
+          },
+          {
+            "id": "T3",
+            "title_nb": "Eksamen sikrer likebehandling",
+            "text_nb": "Kritikken mot eksamen er forståelig. Ingen liker stress, og ingen ønsker at en enkelt dag skal avgjøre et skoleløp. Men forslaget om å avskaffe eksamen undervurderer hvilken rolle prøven spiller for rettferdigheten i skolen.\n\nEksamen er en av få vurderingsformer der alle elever møter de samme oppgavene, under de samme betingelsene, og blir vurdert av sensorer som ikke kjenner dem. Det beskytter elevene mot at karakteren påvirkes av relasjonen til læreren, av skolens kultur eller av foreldrenes evne til å følge opp hjemme. Uten en slik ekstern kontroll er det risiko for at karakterene blir mindre sammenlignbare mellom skoler, og at elever fra ressurssterke hjem får enda større fordeler.\n\nDet er heller ikke sikkert at mer underveisvurdering gir mindre press. Hvis hver presentasjon og hver innlevering teller, kan presset bli permanent i stedet for konsentrert til noen få dager.\n\nDet betyr ikke at dagens ordning er perfekt. Eksamen kan utvikles, for eksempel med flere praktiske og muntlige former og tydeligere sammenheng med læreplanene. Men å fjerne den helt vil være å kaste barnet ut med badevannet. Eksamen er ikke bare en prøve for elevene; den er også en kontroll av at skolen holder det den lover.",
+            "word_count": 196
+          }
+        ],
+        "task1_summary_text1": {
+          "instruction_nb": "Oppsummer tekst 1 muntlig (ca. 5 minutter).",
+          "model_answer_nb": "Tekst 1 handler om dugnaden som en norsk tradisjon, og om hvordan den har endret seg. Forfatteren forklarer at dugnad er frivillig, ulønnet arbeid som utføres i fellesskap, og at tradisjonen har røtter i bondesamfunnet. Der var naboene avhengige av hverandre for å klare store oppgaver, som slått og husbygging, og gjensidigheten var en nødvendighet, ikke et valg.\n\nI dag, skriver forfatteren, kunne mange av dugnadsoppgavene vært utført av profesjonelle firmaer. At tradisjonen likevel lever, viser at dugnaden først og fremst har blitt et sosialt ritual. Forfatteren illustrerer dette med naboer som raker løv sammen og deler vafler etterpå. Slike møter bygger relasjoner mellom naboer, noe som gjør det lettere å samarbeide og be om hjelp senere.\n\nSamtidig peker teksten på at dugnaden er under press. Folk har travle liv, og noen borettslag har innført gebyr for dem som ikke møter, noe som endrer det frivillige preget. Det er ofte de samme som stiller opp, og det kan skape irritasjon.\n\nForfatteren beskriver også hvordan digitale verktøy har endret dugnaden. Apper gjør det enklere for folk med skiftarbeid eller små barn å bidra når det passer dem. Kritikerne mener likevel at noe går tapt når arbeidet deles opp, fordi det sosiale fellesskapet forutsetter at folk er til stede samtidig. Effektiviteten øker, men fellesskapet styrkes ikke nødvendigvis.\n\nEt eget avsnitt handler om nyankomne. For dem kan dugnaden være en fin anledning til å bli kjent med naboene, men forventningene er ofte uuttalte. Den som ikke kjenner kodene, kan bli misforstått. Forfatteren mener derfor at tydelig informasjon og personlige invitasjoner er viktige.\n\nKonklusjonen er at dugnaden er en tradisjon som tilpasser seg tiden, og at utfordringen er å gjøre den til et fellesskap der alle føler seg velkomne, ikke bare en plikt for de mest pliktoppfyllende.",
+          "model_word_count": 293
+        },
+        "task2_viewpoints_texts2_3": {
+          "instruction_nb": "Presenter synspunktene i tekst 2 og 3. Si hvem du er mest enig med, og argumenter for synet ditt (ca. 5 minutter).",
+          "model_answer_nb": "Tekst 2 og tekst 3 drøfter om eksamen bør avskaffes i skolen. Forfatteren av tekst 2 vil avskaffe eksamen. Hovedargumentet er at eksamen bare måler prestasjonen på én dag, under press, og at både sykdom, nerver og tilfeldig trekk av fag kan gi en karakter som ikke gjenspeiler kunnskapen. Forfatteren mener dessuten at eksamen styrer undervisningen mot trening på formatet i stedet for dybdelæring. Alternativet som foreslås, er bredere vurdering over tid, som mapper, presentasjoner og prosjekter, med retningslinjer og ekstern kvalitetssikring.\n\nForfatteren av tekst 3 er uenig. Her er hovedpoenget at eksamen sikrer likebehandling, fordi alle får de samme oppgavene og blir vurdert av sensorer som ikke kjenner dem. Det beskytter mot at relasjonen til læreren eller hjemmebakgrunn påvirker karakteren. Forfatteren påpeker også at mer underveisvurdering kan gjøre presset permanent. Likevel innrømmer tekst 3 at eksamen kan forbedres, for eksempel med flere praktiske og muntlige former.\n\nJeg er mest enig med tekst 3, men jeg tar med meg viktige innvendinger fra tekst 2. Rettferdighetsargumentet veier tyngst for meg. Jeg har selv tatt muntlig eksamen, og selv om jeg var nervøs, opplevde jeg det som rettferdig at sensor ikke kjente meg. Samtidig kjenner jeg elever som presterte langt under nivået sitt på eksamensdagen, så jeg forstår argumentene i tekst 2. Lærere er profesjonelle, men de er også mennesker, og en anonym, ekstern vurdering er en viktig garanti, særlig for elever som ikke har foreldre som kan argumentere for dem. Samtidig har tekst 2 rett i at eksamen i dag kan være for snever. Jeg mener derfor at vi bør beholde eksamen, men utvikle den i retning av mer praktiske og muntlige oppgaver, slik at den måler flere sider ved kompetansen. Et mulig kompromiss er også å la eksamen telle noe mindre og standpunktkarakteren mer, men med ekstern kontroll av standpunktkarakterene. På den måten får vi både rettferdighet og dybde.",
+          "model_word_count": 309
+        },
+        "task3_claim": {
+          "claim_nb": "Det er viktigere at skolen lærer elevene å samarbeide enn å konkurrere.",
+          "model_answer_nb": "Jeg er i stor grad enig i påstanden. I arbeidslivet og i samfunnet ellers løses de fleste oppgaver i team, og evnen til å lytte, fordele ansvar og bygge videre på andres ideer er avgjørende. Samarbeid lærer også elevene at ulike perspektiver kan gjøre resultatet bedre, noe som er viktig i et mangfoldig samfunn. Likevel vil jeg ikke avskrive konkurranse helt. Sunn konkurranse kan motivere, for eksempel i idrett eller i en debatt, og den kan lære elevene å takle både seier og tap. Problemet oppstår når konkurransen blir hovedregelen og elevene opplever at andres suksess er deres eget nederlag. Skolen bør derfor ha samarbeid som grunnpilar, men bruke konkurranse bevisst og avgrenset, der den faktisk fremmer læring. Ikke minst bør skolen lære elevene å samarbeide med dem de ikke selv har valgt, fordi det er slik både arbeidslivet og samfunnet fungerer. Kort sagt: samarbeid som hovedregel, konkurranse som krydder.",
+          "model_word_count": 150
+        },
+        "practice_items": [
+          {
+            "text": "T1",
+            "q": "Hvor har dugnadstradisjonen sine røtter, ifølge tekst 1?",
+            "options": [
+              "I fagbevegelsen",
+              "I kirken",
+              "I bondesamfunnet"
+            ],
+            "key": "C",
+            "reason": "The text says the tradition has roots in the farming society.",
+            "evidence": "Tradisjonen har røtter i bondesamfunnet",
+            "correct_text": "I bondesamfunnet",
+            "id": "C1-S1-R01"
+          },
+          {
+            "text": "T1",
+            "q": "Hvordan beskriver forfatteren dugnadens funksjon i dag?",
+            "options": [
+              "Som et økonomisk tiltak",
+              "Som en lovpålagt plikt",
+              "Som et sosialt ritual"
+            ],
+            "key": "C",
+            "reason": "Today it is less an economic measure and more a social ritual.",
+            "evidence": "Den er mindre et økonomisk tiltak og mer et sosialt ritual.",
+            "correct_text": "Som et sosialt ritual",
+            "id": "C1-S1-R02"
+          },
+          {
+            "text": "T1",
+            "q": "Hva kan gjøre dugnaden lettere for nyankomne?",
+            "options": [
+              "Tydelig informasjon og en personlig invitasjon",
+              "Høyere gebyr for dem som ikke møter",
+              "At de får lønn for arbeidet"
+            ],
+            "key": "A",
+            "reason": "Clear information and a personal invitation make a big difference.",
+            "evidence": "Tydelig informasjon og en personlig invitasjon kan derfor gjøre en stor forskjell.",
+            "correct_text": "Tydelig informasjon og en personlig invitasjon",
+            "id": "C1-S1-R03"
+          },
+          {
+            "text": "T2",
+            "q": "Hva er et hovedproblem med eksamen, ifølge tekst 2?",
+            "options": [
+              "Den er for dyr for skolene",
+              "Den måler prestasjonen på én bestemt dag",
+              "Den gir for gode karakterer"
+            ],
+            "key": "B",
+            "reason": "Exams measure how a pupil performs on one particular day under pressure.",
+            "evidence": "Eksamen måler først og fremst hvordan en elev presterer på én bestemt dag",
+            "correct_text": "Den måler prestasjonen på én bestemt dag",
+            "id": "C1-S1-R04"
+          },
+          {
+            "text": "T2",
+            "q": "Hvordan påvirker eksamen undervisningen, mener forfatteren av tekst 2?",
+            "options": [
+              "Lærerne trener på formatet i stedet for å utforske faget",
+              "Lærerne slutter å gi lekser",
+              "Elevene får mer tid til prosjekter"
+            ],
+            "key": "A",
+            "reason": "Teachers are tempted to train for the format rather than explore the subject.",
+            "evidence": "blir det fristende å trene på formatet snarere enn å utforske faget",
+            "correct_text": "Lærerne trener på formatet i stedet for å utforske faget",
+            "id": "C1-S1-R05"
+          },
+          {
+            "text": "T2",
+            "q": "Hva foreslår tekst 2 i stedet for eksamen?",
+            "options": [
+              "Å senke kravene",
+              "Å vurdere elevene bredere og over tid",
+              "Å la elevene sette karakter selv"
+            ],
+            "key": "B",
+            "reason": "The alternative is broader assessment over time, not lower standards.",
+            "evidence": "Alternativet er ikke å senke kravene, men å vurdere elevene bredere og over tid.",
+            "correct_text": "Å vurdere elevene bredere og over tid",
+            "id": "C1-S1-R06"
+          },
+          {
+            "text": "T3",
+            "q": "Hvorfor gir eksamen likebehandling, ifølge tekst 3?",
+            "options": [
+              "Alle elever møter de samme oppgavene og vurderes av sensorer som ikke kjenner dem",
+              "Lærerne kjenner elevene godt",
+              "Eksamen er gratis for alle"
+            ],
+            "key": "A",
+            "reason": "Same tasks, same conditions, external examiners who do not know the pupils.",
+            "evidence": "alle elever møter de samme oppgavene, under de samme betingelsene",
+            "correct_text": "Alle elever møter de samme oppgavene og vurderes av sensorer som ikke kjenner dem",
+            "id": "C1-S1-R07"
+          },
+          {
+            "text": "T3",
+            "q": "Hva kan skje med presset hvis man får mer underveisvurdering, ifølge tekst 3?",
+            "options": [
+              "Det forsvinner helt",
+              "Det blir bare lagt på lærerne",
+              "Det kan bli permanent"
+            ],
+            "key": "C",
+            "reason": "If every task counts, pressure may become permanent.",
+            "evidence": "kan presset bli permanent i stedet for konsentrert til noen få dager",
+            "correct_text": "Det kan bli permanent",
+            "id": "C1-S1-R08"
+          },
+          {
+            "text": "T3",
+            "q": "Hvilken holdning har tekst 3 til dagens eksamensordning?",
+            "options": [
+              "Den er perfekt og bør ikke endres",
+              "Den kan utvikles, men bør ikke fjernes",
+              "Den bør erstattes av mappevurdering"
+            ],
+            "key": "B",
+            "reason": "The writer admits it is not perfect and can be developed, but should not be removed.",
+            "evidence": "Det betyr ikke at dagens ordning er perfekt.",
+            "correct_text": "Den kan utvikles, men bør ikke fjernes",
+            "id": "C1-S1-R09"
+          }
+        ],
+        "practice_items_note_en": "Reading items are AlmiNorwegian study aids; the real Part 2 is oral only."
+      }
+    },
+    {
+      "set_id": "C1-S2",
+      "title_nb": "Øvingssett 2",
+      "part1_listening_writing": {
+        "time_minutes": 150,
+        "on_computer": true,
+        "task1_listening_summary": {
+          "title_nb": "Hjemmekontor og distriktene",
+          "instruction_nb": "Du skal høre en lang samtale mellom en kvinne og en mann. Du hører samtalen to ganger, med ett minutts pause etter første gang. Skriv et sammenhengende sammendrag (ikke stikkord) av samtalen. Du skal skrive maks 350 ord.",
+          "plays": 2,
+          "pause_after_first_seconds": 60,
+          "max_words": 350,
+          "transcript_turns": [
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "I dag skal vi snakke om hvordan hjemmekontor kan påvirke livet i distriktene. Jeg heter Sigrid Haugen og jobber som samfunnsplanlegger i en kommune på Vestlandet. Med meg har jeg Amir Rahimi, som flyttet fra Oslo til en liten bygd for to år siden og driver et digitalt designbyrå derfra. Amir, hvorfor valgte du å flytte?"
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Det var egentlig en kombinasjon av praktiske og personlige grunner. Leiligheten vår i Oslo var blitt for liten, og prisene gjorde det umulig å kjøpe noe større. Samtidig hadde jeg erfart at jeg kunne gjøre nesten hele jobben min på nett. Da spurte vi oss selv: Hvorfor skal vi bo dyrt og trangt, når vi kan bo romslig med fjorden utenfor vinduet?"
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Det er akkurat den typen historie mange kommuner drømmer om. Men jeg vil gjerne vite: Har det vært så enkelt som det høres ut?"
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Nei, langt ifra. Det første året var bredbåndet ustabilt, og jeg måtte flere ganger kjøre til kommunehuset for å få god nok forbindelse til viktige møter. Det største problemet var likevel ikke teknisk, men sosialt. Når man ikke har kolleger rundt seg og ikke har vokst opp på stedet, tar det tid å bli en del av fellesskapet."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Det samsvarer med det vi ser i kommunen. Vi har lenge trodd at gode boligtilbud og raskt internett er nok til å trekke folk. Men de som blir boende over tid, er gjerne de som har fått et sosialt nettverk. Derfor har vi begynt å tenke mer på møteplasser, ikke bare på infrastruktur."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hva slags møteplasser tenker du på?"
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Et eksempel er det vi kaller et kontorfellesskap. Vi har gjort om et ledig lokale i sentrum til arbeidsplasser som folk kan leie for en rimelig sum. Der sitter alt fra regnskapsførere til forskere som jobber for selskaper andre steder i landet. Tanken er at de skal få kolleger, selv om de ikke har samme arbeidsgiver."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Det skulle jeg ønske fantes da jeg flyttet. For meg ble det frivilligheten som åpnet døren. Jeg meldte meg som trener for et ungdomslag i fotball, og plutselig kjente jeg halve bygda."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Det er interessant, for det peker på noe vi ofte glemmer: at tilflyttere ikke bare skal tas imot, men også trenger noe å bidra med. Samtidig må vi være ærlige om at ikke alle i bygda ser positivt på tilflyttingen. Noen frykter at boligprisene skal stige, slik at de unge som vokste opp her, ikke har råd til å bli."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Den bekymringen forstår jeg. Jeg har selv hørt kommentarer om at «byfolk» kjøper opp husene. Men jeg tror løsningen er å bygge mer, ikke å stenge folk ute. Dessuten skaper tilflyttere også arbeidsplasser. Jeg har ansatt to lokale ungdommer i byrået mitt."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Det er et viktig poeng. Hvis hjemmekontoret bare fører til at folk bor i distriktene, men bruker pengene sine andre steder, blir gevinsten for lokalsamfunnet begrenset. Det er når tilflytterne handler lokalt, sender barna på den lokale skolen og engasjerer seg i lokalmiljøet, at bygda virkelig styrkes."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvordan ser dere på kommunens rolle når det gjelder bredbånd? Det var jo min største praktiske hodepine."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Vi har lært at vi ikke kan vente på at markedet løser det alene. I områder med få innbyggere er det ikke lønnsomt for selskapene å bygge ut. Derfor har kommunen søkt om offentlige midler og samarbeidet med nabokommunene om utbygging. Nå har nesten alle husstandene tilbud om fiber, men det har tatt flere år."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hva er den største utfordringen for kommunen fremover, slik du ser det?"
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Jeg tror det er usikkerheten. Vi vet ikke om hjemmekontor er en varig endring eller en bølge som vil trekke seg tilbake. Flere arbeidsgivere har de siste årene bedt de ansatte om å komme mer tilbake til kontoret. Hvis den trenden fortsetter, kan noen av tilflytterne bli nødt til å flytte igjen. Derfor kan vi ikke bygge hele strategien vår på hjemmekontor alene."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Det er en reell risiko. Selv har jeg vært heldig, fordi jeg er min egen sjef. Men jeg kjenner folk som har fått beskjed om å møte på kontoret i byen tre dager i uka, og da blir pendlingen fort uholdbar."
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "Nettopp. Derfor mener jeg at kommunen også må jobbe for å skape egne, lokale arbeidsplasser, og ikke bare håpe på at folk tar med seg jobben hjemmefra. Hjemmekontor kan være en del av løsningen, men det kan ikke være hele løsningen."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Hvis du skulle gitt et råd til andre som vurderer å flytte, hva ville det vært?"
+            },
+            {
+              "speaker": "Kvinne",
+              "voice": "nb-NO-PernilleNeural",
+              "text": "At de bør bruke tid på å bli kjent med stedet før de bestemmer seg. Ta gjerne en lengre periode med prøvebolig, snakk med folk og finn ut hvilke fellesskap som finnes. Og så bør de spørre arbeidsgiveren sin om hvor varig ordningen med hjemmekontor egentlig er."
+            },
+            {
+              "speaker": "Mann",
+              "voice": "nb-NO-FinnNeural",
+              "text": "Mitt råd er å møte bygda med nysgjerrighet, ikke med forventninger. Det er du som er ny, og det er du som må ta det første steget. Men når du først har tatt det, får du igjen mer enn du gir."
+            }
+          ],
+          "transcript_word_count": 829,
+          "model_summary_nb": "Samtalen handler om hvordan hjemmekontor kan påvirke distriktene. Samfunnsplanlegger Sigrid Haugen snakker med Amir Rahimi, som for to år siden flyttet fra Oslo til en bygd, der han driver et digitalt designbyrå.\n\nRahimi forklarer at han flyttet fordi leiligheten i Oslo var for liten og prisene for høye, og fordi han kunne utføre jobben sin digitalt. Overgangen var likevel ikke enkel. Bredbåndet var ustabilt det første året, men den største utfordringen var sosial: Det tok tid å bli en del av fellesskapet. Det var først da han ble fotballtrener for et ungdomslag, at han ble kjent med folk.\n\nHaugen bekrefter at kommunen har sett det samme. Bolig og internett er ikke nok; de som blir boende, er dem som får et sosialt nettverk. Kommunen har derfor opprettet et kontorfellesskap i sentrum, der folk med ulike arbeidsgivere kan få kolleger. Hun understreker at tilflyttere også trenger noe å bidra med, og forteller at kommunen har fått på plass bedre bredbånd gjennom offentlige midler og samarbeid med nabokommunene.\n\nSamtalen tar også opp motforestillinger. Noen fastboende frykter at tilflytting gir høyere boligpriser, slik at lokale unge ikke har råd til å bli. Rahimi mener løsningen er å bygge mer, og påpeker at han selv har ansatt to lokale ungdommer. Haugen legger til at gevinsten for bygda først blir stor når tilflytterne handler lokalt, bruker skolen og engasjerer seg i lokalmiljøet.\n\nSom den største utfordringen trekker Haugen fram usikkerheten om hjemmekontor er en varig endring. Flere arbeidsgivere har bedt ansatte komme mer tilbake til kontoret, og kommunen kan derfor ikke bygge strategien sin på hjemmekontor alene, men må også skape lokale arbeidsplasser.\n\nTil slutt gir de råd. Haugen anbefaler å bli godt kjent med stedet, gjerne gjennom en prøveperiode, og å undersøke hvor varig hjemmekontorordningen er. Rahimi oppfordrer tilflyttere til å møte bygda med nysgjerrighet og selv ta det første steget.",
+          "model_summary_word_count": 307,
+          "practice_items": [
+            {
+              "q": "Hvorfor flyttet Amir Rahimi fra Oslo?",
+              "options": [
+                "Leiligheten var for liten, prisene høye, og jobben kunne gjøres på nett",
+                "Han fikk ny jobb i kommunen",
+                "Han ville starte et gårdsbruk"
+              ],
+              "key": "A",
+              "reason": "Too small flat, high prices, and he could work online.",
+              "evidence": "Leiligheten vår i Oslo var blitt for liten",
+              "correct_text": "Leiligheten var for liten, prisene høye, og jobben kunne gjøres på nett",
+              "id": "C1-S2-L01"
+            },
+            {
+              "q": "Hva var den største utfordringen for Rahimi etter flyttingen?",
+              "options": [
+                "Det sosiale",
+                "Det tekniske",
+                "Det økonomiske"
+              ],
+              "key": "A",
+              "reason": "He says the biggest problem was social, not technical.",
+              "evidence": "Det største problemet var likevel ikke teknisk, men sosialt.",
+              "correct_text": "Det sosiale",
+              "id": "C1-S2-L02"
+            },
+            {
+              "q": "Hva har kommunen begynt å legge mer vekt på, ifølge Haugen?",
+              "options": [
+                "Flere veier",
+                "Møteplasser",
+                "Lavere skatt"
+              ],
+              "key": "B",
+              "reason": "They now think more about meeting places, not only infrastructure.",
+              "evidence": "Derfor har vi begynt å tenke mer på møteplasser, ikke bare på infrastruktur.",
+              "correct_text": "Møteplasser",
+              "id": "C1-S2-L03"
+            },
+            {
+              "q": "Hva er tanken bak kontorfellesskapet?",
+              "options": [
+                "At folk skal få kolleger selv om de har ulike arbeidsgivere",
+                "At kommunen skal ansette flere",
+                "At bedrifter skal flytte fra Oslo"
+              ],
+              "key": "A",
+              "reason": "The idea is that people get colleagues despite different employers.",
+              "evidence": "Tanken er at de skal få kolleger, selv om de ikke har samme arbeidsgiver.",
+              "correct_text": "At folk skal få kolleger selv om de har ulike arbeidsgivere",
+              "id": "C1-S2-L04"
+            },
+            {
+              "q": "Hva var det som åpnet døren til bygda for Rahimi?",
+              "options": [
+                "Kontorfellesskapet",
+                "Kirken",
+                "Frivilligheten"
+              ],
+              "key": "C",
+              "reason": "Volunteering (coaching a youth football team) opened the door.",
+              "evidence": "For meg ble det frivilligheten som åpnet døren.",
+              "correct_text": "Frivilligheten",
+              "id": "C1-S2-L05"
+            },
+            {
+              "q": "Hva frykter noen fastboende, ifølge Haugen?",
+              "options": [
+                "At skolen blir lagt ned",
+                "At boligprisene skal stige",
+                "At bredbåndet blir dårligere"
+              ],
+              "key": "B",
+              "reason": "Some fear rising house prices pushing out local youth.",
+              "evidence": "Noen frykter at boligprisene skal stige",
+              "correct_text": "At boligprisene skal stige",
+              "id": "C1-S2-L06"
+            },
+            {
+              "q": "Hvorfor kan ikke kommunen bygge strategien sin på hjemmekontor alene?",
+              "options": [
+                "Fordi staten har forbudt det",
+                "Fordi det er usikkert om hjemmekontor er en varig endring",
+                "Fordi ingen vil flytte til bygda"
+              ],
+              "key": "B",
+              "reason": "It is uncertain whether remote work is a lasting change.",
+              "evidence": "Vi vet ikke om hjemmekontor er en varig endring",
+              "correct_text": "Fordi det er usikkert om hjemmekontor er en varig endring",
+              "id": "C1-S2-L07"
+            },
+            {
+              "q": "Hvilket råd gir Rahimi til dem som vurderer å flytte?",
+              "options": [
+                "Å kreve mer av kommunen",
+                "Å vente med å flytte til barna er voksne",
+                "Å møte bygda med nysgjerrighet"
+              ],
+              "key": "C",
+              "reason": "Meet the village with curiosity, not expectations.",
+              "evidence": "Mitt råd er å møte bygda med nysgjerrighet, ikke med forventninger.",
+              "correct_text": "Å møte bygda med nysgjerrighet",
+              "id": "C1-S2-L08"
+            }
+          ],
+          "practice_items_note_en": "Comprehension items are AlmiNorwegian study aids; the real Task 1 has no multiple-choice items."
+        },
+        "task2_argumentative_writing": {
+          "instruction_nb": "Velg én av de to oppgavene. Presenter saken kort, ta stilling og argumenter for synspunktet ditt. Skriv 300–400 ord.",
+          "min_words": 300,
+          "max_words": 400,
+          "options": [
+            {
+              "prompt_nb": "Bør alle elever i videregående skole ha en obligatorisk periode med arbeidspraksis? Presenter saken, ta stilling og argumenter.",
+              "model_answer_nb": "I debatten om videregående skole er det et tilbakevendende spørsmål hvordan skolen kan knyttes tettere til arbeidslivet. Yrkesfagelever har allerede lange perioder i bedrift, mens elever på studieforberedende program ofte går gjennom tre år uten å ha vært på en arbeidsplass. Spørsmålet er om en obligatorisk praksisperiode for alle vil være et gode eller en unødvendig belastning.\n\nEtter mitt syn bør alle elever få en kort, obligatorisk periode med arbeidspraksis, for eksempel to uker i løpet av skoleløpet. Det viktigste argumentet er at praksis gjør utdanningsvalgene bedre informert. Mange unge velger studier ut fra forestillinger om yrker de aldri har sett innenfra. En periode på et sykehus, i en kommune eller i en privat bedrift kan bekrefte eller avkrefte slike forestillinger, og dermed redusere antallet som bytter studium eller faller fra.\n\nPraksis kan dessuten gi motivasjon. For elever som strever med abstrakt teori, kan det å se hvordan kunnskap brukes i praksis, gjøre skolefagene mer meningsfulle. I tillegg får elevene erfaring med arbeidslivets normer, som punktlighet, samarbeid og ansvar, og de får kanskje en første referanse til CV-en.\n\nMotargumentene må likevel tas på alvor. Skoleåret er allerede fullt, og noen frykter at praksis vil gå ut over tiden til fordypning i fag. Det er også et spørsmål om det finnes nok praksisplasser, særlig i små kommuner, og om kvaliteten blir god nok når mange elever skal ut samtidig. Hvis praksisen blir kaffekoking og kopiering, er nytten begrenset.\n\nDisse innvendingene taler imidlertid for en god organisering, ikke mot ordningen i seg selv. Perioden bør være kort, godt forberedt og fulgt opp med refleksjon i skolen. Skolene bør samarbeide med kommuner og næringsliv om faste avtaler, og offentlige virksomheter bør gå foran.\n\nAlt i alt mener jeg at en obligatorisk praksisperiode kan gi elevene et bedre grunnlag for å velge veien videre, og at den derfor er verdt plassen i timeplanen.",
+              "model_word_count": 309
+            },
+            {
+              "prompt_nb": "Bør tannbehandling for voksne dekkes av det offentlige på samme måte som annen helsehjelp? Presenter saken, ta stilling og argumenter.",
+              "model_answer_nb": "I Norge har tannhelse lenge hatt en særstilling. Mens de fleste andre helsetjenester for voksne i stor grad finansieres av fellesskapet, må mange voksne betale tannbehandling selv. Det har ført til en debatt om tennene bør regnes som en del av kroppen også i helsepolitikken. Jeg mener at det offentlige bør ta et større ansvar, men at en full likestilling med annen helsehjelp bør innføres gradvis.\n\nDet sterkeste argumentet for offentlig dekning er rettferdighet. Når tannbehandling er dyr, utsetter mennesker med lav inntekt å gå til tannlegen. Små problemer utvikler seg da til store og kostbare skader. Dårlige tenner kan også ha sosiale konsekvenser: De kan påvirke selvtillit, jobbmuligheter og evnen til å spise sunt. Det er vanskelig å forsvare at en så grunnleggende del av helsen skal avhenge av lommeboka.\n\nDessuten henger munnhelse sammen med resten av kroppen. Infeksjoner i munnen kan få betydning for andre sykdommer, og forebygging er som regel billigere enn behandling. En ordning som gjør det enklere å gå til jevnlige kontroller, kan derfor lønne seg for samfunnet på sikt.\n\nMotstanderne peker på kostnadene. En full offentlig dekning vil kreve store summer, og pengene må hentes fra andre formål eller gjennom høyere skatter. Det er også en risiko for at etterspørselen øker kraftig, slik at ventetidene blir lange, særlig der det allerede er få tannleger. Noen mener dessuten at tannhelse i stor grad avhenger av egne vaner, og at det er rimelig at den enkelte bærer en del av ansvaret.\n\nDisse argumentene taler for en trinnvis innføring snarere enn for status quo. Man kan for eksempel starte med en årlig gratis kontroll for alle og et tak på hvor mye den enkelte må betale for nødvendig behandling, slik det finnes for andre helsetjenester. Deretter kan ordningen utvides etter hvert som kapasiteten bygges opp.\n\nKonklusjonen min er at tennene fortjener samme plass i fellesskapet som resten av kroppen, og at vi bør bevege oss målrettet i den retningen.",
+              "model_word_count": 322
+            }
+          ]
+        }
+      },
+      "part2_reading_oral": {
+        "prep_minutes": 30,
+        "exam_minutes": "15–20",
+        "individual_recorded": true,
+        "instruction_nb": "Les de tre tekstene. Forbered oppgave 1 og 2. Du kan ta notater. Etter oppgave 1 og 2 får du en påstand fra eksaminator (oppgave 3).",
+        "texts": [
+          {
+            "id": "T1",
+            "title_nb": "Lånord – trussel eller fornyelse?",
+            "text_nb": "Det norske språket har alltid hentet ord utenfra. I middelalderen kom mange ord fra latin gjennom kirken, og senere satte handelen med Hansaforbundet tydelige spor i form av tyske ord som «betale» og «arbeide». Under unionstiden med Danmark ble skriftspråket i stor grad dansk, og først etter 1814 begynte arbeidet med å utvikle egne norske skriftnormer. Lånord er altså ikke noe nytt, men en del av språkets historie.\n\nI dag er det engelsk som påvirker norsk mest. Gjennom populærkultur, teknologi og arbeidsliv har ord som «streame», «deadline» og «feedback» blitt vanlige i dagligtalen. Noen ser dette som en trussel. De frykter at norsk gradvis vil miste terreng, særlig innenfor områder som forskning og næringsliv, der engelsk ofte blir hovedspråket. Særlig i høyere utdanning publiseres mye av forskningen på engelsk, og mange studieprogrammer undervises helt eller delvis på engelsk. Når et språk ikke lenger brukes i viktige samfunnsdomener, kan det over tid bli et språk for hjemmet og fritiden, men ikke for kunnskap og makt.\n\nAndre mener at bekymringen er overdrevet. De peker på at lånord ofte tilpasses norsk uttale, bøying og skrivemåte, og at de dermed blir en del av det norske ordforrådet. Når vi sier «streamet» og «deadlinen», bruker vi norsk grammatikk på et lånt ord. Språket er levende nettopp fordi det kan ta opp i seg nye impulser.\n\nDet finnes også eksempler på at norske avløserord har slått an. Ord som «nettbrett», «skjermbilde» og «lenke» brukes i dag av de fleste, selv om engelske alternativer var vanlige i begynnelsen. Erfaringen tilsier at avløserord har størst sjanse til å bli tatt i bruk når de kommer tidlig, før det engelske ordet har festet seg, og når de er korte og lette å uttale. Et avløserord som oppleves som kunstig eller tungvint, blir sjelden brukt i praksis, uansett hvor godt det er ment.\n\nMange språkforskere skiller derfor mellom to spørsmål. Det første handler om enkeltord, og her er de fleste ganske avslappede. Det andre handler om domenetap, altså at norsk forsvinner fra hele områder av samfunnet. Det er dette siste som regnes som den egentlige utfordringen. Løsningen er ikke å forby lånord, men å sørge for at norsk fortsatt brukes, utvikles og har fagterminologi innenfor alle samfunnsområder.",
+            "word_count": 367
+          },
+          {
+            "id": "T2",
+            "title_nb": "Bygg byene i høyden",
+            "text_nb": "Norske byer vokser, og vi står overfor et valg: Skal vi bygge utover, på bekostning av jordbruksarealer og natur, eller skal vi bygge tettere og høyere der folk allerede bor? Jeg mener svaret er åpenbart. Vi må bygge i høyden.\n\nFor det første er fortetting det mest arealvennlige alternativet. Hver gang en by sprer seg utover, forsvinner matjord og naturområder som aldri kommer tilbake. Ved å bygge høyere rundt kollektivknutepunkter kan flere bo nær jobb, skole og butikker, uten at vi bygger ned verdifulle arealer.\n\nFor det andre gir tette byer bedre grunnlag for et godt kollektivtilbud. Når mange bor innenfor gangavstand fra en stasjon, kan bussen og banen gå oftere, og flere kan klare seg uten bil. Det er bra både for klimaet og for lommeboka.\n\nKritikerne frykter at høyhus gir mørke gater, vind og anonymitet. Det er en reell risiko hvis byggene planlegges dårlig. Men god arkitektur kan løse mye: aktive førsteetasjer med butikker og kafeer, grønne gårdsrom og varierte høyder. Tetthet og livskvalitet er ikke motsetninger. Tvert imot er det i tette bydeler vi finner den yrende bylivskvaliteten mange søker.\n\nVi har ikke råd til å la byene spre seg ukontrollert. Fremtidens byer må vokse oppover.",
+            "word_count": 199
+          },
+          {
+            "id": "T3",
+            "title_nb": "Høyhus er ikke svaret",
+            "text_nb": "Det er blitt et mantra i byplanleggingen at vi må bygge tettere og høyere. Jeg er enig i at vi skal ta vare på matjord og natur, men jeg er skeptisk til at høyhus er den beste veien dit.\n\nHøye bygninger kaster lange skygger, og i et land med lav sol store deler av året kan det gjøre gater og uteområder mørke og kalde. Mange opplever også at høyhusbebyggelse skaper avstand mellom naboer. Det er lettere å bli kjent med dem som bor i samme gate i en lav bebyggelse, enn med hundrevis av beboere i samme tårn.\n\nDessuten er det ikke slik at høyhus automatisk gir lavere boligpriser. De er ofte dyre å bygge og vedlikeholde, og leilighetene i de øverste etasjene selges gjerne som luksusboliger. Resultatet kan bli byer der bare de mest velstående har råd til å bo sentralt.\n\nJeg mener at det finnes en bedre middelvei: tett, men lav bebyggelse, for eksempel kvartaler på fire til seks etasjer med gårdsrom og grønne fellesarealer. Slik kan vi bo mange på et lite område, uten å ofre lys, fellesskap og menneskelig skala. Byene skal være for menneskene som bor der, ikke for skylinen.",
+            "word_count": 195
+          }
+        ],
+        "task1_summary_text1": {
+          "instruction_nb": "Oppsummer tekst 1 muntlig (ca. 5 minutter).",
+          "model_answer_nb": "Tekst 1 handler om lånord i norsk og om hvorvidt de er en trussel mot språket eller en kilde til fornyelse. Innledningsvis viser forfatteren at norsk alltid har tatt opp ord fra andre språk: fra latin gjennom kirken i middelalderen, fra tysk gjennom handelen med Hansaforbundet, med ord som «betale» og «arbeide», og fra dansk under unionstiden. Først etter 1814 begynte arbeidet med egne norske skriftnormer. Lånord er altså en del av språkets historie.\n\nI dag er det engelsk som har størst innflytelse, særlig gjennom populærkultur, teknologi og arbeidsliv. Teksten presenterer to syn. Noen frykter at norsk vil tape terreng, spesielt i forskning og næringsliv, og at språket på sikt kan bli et språk for hjemmet og fritiden, men ikke for kunnskap og makt. Andre mener bekymringen er overdrevet, fordi lånordene ofte tilpasses norsk uttale og grammatikk, slik at de blir en naturlig del av ordforrådet.\n\nTeksten nevner også norske avløserord, som «nettbrett» og «lenke», som har slått an. Slike ord har størst sjanse til å bli brukt når de kommer tidlig og er korte og lette å uttale. Ord som oppleves som kunstige eller tungvinte, blir sjelden tatt i bruk.\n\nForfatteren forklarer til slutt at mange språkforskere skiller mellom enkeltord og domenetap. Enkeltord bekymrer de i liten grad. Den egentlige utfordringen er hvis norsk forsvinner fra hele samfunnsområder. Konklusjonen er at løsningen ikke er å forby lånord, men å sikre at norsk fortsatt brukes og har fagterminologi på alle områder.",
+          "model_word_count": 241
+        },
+        "task2_viewpoints_texts2_3": {
+          "instruction_nb": "Presenter synspunktene i tekst 2 og 3. Si hvem du er mest enig med, og argumenter for synet ditt (ca. 5 minutter).",
+          "model_answer_nb": "Tekst 2 og tekst 3 handler om hvordan norske byer bør vokse. Forfatteren av tekst 2 mener vi må bygge i høyden. Argumentene er for det første at fortetting sparer matjord og natur, og for det andre at tette byer gir grunnlag for et bedre kollektivtilbud, noe som er bra for klimaet og privatøkonomien. Forfatteren erkjenner at høyhus kan gi mørke gater og vind, men mener at god arkitektur kan løse disse problemene.\n\nForfatteren av tekst 3 deler målet om å verne matjord og natur, men er skeptisk til høyhus. Hovedargumentene er at høye bygninger kaster lange skygger i et land med lav sol, at de kan skape avstand mellom naboer, og at de ikke nødvendigvis gir lavere boligpriser. Alternativet som foreslås, er tett, men lav bebyggelse på fire til seks etasjer med gårdsrom og grønne fellesarealer.\n\nJeg er mest enig med tekst 3. Begge tekstene er enige om at vi må bygge tettere, så uenigheten handler egentlig om høyden. Her synes jeg tekst 3 har de sterkeste argumentene, særlig om lys. I Norge er sollys en knapp ressurs store deler av året, og uteområder i skygge blir lite brukt. I tillegg synes jeg tekst 3 har et viktig poeng om boligpriser. Hvis tett bebyggelse bare blir et tilbud for de mest velstående, mister vi noe av det som gjør byene levende: at mennesker med ulik bakgrunn og økonomi bor side om side. Kommunene bør derfor stille krav om en andel rimelige boliger i nye prosjekter. Jeg synes også poenget om menneskelig skala er viktig; nabofellesskap oppstår lettere i kvartaler der man møter de samme menneskene i gården. Samtidig vil jeg ikke utelukke høye bygg helt. Rundt store kollektivknutepunkter kan enkelte høyhus være fornuftige, slik tekst 2 argumenterer for. Men som hovedregel mener jeg at tett og lav bebyggelse gir den beste balansen mellom arealbruk og livskvalitet.",
+          "model_word_count": 307
+        },
+        "task3_claim": {
+          "claim_nb": "Det er bedre å bo i en liten by enn i en storby.",
+          "model_answer_nb": "Jeg er ikke enig i påstanden slik den står, fordi den forutsetter at det finnes ett svar for alle. For mange barnefamilier kan en liten by være ideell: Avstandene er korte, boligene er rimeligere, og det er lettere å bli kjent med naboer og delta i lokalsamfunnet. Men storbyen har fordeler som er vanskelige å erstatte. Den har et større arbeidsmarked, et rikere kulturtilbud og ofte mer spesialiserte helsetjenester og utdanningstilbud. For mange innvandrere er storbyen dessuten et sted der det finnes miljøer og nettverk som gjør det lettere å komme i gang. Hva som er best, avhenger derfor av livsfase, yrke og interesser. Selv kunne jeg tenke meg storbyen mens jeg studerer og bygger karriere, og en mindre by når jeg får barn. Det viktigste er kanskje at begge alternativene er gode, slik at folk har et reelt valg. Derfor bør politikken legge til rette for at både små byer og storbyer kan utvikle seg, og ikke bare favorisere den ene.",
+          "model_word_count": 162
+        },
+        "practice_items": [
+          {
+            "text": "T1",
+            "q": "Hvilket språk påvirket norsk gjennom handelen med Hansaforbundet?",
+            "options": [
+              "Tysk",
+              "Latin",
+              "Engelsk"
+            ],
+            "key": "A",
+            "reason": "Trade with the Hanseatic League left German words.",
+            "evidence": "tyske ord som «betale» og «arbeide»",
+            "correct_text": "Tysk",
+            "id": "C1-S2-R01"
+          },
+          {
+            "text": "T1",
+            "q": "Hva er den egentlige utfordringen, ifølge mange språkforskere i tekst 1?",
+            "options": [
+              "Enkeltord fra engelsk",
+              "Dialekter",
+              "Domenetap"
+            ],
+            "key": "C",
+            "reason": "Domain loss is considered the real challenge, not single words.",
+            "evidence": "Det er dette siste som regnes som den egentlige utfordringen.",
+            "correct_text": "Domenetap",
+            "id": "C1-S2-R02"
+          },
+          {
+            "text": "T1",
+            "q": "Hvorfor mener noen at bekymringen for lånord er overdrevet?",
+            "options": [
+              "Fordi engelsk snart vil forsvinne",
+              "Fordi lånord tilpasses norsk uttale, bøying og skrivemåte",
+              "Fordi lånord er forbudt i skolen"
+            ],
+            "key": "B",
+            "reason": "Loanwords are adapted to Norwegian pronunciation, inflection and spelling.",
+            "evidence": "lånord ofte tilpasses norsk uttale, bøying og skrivemåte",
+            "correct_text": "Fordi lånord tilpasses norsk uttale, bøying og skrivemåte",
+            "id": "C1-S2-R03"
+          },
+          {
+            "text": "T2",
+            "q": "Hvorfor er fortetting arealvennlig, ifølge tekst 2?",
+            "options": [
+              "Høyhus er billige å bygge",
+              "Folk trenger ikke kollektivtransport",
+              "Matjord og natur bygges ikke ned"
+            ],
+            "key": "C",
+            "reason": "Urban sprawl destroys farmland and nature that never returns.",
+            "evidence": "forsvinner matjord og naturområder som aldri kommer tilbake",
+            "correct_text": "Matjord og natur bygges ikke ned",
+            "id": "C1-S2-R04"
+          },
+          {
+            "text": "T2",
+            "q": "Hvordan svarer tekst 2 på kritikken om mørke gater og vind?",
+            "options": [
+              "At god arkitektur kan løse mye",
+              "At kritikken er feil",
+              "At man bør slutte å bygge"
+            ],
+            "key": "A",
+            "reason": "The writer admits the risk but says good architecture can solve much.",
+            "evidence": "Men god arkitektur kan løse mye",
+            "correct_text": "At god arkitektur kan løse mye",
+            "id": "C1-S2-R05"
+          },
+          {
+            "text": "T2",
+            "q": "Hva er forholdet mellom tetthet og livskvalitet, ifølge tekst 2?",
+            "options": [
+              "De er motsetninger",
+              "De er ikke motsetninger",
+              "Tetthet gir alltid dårligere livskvalitet"
+            ],
+            "key": "B",
+            "reason": "The writer states density and quality of life are not opposites.",
+            "evidence": "Tetthet og livskvalitet er ikke motsetninger.",
+            "correct_text": "De er ikke motsetninger",
+            "id": "C1-S2-R06"
+          },
+          {
+            "text": "T3",
+            "q": "Hvorfor er lange skygger et særlig problem i Norge, ifølge tekst 3?",
+            "options": [
+              "Fordi det regner mye",
+              "Fordi byene er små",
+              "Fordi solen står lavt store deler av året"
+            ],
+            "key": "C",
+            "reason": "Low sun much of the year makes shadows a bigger problem.",
+            "evidence": "i et land med lav sol store deler av året",
+            "correct_text": "Fordi solen står lavt store deler av året",
+            "id": "C1-S2-R07"
+          },
+          {
+            "text": "T3",
+            "q": "Hva sier tekst 3 om høyhus og boligpriser?",
+            "options": [
+              "Høyhus gir ikke automatisk lavere priser",
+              "Høyhus gir alltid lavere priser",
+              "Høyhus har ingen betydning for prisene"
+            ],
+            "key": "A",
+            "reason": "High-rises do not automatically lower prices; top floors are sold as luxury flats.",
+            "evidence": "er det ikke slik at høyhus automatisk gir lavere boligpriser",
+            "correct_text": "Høyhus gir ikke automatisk lavere priser",
+            "id": "C1-S2-R08"
+          },
+          {
+            "text": "T3",
+            "q": "Hvilken løsning foreslår tekst 3?",
+            "options": [
+              "Eneboliger med store hager",
+              "Tett, men lav bebyggelse",
+              "Flere høyhus rundt stasjonene"
+            ],
+            "key": "B",
+            "reason": "Dense but low-rise blocks of four to six floors with courtyards.",
+            "evidence": "tett, men lav bebyggelse",
+            "correct_text": "Tett, men lav bebyggelse",
+            "id": "C1-S2-R09"
+          }
+        ],
+        "practice_items_note_en": "Reading items are AlmiNorwegian study aids; the real Part 2 is oral only."
+      }
+    }
+  ]
+}

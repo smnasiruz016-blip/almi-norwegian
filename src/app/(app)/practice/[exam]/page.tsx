@@ -3,6 +3,8 @@
 
 import Link from "next/link";
 import { MOCK_FORMS, isShortMock } from "@/lib/no/mocks";
+import { PackMockList } from "@/components/no/PackMockList";
+import { packForExam } from "@/lib/no/pack-2026";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { examBySlug, SKILL_LABELS } from "@/lib/no/registry";
@@ -10,10 +12,10 @@ import { isFreeSkill } from "@/lib/no/types";
 import type { NorwegianSkill, NorwegianTrack } from "@/lib/no/types";
 
 const TRACK_LABEL: Record<NorwegianTrack, string> = {
-  CITIZENSHIP: "Citizenship — Norskprøven B1–B2 + Statsborgerprøven",
-  PERMANENT_RESIDENCE: "Permanent residence — Norskprøven A2–B1 + Samfunnskunnskapsprøven",
-  GETTING_STARTED: "Getting started — Norskprøven A1–A2",
-  UNIVERSITY: "University admission — Bergenstesten",
+  CITIZENSHIP: "Citizenship",
+  PERMANENT_RESIDENCE: "Permanent residence",
+  GETTING_STARTED: "Getting started",
+  UNIVERSITY: "University admission",
 };
 
 export default async function ExamPage({
@@ -76,6 +78,14 @@ export default async function ExamPage({
         </div>
       </section>
 
+      {/* RR-487: the full 2026 mocks for this exam. */}
+      {packForExam(exam.slug).length ? (
+        <section>
+          <h2 className="text-lg font-semibold text-almi-ink">Full mock tests</h2>
+          <PackMockList mocks={packForExam(exam.slug)} />
+        </section>
+      ) : null}
+
       {/* RR-458: every exam has a timed mock now. RR-443: only the exams that HAVE a timed mock show one. The old card offered a "full timed mock" for every exam,
           which was neither full-length nor timed. */}
       {MOCK_FORMS.filter((f) => f.examSlug === exam.slug).map((f) => (
@@ -97,7 +107,7 @@ export default async function ExamPage({
                 {f.clock === "task"
                   ? "16 speaking tasks, each on its own countdown; answers are typed and graded as text."
                   : `${f.sections.map((s) => `${s.label} ${s.minutes} min`).join(" · ")}, with a visible countdown${isShortMock(f) ? " (a short mock: fewer tasks than the real test)" : ""}.`}{" "}
-                Raw results with explanations at the end, never an official UDI or HK-dir result.
+                Raw results with explanations at the end, never an official result.
               </p>
             </div>
             <span className="text-sm font-semibold text-almi-coral">Start the mock →</span>

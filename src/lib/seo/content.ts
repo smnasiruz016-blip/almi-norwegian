@@ -5,6 +5,7 @@
 // never an official UDI / Ministry result; citizenship NEVER a fixed year
 // count — always "confirm with UDI".
 
+import { CITIZENSHIP_A2, CITIZENSHIP_RULE } from "@/lib/no/exam-facts";
 import { ALL_EXAMS, examBySlug, type ExamMeta } from "@/lib/no/registry";
 import {
   hash, pick, studyPath, jobsPath,
@@ -52,13 +53,10 @@ const SUBJECT_META: Record<string, { field: string; regulated: boolean }> = {
   "agriculture-environment": { field: "agriculture and environmental science", regulated: false },
 };
 
-// The exam anchors the funnel links to. Norskprøven B1–B2 (B1–B2) is the
-// citizenship language exam and the lead hook; Norskprøven A2–B1 (A2–B1) is the
-// permanent-residence exam; Bergenstesten (≈C1) is the university route; the
-// Statsborgerprøven is the citizenship society-knowledge test.
-const NORSKPROVE_B1B2 = examBySlug("norskprove-b1b2")!; // citizenship language exam (B1–B2)
-const NORSKPROVE_A2B1 = examBySlug("norskprove-a2b1")!; // permanent residence (A2–B1)
-const STUDIE = examBySlug("bergenstesten")!; // university admission (≈C1)
+// The exam anchors the funnel links to. RR-487: who runs each test and what UDI asks for come from lib/no/exam-facts.ts.
+const NORSKPROVE_B1B2 = examBySlug("norskprove-b1b2")!; // the lead paper
+const NORSKPROVE_A2B1 = examBySlug("norskprove-a2b1")!; // the A2–B1 paper
+const STUDIE = examBySlug("bergenstesten")!; // university admission, run by Folkuniversitetet
 const INDF = examBySlug("statsborgerproven")!; // citizenship knowledge test
 
 // A short roster of well-known Norwegian universities, named generically so the
@@ -69,7 +67,7 @@ const NO_UNIS = "the University of Oslo, NTNU in Trondheim, the University of Be
 const READINESS_LINE =
   "AlmiNorwegian gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official UDI or Ministry result.";
 const CITIZENSHIP_HEDGE =
-  "Norwegian citizenship commonly requires Norskprøven B1–B2 (B1–B2) and the Statsborgerprøven (a Norwegian society knowledge test), alongside residency and other conditions. The exams sit under the HK-dir (the Directorate for Higher Education and Skills), and applications are handled by UDI. The rules change, so we don't state a fixed number of residency years or a fixed step — always confirm the current requirement with UDI. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
+  `${CITIZENSHIP_RULE} ${CITIZENSHIP_A2} There are also residence and other conditions. Confirm your own case with UDI, which decides applications.`;
 const MISSION_LINE =
   "25% of AlmiNorwegian proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
@@ -145,7 +143,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       {
         heading: "The Norwegian-language requirement",
         body: [
-          `Norway offers a number of English-taught programmes, especially at master's level — those may not require Norwegian for admission. Norwegian-taught programmes typically ask for roughly B1–B2, which maps to ${NORSKPROVE_A2B1.name} or ${NORSKPROVE_B1B2.name}, and higher-level admission may go through Bergenstesten. Either way you'll need Norwegian for paperwork, part-time work and everyday life. Confirm the exact requirement with the specific university and programme.`,
+          `Norway offers a number of English-taught programmes, especially at master's level — those may not require Norwegian for admission. Norwegian-taught programmes typically ask for roughly B1–B2, which maps to ${NORSKPROVE_A2B1.name} or ${NORSKPROVE_B1B2.name}; some ask for Norskprøven C1 or Bergenstesten. Either way you'll need Norwegian for paperwork, part-time work and everyday life. Confirm the exact requirement with the specific university and programme.`,
           sm.regulated
             ? `${subject.name} is often a regulated field: beyond admission, professional practice in Norway can require a set Norwegian level plus separate recognition of your qualifications (for example authorisation through the Norwegian Directorate of Health, Helsedirektoratet, for healthcare roles). Treat the exam as one step and confirm recognition with the relevant Norwegian authority.`
             : `For ${sm.field}, a solid B1–B2 lets you follow a Norwegian-taught programme, write assignments and integrate — aim a level above the minimum if you can.`,
@@ -175,7 +173,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
     related: [
       { href: `/exams/${level.slug}`, label: `${examLabel(level)} exam guide` },
       { href: `/exams/${STUDIE.slug}`, label: `Bergenstesten — university admission` },
-      { href: `/exams/${NORSKPROVE_B1B2.slug}`, label: `Norskprøven B1–B2 (B1–B2) — citizenship language exam` },
+      { href: `/exams/${NORSKPROVE_B1B2.slug}`, label: `Norskprøven B1–B2` },
       ...relatedStudy(subject, country, seed),
     ],
     breadcrumbs: [
@@ -233,10 +231,10 @@ export function buildJobsPage(role: SeoRole, country: SeoCountry, hub: SeoHub, o
     ],
     faq: [
       { q: `Do I need Norwegian to work as a ${role.name} in Norway?`, a: `It depends on the role. Client-facing and regulated jobs usually expect B1–B2 or more; some technical roles in ${hub.name} run in English. You'll still need Norwegian for daily life and long-term stay. Confirm with the employer.` },
-      { q: `Which Norwegian level should I practise?`, a: `Norskprøven A2–B1 (A2–B1) is a common permanent-residence baseline and many jobs want B1–B2. AlmiNorwegian shows an honest readiness band, never an official result.` },
+      { q: `Which Norwegian level should I practise?`, a: `Permanent residence asks for oral A2 and citizenship for oral B1; many jobs want B1–B2. AlmiNorwegian shows an honest readiness band, never an official result.` },
     ],
     related: [
-      { href: `/exams/${NORSKPROVE_B1B2.slug}`, label: `Norskprøven B1–B2 (B1–B2) — citizenship language exam` },
+      { href: `/exams/${NORSKPROVE_B1B2.slug}`, label: `Norskprøven B1–B2` },
       { href: `/exams/${NORSKPROVE_A2B1.slug}`, label: `${examLabel(NORSKPROVE_A2B1)} exam guide` },
       ...HUBS.filter((h) => h.slug !== hub.slug).map((h) => ({ href: jobsPath(role.slug, country.slug, h.slug), label: `${role.name} in ${h.name}` })),
     ],
@@ -254,23 +252,23 @@ export function buildJobsPage(role: SeoRole, country: SeoCountry, hub: SeoHub, o
 // ---- EXAM LEVEL PAGE --------------------------------------------------------
 export function buildLevelPage(exam: ExamMeta): SeoPage {
   const path = `/exams/${exam.slug}`;
-  const isLead = exam.lead === true; // Norskprøven B1–B2 — citizenship language exam
+  const isLead = exam.lead === true; // Norskprøven B1–B2 — the lead paper
   const isUniversity = exam.track === "UNIVERSITY"; // Bergenstesten
   const isKnowledge = exam.knowledge === true; // Statsborgerprøven / Samfunnskunnskapsprøven
 
-  const leadLine = ` It is the B1–B2 Norwegian exam commonly required for Norwegian citizenship, administered under the HK-dir (the Directorate for Higher Education and Skills) and covering Reading, Written Presentation and Speaking. Citizenship also requires the Statsborgerprøven and other conditions — confirm the current rules with UDI.`;
-  const universityLine = ` It is the advanced (≈C1) Norwegian exam for admission to Norwegian-taught university programmes, assessing the four language skills at a high level.`;
+  const leadLine = ` It is run by HK-dir, the Norwegian Directorate for Higher Education and Skills, and has four parts you can take separately. For citizenship only the oral part counts, and it must be B1 or higher.`;
+  const universityLine = ` It is run by Folkuniversitetet, not by HK-dir, and is used for admission to Norwegian-taught programmes. Its page states no CEFR level. HK-dir has its own test at C1, Norskprøven C1.`;
   const knowledgeLine = ` It is a multiple-choice test of Norwegian society, history and culture — a knowledge test, not a language-proficiency exam.`;
   const ladderLine = ` It sits on the Norskprøven ladder and assesses Reading (Leseforståelse), Listening (Lytteforståelse), Writing (Skriftlig framstilling) and Speaking (Muntlig).`;
   const trackLine = isLead ? leadLine : isUniversity ? universityLine : isKnowledge ? knowledgeLine : ladderLine;
 
   const levelSentence = isKnowledge
     ? `${exam.name} is a Norwegian society knowledge test.`
-    : `${exam.name} sits at CEFR ${exam.cefr}.`;
+    : isUniversity ? `${exam.name} is a higher-level Norwegian test (Test i norsk – høyere nivå).` : `${exam.name} covers CEFR ${exam.cefr}.`;
   const levelQ = `What is the ${exam.name}?`;
   const levelA = isKnowledge
     ? `${exam.name} is a multiple-choice knowledge test about Norwegian society — not a language exam. AlmiNorwegian gives you honest practice, never an official result.`
-    : `${exam.name} maps to CEFR ${exam.cefr}. AlmiNorwegian shows an honest per-skill readiness band, not an official result.`;
+    : `${levelSentence} AlmiNorwegian shows an honest per-skill readiness band, not an official result.`;
 
   const skillsAssessed = isKnowledge
     ? " It is answered as multiple-choice questions; a strong result means you know the material well."
@@ -278,17 +276,17 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
 
   return {
     h1: isLead
-      ? `${exam.name} (${exam.cefr}) — the Norwegian citizenship language exam`
+      ? `${exam.name}: format and honest practice`
       : isKnowledge
         ? `${exam.name} — Norwegian society knowledge test`
         : `${examLabel(exam)} — Norwegian exam`,
     subtitle: exam.blurb,
     metaTitle: isLead
-      ? `${exam.name}: the Norwegian citizenship language exam — format & honest practice`
+      ? `${exam.name}: format, oral mocks & honest practice`
       : isKnowledge
         ? `${exam.name} — Norwegian society knowledge test practice`
         : `${examLabel(exam)} — Norwegian exam format & honest practice`,
-    metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isLead ? "Commonly required for Norwegian citizenship — confirm current residency rules with UDI." : isKnowledge ? "A practice knowledge test, not the official question bank." : "A practice estimate, not an official result."}`,
+    metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isLead ? "Citizenship asks for B1 in the oral part only." : isKnowledge ? "A practice knowledge test, not the official question bank." : "A practice estimate, not an official result."}`,
     canonicalPath: path,
     indexable: true,
     intro: [
@@ -296,16 +294,16 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     ],
     sections: [
       isLead
-        ? { heading: "Norskprøven B1–B2, residency and citizenship", body: [CITIZENSHIP_HEDGE] }
+        ? { heading: "Norskprøven B1–B2 and citizenship", body: [CITIZENSHIP_HEDGE] }
         : isKnowledge
           ? { heading: `About the ${exam.name}`, body: [`${exam.blurb} Our questions are original practice in the spirit of the real test — they are not the official question bank, and no practice score is an official result.`] }
-          : { heading: `Who ${exam.name} is for`, body: [`${exam.blurb} It suits learners who can already handle Norwegian at roughly ${exam.cefr} and want an honest read on whether they're ready across all four skills.`] },
+          : { heading: `Who ${exam.name} is for`, body: [`${exam.blurb} It suits learners ${isUniversity ? "with strong Norwegian" : `around ${exam.cefr}`} who want an honest read on whether they're ready across all four skills.`] },
       {
         heading: "Honest readiness, not a fake score",
         body: [
           isKnowledge
             ? `Every question is auto-marked so you see exactly where you stand. ${READINESS_LINE}`
-            : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate; speaking answers are typed and graded as text. ${READINESS_LINE}`,
+            : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate; the AI reads speaking answers as text. ${READINESS_LINE}`,
           CTA_LINE,
         ],
       },
@@ -317,7 +315,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     faq: [
       { q: levelQ, a: levelA },
       isLead
-        ? { q: `Is Norskprøven B1–B2 what I need for Norwegian citizenship?`, a: `Norskprøven B1–B2 (B1–B2) is the language exam commonly required for naturalisation, together with the Statsborgerprøven. There are also residency and other conditions, and rules change — confirm the current requirement with UDI. We help you prepare fairly, never to shortcut the process.` }
+        ? { q: `Is Norskprøven B1–B2 what I need for Norwegian citizenship?`, a: `Only its oral part, and any approved oral test with a B1 result counts. ${CITIZENSHIP_RULE} Confirm your own case with UDI.` }
         : { q: `Is my AlmiNorwegian result official?`, a: `No — it's an honest practice estimate to guide your prep. Only the official assessment issues a real result.` },
     ],
     related: [

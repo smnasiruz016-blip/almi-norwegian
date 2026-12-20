@@ -36,7 +36,7 @@ export function resolveGradeTask(body: GradeTaskBody): GradeTask {
 export function buildGradePrompt(task: Extract<GradeTask, { ok: true }>, response: string): { system: string; user: string } {
   const { item, isSpeaking } = task;
   const exam = ALL_EXAMS.find((e) => e.exam === item.exam);
-  const examName = exam?.name ?? "the Norwegian exam";
+  const examName = item.examName ?? exam?.name ?? "the Norwegian exam";
   // The level to judge THIS task at: the item's own level; else the exam's label ONLY IF it really is a single CEFR level
   // (isCefrLevel rejects "A2–B1" and "Knowledge test"); else no level, and the model is told to assume none.
   const cefr: CefrLevel | null = isCefrLevel(item.cefr) ? (item.cefr as CefrLevel) : isCefrLevel(exam?.cefr) ? (exam!.cefr as CefrLevel) : null;

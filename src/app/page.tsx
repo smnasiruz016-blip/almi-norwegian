@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/no/registry";
+import { CITIZENSHIP_A2, CITIZENSHIP_RULE, RESIDENCE_RULE, WHO_RUNS } from "@/lib/no/exam-facts";
 import { mockListLine } from "@/lib/no/mocks";
+import { PACK_LINE } from "@/lib/no/pack-2026";
+import { HeroAccountLink } from "@/components/no/HeroAccountLink";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
@@ -14,7 +17,7 @@ export const metadata: Metadata = {
     absolute: "AlmiNorwegian | Practise Norwegian Exams with Honest Readiness",
   },
   description:
-    "Stop guessing your Norwegian level for UDI or ministry requirements. Practise real Norskprøven A1–A2, A2–B1, B1–B2, Bergenstesten and the citizenship tests with honest AI readiness bands.",
+    "Original practice and full mock tests for Norskprøven A1–C1, Bergenstesten, Statsborgerprøven and the social studies test, with honest AI readiness estimates.",
   openGraph: {
     title: "AlmiNorwegian — honest Norwegian exam practice",
     description:
@@ -26,12 +29,12 @@ const PROMISES = [
   {
     title: "Every Norwegian goal",
     detail:
-      "Citizenship (Norskprøven B1–B2 + Statsborgerprøven), permanent residence (Norskprøven A2–B1 + Samfunnskunnskapsprøven), getting started (Norskprøven A1–A2) and university (Bergenstesten) — the language exams across Reading, Listening, Writing and Speaking, plus the society knowledge tests.",
+      "Citizenship (oral B1 and a knowledge test), permanent residence (oral A2 and the social studies test), getting started (Norskprøven A1–A2) and university (Norskprøven C1 or Bergenstesten): Reading, Listening, Writing and Speaking, plus both knowledge tests.",
   },
   {
     title: "Honest readiness, not a fake score",
     detail:
-      "Objective Reading and Listening are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). We never invent an official UDI or Ministry result.",
+      "Objective Reading and Listening are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate (the AI reads speaking answers as text). We never invent an official UDI or Ministry result.",
   },
   {
     title: "100% original material",
@@ -49,18 +52,23 @@ const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across every track",
   "Free, unlimited auto-marked Reading, Listening and knowledge-test practice",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official UDI result",
-  `A timed mock for every exam: ${mockListLine()}`,
+  `${PACK_LINE}`,
+  `More timed practice: ${mockListLine()}`,
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
 const FAQ = [
   {
     q: "Which Norwegian exams does AlmiNorwegian cover?",
-    a: "The Norskprøven ladder — Norskprøven A1–A2, A2–B1 (permanent residence) and B1–B2 (citizenship) — plus Bergenstesten (≈C1, university admission), all across Reading, Listening, Writing and Speaking. And the two Norwegian society knowledge tests: the Statsborgerprøven (citizenship) and the Samfunnskunnskapsprøven (permanent residence). The exams sit under the HK-dir (the Directorate for Higher Education and Skills). You pick your exam in your account, and your practice runs for it.",
+    a: `Norskprøven A1–A2, A2–B1, B1–B2 and C1, Bergenstesten, the Statsborgerprøven and the Samfunnskunnskapsprøven (social studies test). ${WHO_RUNS} You pick your exam in your account, and your practice runs for it.`,
   },
   {
     q: "What do I need for Norwegian citizenship?",
-    a: "Norwegian citizenship commonly requires Norskprøven B1–B2 (B1–B2) and the Statsborgerprøven, alongside residency and other conditions. The rules change over time — so we don't state a fixed number of years or a fixed step. Always confirm the current requirement with UDI (Utlendingsdirektoratet) before you rely on it. We help you prepare fairly; we never claim to help anyone shortcut the process.",
+    a: `${CITIZENSHIP_RULE} ${CITIZENSHIP_A2} There are also residence and other conditions. Confirm your own case with UDI (Utlendingsdirektoratet).`,
+  },
+  {
+    q: "What do I need for permanent residence in Norway?",
+    a: `${RESIDENCE_RULE} There are also residence, income and other conditions. Confirm your own case with UDI.`,
   },
   {
     q: "Is my AlmiNorwegian estimate my real exam result?",
@@ -68,7 +76,7 @@ const FAQ = [
   },
   {
     q: "How does the citizenship track work?",
-    a: "You practise the four skills — Reading, Listening, Writing and Speaking — at the Norskprøven B1–B2 level (B1–B2), and you can practise the Statsborgerprøven society questions too. Reading, Listening and the knowledge MCQs are auto-marked; Writing and Speaking get honest AI feedback (speaking answers are typed and graded as text). It's preparation, not the official test, and it points you to what to work on next.",
+    a: "The oral part is the language requirement, so start there: full oral papers with a recorded partner, timers and your own recording, then AI feedback on what you said (as text, not your pronunciation). Add full Statsborgerprøven or social studies mocks with the real number of questions and the real time. Reading, Listening and Writing practice is there too. It's preparation, not the official test, and it points you to what to work on next.",
   },
   {
     q: "Is the practice copied from a real exam?",
@@ -103,7 +111,7 @@ function ReadinessMockup() {
     <div className="relative mx-auto w-full max-w-sm">
       <div className="rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 shadow-xl">
         <div className="flex items-center justify-between">
-          <p className="text-xs font-bold uppercase tracking-wider text-almi-text-muted">Sample readiness · Norskprøven B1–B2 (B1–B2)</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-almi-text-muted">Sample readiness · Norskprøven B1–B2</p>
           <span className="rounded-full bg-almi-bg-peach px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-almi-ink">Sample</span>
         </div>
         <ul className="mt-4 space-y-3">
@@ -153,8 +161,8 @@ export default function Home() {
               Practise Norwegian with <span className="text-almi-coral">honest readiness.</span>
             </h1>
             <p className="mt-5 text-lg text-almi-text">
-              Original practice for the Norskprøven ladder (A1–A2 to B1–B2), Bergenstesten and the Norwegian
-              society knowledge tests — with an honest readiness estimate against each exam's real
+              Original practice and full mock tests for Norskprøven (A1 to C1), Bergenstesten and the two
+              knowledge tests, with an honest readiness estimate against each exam's real
               criteria, so you know exactly what to work on next.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -164,9 +172,7 @@ export default function Home() {
               >
                 Try free for 48 hours
               </Link>
-              <Link href="/login" className="text-sm font-medium text-almi-coral hover:underline">
-                Already have an account? Log in →
-              </Link>
+              <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
               Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied
@@ -181,9 +187,8 @@ export default function Home() {
         <div className="mx-auto max-w-3xl">
           <h2 className="text-center text-3xl font-semibold text-almi-ink">An honest estimate, not a fake score</h2>
           <p className="mt-5 text-base text-almi-text">
-            The real exams are set and marked by their official bodies — the Norskprøven exams and
-            the knowledge tests sit under the HK-dir (the Directorate for Higher Education and Skills) — so anyone
-            promising you a precise official result from practice is guessing. AlmiNorwegian does the
+            {WHO_RUNS} Only they give real results, so anyone promising you a precise official result from
+            practice is guessing. AlmiNorwegian does the
             honest thing instead: we estimate your readiness from your practice and show it plainly —
             a per-skill band (Clear or Borderline) against each exam's real criteria.
           </p>
@@ -201,21 +206,19 @@ export default function Home() {
           <span className="inline-flex items-center rounded-full bg-almi-coral/15 px-3 py-1 text-xs font-bold uppercase tracking-wide text-almi-coral-deep">
             Citizenship route
           </span>
-          <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Norskprøven B1–B2 + Statsborgerprøven — the citizenship path. Start here.</h2>
+          <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Citizenship: oral B1 and one knowledge test. Start here.</h2>
           <p className="mt-4 text-base text-almi-text">
-            Norwegian citizenship commonly requires Norskprøven B1–B2 — the B1–B2 Norwegian-language exam — and
-            the Statsborgerprøven, a Norwegian society knowledge test. Practise the four language skills and
-            the society questions, and get an honest read on whether you're ready. There are also
-            residency and other conditions, and rules change, so always confirm the current requirement
-            with UDI. We help you prepare fairly — never to shortcut the process.
+            {CITIZENSHIP_RULE} There are also residence and other conditions; confirm your own case with UDI.
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
             <Link
               href="/signup"
               className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
             >
-              Practise Norskprøven B1–B2 — free for 48 hours
+              Practise Norwegian — free for 48 hours
             </Link>
+            <Link href="/requirements/norway/which-test" className="font-semibold text-almi-coral-text underline">Which test do I need?</Link>
+            <Link href="/mock" className="font-semibold text-almi-coral-text underline">All mock tests</Link>
           </div>
         </div>
       </section>
@@ -226,7 +229,7 @@ export default function Home() {
           <h2 className="text-center text-3xl font-semibold text-almi-ink">Start from your goal</h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-base text-almi-text-muted">
             Reading, Listening and the society knowledge questions are auto-marked and free to practise.
-            Writing and Speaking are graded with honest AI feedback against each exam's real criteria; speaking answers are typed and graded as text.
+            Writing and Speaking are graded with honest AI feedback against each exam's real criteria; speaking answers are read as text.
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {TRACKS.map((t) => (
