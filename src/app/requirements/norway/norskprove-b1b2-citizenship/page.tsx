@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BySignIn } from "@/components/BySignIn";
 
 // Honest requirements explainer: what Norwegian you actually need for citizenship,
 // and how to PREPARE for it. Framed as honest preparation, never as beating or
@@ -27,6 +28,8 @@ import Link from "next/link";
 // HOLDING 2026-08-09 — was `2592000` (30-day ISR). No recurring regeneration under holding.
 export const revalidate = false;
 
+const BAND_BTN =
+  "mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep";
 const PATH = "/requirements/norway/norskprove-b1b2-citizenship";
 
 const UDI_SOURCE = "https://www.udi.no/en/word-definitions/test-requirements-norwegian-citizenship/";
@@ -227,13 +230,15 @@ export default function Page() {
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
           <p className="text-base font-semibold text-almi-ink">Practise the oral part — and the rest — honestly.</p>
-          <Link
-            href="/signup"
-            className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Try free for 48 hours
-          </Link>
-          <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime</p>
+          <BySignIn
+            signedOut={
+              <>
+                <Link href="/signup" className={BAND_BTN}>Try free for 48 hours</Link>
+                <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime</p>
+              </>
+            }
+            signedIn={<Link href="/practice" className={BAND_BTN}>Go to your practice</Link>}
+          />
         </section>
 
         <section className="mt-10 rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-5">
