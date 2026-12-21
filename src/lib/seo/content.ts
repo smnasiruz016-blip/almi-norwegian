@@ -70,8 +70,12 @@ const CITIZENSHIP_HEDGE =
   `${CITIZENSHIP_RULE} ${CITIZENSHIP_A2} There are also residence and other conditions. Confirm your own case with UDI, which decides applications.`;
 const MISSION_LINE =
   "25% of AlmiNorwegian proceeds fund the Shamool Foundation's social mission.";
-const CTA_LINE =
+export const CTA_LINE =
   "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $12/month after, cancel anytime.";
+
+/** RR-495 · CTA_LINE for a signed-in learner: their 48 hours started at sign-up, so it is not offered again. */
+export const CTA_LINE_SIGNED_IN =
+  "Reading and Listening practice is free; unlimited AI feedback on Writing and Speaking and the timed mocks are $12/month, cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
   // Norwegian-taught study typically asks for roughly B1–B2. We point demanding /
