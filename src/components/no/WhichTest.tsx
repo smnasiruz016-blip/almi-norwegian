@@ -3,7 +3,7 @@
 // RR-487 · "Which test do I need?" Every sentence comes from lib/no/exam-facts.ts (UDI's and the government's own pages).
 import Link from "next/link";
 import { useState } from "react";
-import { CHECKED_ON, CITIZENSHIP_A2, CITIZENSHIP_RULE, PROPOSAL, RESIDENCE_RULE, SRC } from "@/lib/no/exam-facts";
+import { ADMISSION_READ_ON, ADMISSION_RULE, CHECKED_ON, CITIZENSHIP_A2, CITIZENSHIP_RULE, PROPOSAL, RESIDENCE_RULE, SRC } from "@/lib/no/exam-facts";
 
 type Goal = "" | "citizenship" | "residence" | "study";
 type Oral = "" | "none" | "A1" | "A2" | "B1";
@@ -58,7 +58,7 @@ export function WhichTest() {
         {goal === "study" ? (
           <div className="mt-5 space-y-3 rounded-xl bg-almi-bg p-4 text-base">
             <p className="text-xl font-semibold text-almi-ink">Ask the university which result it wants.</p>
-            <p>HK-dir states that university admission asks for B2 in reading. Some programmes ask for more, such as Norskprøven C1 (HK-dir) or Bergenstesten (Folkuniversitetet).</p>
+            <p>{ADMISSION_RULE} Some programmes ask for more. Source: <Src href={SRC.admission}>NTNU, language requirements</Src>. Checked {ADMISSION_READ_ON}.</p>
             <p className="text-sm">Sources: <Src href={SRC.norskprove}>HK-dir, Norskprøven</Src> · <Src href={SRC.bergenstesten}>Folkuniversitetet</Src>. Checked {CHECKED_ON}.</p>
             <p><Link href="/exams/norskprove-c1" className={LINK}>About Norskprøven C1</Link></p>
           </div>
