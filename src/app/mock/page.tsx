@@ -22,7 +22,7 @@ export default function MockListPage() {
           {PACK_LINE}. Each part has a visible countdown that keeps running if you reload or leave; if a part runs out while
           you are away, you choose whether to submit what you had or start it again. At the end you see the right answers with
           reasons, the transcripts and the model answers. All material is original AlmiNorwegian content in Bokmål: practice,
-          not an official result. The mocks are part of the $12/month plan.
+          not an official result. The mocks are part of the $15/month plan.
         </p>
         {([
           ["knowledge", "Statsborgerprøven and Samfunnskunnskapsprøven", "The real number of questions, the real time, and every question read aloud if you want. Citizenship asks for one of the two, the second one taken in Norwegian.", [...packGroup("statsborger"), ...packGroup("samfunn")]],
