@@ -5,7 +5,7 @@
 // never an official UDI / Ministry result; citizenship NEVER a fixed year
 // count — always "confirm with UDI".
 
-import { CITIZENSHIP_A2, CITIZENSHIP_RULE } from "@/lib/no/exam-facts";
+import { ADMISSION_READ_ON, ADMISSION_RULE, CITIZENSHIP_A2, CITIZENSHIP_RULE, SRC } from "@/lib/no/exam-facts";
 import { ALL_EXAMS, examBySlug, type ExamMeta } from "@/lib/no/registry";
 import {
   hash, pick, studyPath, jobsPath,
@@ -78,11 +78,10 @@ export const CTA_LINE_SIGNED_IN =
   "Reading and Listening practice is free; unlimited AI feedback on Writing and Speaking and the timed mocks are $15/month, cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
-  // Norwegian-taught study typically asks for roughly B1–B2. We point demanding /
-  // regulated fields at Norskprøven B1–B2 (B1–B2) and others at Norskprøven A2–B1
-  // (A2–B1) as the honest general practice target; the specific university sets
-  // its own exact required level (Bergenstesten for higher-level programmes).
-  return SUBJECT_META[subjectSlug]?.regulated ? NORSKPROVE_B1B2 : NORSKPROVE_A2B1;
+  // Admission asks for B2 in all four parts (ADMISSION_RULE), and only the B1–B2 paper can
+  // show B2, so every subject points there. The A2–B1 paper stops at B1.
+  void subjectSlug;
+  return NORSKPROVE_B1B2;
 }
 
 // Display label for an exam. Append the level only when the name doesn't already
@@ -147,10 +146,10 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       {
         heading: "The Norwegian-language requirement",
         body: [
-          `Norway offers a number of English-taught programmes, especially at master's level — those may not require Norwegian for admission. Norwegian-taught programmes typically ask for roughly B1–B2, which maps to ${NORSKPROVE_A2B1.name} or ${NORSKPROVE_B1B2.name}; some ask for Norskprøven C1 or Bergenstesten. Either way you'll need Norwegian for paperwork, part-time work and everyday life. Confirm the exact requirement with the specific university and programme.`,
+          `Norway offers a number of English-taught programmes, especially at master's level — those may not require Norwegian for admission. Norwegian-taught programmes ask for more: ${ADMISSION_RULE} (source: ${SRC.admission}, checked ${ADMISSION_READ_ON}). B2 is a result on ${NORSKPROVE_B1B2.name}. Either way you'll need Norwegian for paperwork, part-time work and everyday life. Confirm the exact requirement with the specific university and programme.`,
           sm.regulated
             ? `${subject.name} is often a regulated field: beyond admission, professional practice in Norway can require a set Norwegian level plus separate recognition of your qualifications (for example authorisation through the Norwegian Directorate of Health, Helsedirektoratet, for healthcare roles). Treat the exam as one step and confirm recognition with the relevant Norwegian authority.`
-            : `For ${sm.field}, a solid B1–B2 lets you follow a Norwegian-taught programme, write assignments and integrate — aim a level above the minimum if you can.`,
+            : `For ${sm.field}, aim for B2 in all four parts: you will read, write assignments and take part in class in Norwegian.`,
         ],
       },
       recognitionSection,
@@ -167,11 +166,11 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       },
     ],
     faq: [
-      { q: `Do I need Norwegian to study ${subject.name} in Norway?`, a: `For Norwegian-taught programmes, usually around B1–B2. Many English-taught master's waive it for admission, but you'll still need Norwegian day-to-day. Confirm with the university.` },
+      { q: `Do I need Norwegian to study ${subject.name} in Norway?`, a: `For Norwegian-taught programmes, yes. ${ADMISSION_RULE} Many English-taught master's waive it for admission, but you'll still need Norwegian day-to-day. Confirm with the university.` },
       { q: `Will a Norwegian degree be recognised in ${country.name}?`, a: origin.localized
         ? `Recognition of a foreign degree in ${country.name} goes through ${origin.recognitionBody}. ${origin.equivalenceNote} Confirm the current process on the official site${origin.recognitionUrl ? ` (${origin.recognitionUrl})` : ""}.`
         : origin.equivalenceNote },
-      { q: `Which level should I aim for?`, a: `Most Norwegian-taught higher education sits around ${NORSKPROVE_A2B1.name} to ${NORSKPROVE_B1B2.name}, and higher-level programmes may use Bergenstesten. Regulated fields and professional practice may need more. AlmiNorwegian shows an honest per-skill readiness band, not an official score.` },
+      { q: `Which level should I aim for?`, a: `B2 for Norwegian-taught study. ${ADMISSION_RULE} Regulated fields and professional practice may need more. AlmiNorwegian shows an honest per-skill readiness band, not an official score.` },
       { q: `Is the readiness estimate my real result?`, a: `No. It's a practice estimate against the real criteria to guide your prep. Only the official assessment issues a real result.` },
     ],
     related: [
@@ -186,7 +185,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       { name: country.name, path: path },
     ],
     jsonLd: faqJsonLd([
-      { q: `Do I need Norwegian to study ${subject.name} in Norway?`, a: `For Norwegian-taught programmes, usually around B1–B2; many English-taught master's waive it for admission. Confirm with the university.` },
+      { q: `Do I need Norwegian to study ${subject.name} in Norway?`, a: `For Norwegian-taught programmes, yes. ${ADMISSION_RULE} Many English-taught master's waive it for admission. Confirm with the university.` },
     ], `${SITE}${path}`, `Study ${subject.name} in Norway from ${country.name}`),
   };
 }

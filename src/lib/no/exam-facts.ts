@@ -13,6 +13,7 @@ export const SRC = {
   bergenstesten: "https://www.folkuniversitetet.no/en/bergenstesten",
   citizenship: "https://www.udi.no/ord-og-begreper/krav-om-prover-for-a-fa-norsk-statsborgerskap/",
   residence: "https://udi.no/en/important-messages/changes-to-the-requirements-for-a-permanent-residence-permit/",
+  admission: "https://www.ntnu.no/studier/opptak/sprakkrav",
   proposal: "https://www.regjeringen.no/id3166963/",
   bergenFees: "https://www.bergen.kommune.no/omkommunen/avdelinger/bergen-laringssenter-for-norsk-og-samfunnskunnskap/prover/norskprover-a1-a2-a2-b1-b1-b2",
   baerumFees: "https://www.baerum.kommune.no/globalassets/om-barum-kommune/organisasjon/voksenopplaringssenteret/prislister/prisliste-host-2026.pdf",
@@ -26,6 +27,10 @@ export const CITIZENSHIP_A2 =
   "A2 oral is enough in some cases. Examples are stateless applicants, applicants over 55 who came as refugees or resettled refugees, and applicants over 55 who receive uføretrygd.";
 export const RESIDENCE_RULE =
   "For permanent residence (ages 18–67, police appointment on or after 1 September 2025), you need A2 or higher in an oral Norwegian test. You also need to pass the social studies test, which you can take in a language you understand.";
+/** Admission to Norwegian-taught study. NTNU's own page (SRC.admission), read on ADMISSION_READ_ON. */
+export const ADMISSION_READ_ON = "25 December 2026";
+export const ADMISSION_RULE =
+  "NTNU, for example, asks for at least B2 in all four parts of Norskprøven, or a pass in both parts of Bergenstesten.";
 export const PROPOSAL =
   "Proposal, not yet decided: on 21 June 2026 the government proposed stricter citizenship rules, including 8 consecutive years of residence (today: 8 of the last 11), 6 years for spouses of Norwegian citizens, and 7 years and oral B1 for stateless applicants. Parliament must still decide.";
 
