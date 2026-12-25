@@ -146,7 +146,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       {
         heading: "The Norwegian-language requirement",
         body: [
-          `Norway offers a number of English-taught programmes, especially at master's level — those may not require Norwegian for admission. Norwegian-taught programmes ask for more: ${ADMISSION_RULE} (source: ${SRC.admission}, checked ${ADMISSION_READ_ON}). B2 is a result on ${NORSKPROVE_B1B2.name}. Either way you'll need Norwegian for paperwork, part-time work and everyday life. Confirm the exact requirement with the specific university and programme.`,
+          `Norway offers a number of English-taught programmes, especially at master's level — those may not require Norwegian for admission. Norwegian-taught programmes ask for more: ${ADMISSION_RULE} Source: ${SRC.admission}, checked on ${ADMISSION_READ_ON}. B2 is a result on ${NORSKPROVE_B1B2.name}. Either way you'll need Norwegian for paperwork, part-time work and everyday life. Confirm the exact requirement with the specific university and programme.`,
           sm.regulated
             ? `${subject.name} is often a regulated field: beyond admission, professional practice in Norway can require a set Norwegian level plus separate recognition of your qualifications (for example authorisation through the Norwegian Directorate of Health, Helsedirektoratet, for healthcare roles). Treat the exam as one step and confirm recognition with the relevant Norwegian authority.`
             : `For ${sm.field}, aim for B2 in all four parts: you will read, write assignments and take part in class in Norwegian.`,
