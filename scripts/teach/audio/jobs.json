@@ -1,0 +1,10458 @@
+{
+ "packVersion": "2026-12-29.2",
+ "jobs": [
+  {
+   "id": "o0001",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0002",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0003",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0004",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0005",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0006",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0007",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0008",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0009",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0010",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0011",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0012",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0013",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0014",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0015",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0016",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0017",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0018",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0019",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0020",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0021",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0022",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0023",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0024",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0025",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0026",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0027",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Æ",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0028",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ø",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0029",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Å",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0030",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0031",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "god morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0032",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "god dag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0033",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "god kveld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0034",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ha det",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0035",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vi ses",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0036",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "takk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0037",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vær så god",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0038",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "unnskyld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0039",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "velkommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0040",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0041",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "nei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0042",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "høre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0043",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "null",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0044",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "en",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0045",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "to",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0046",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0047",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0048",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0049",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "seks",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0050",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sju",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0051",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "åtte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0052",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0053",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0054",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! H, E, I."
+    }
+   ]
+  },
+  {
+   "id": "o0055",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina: hå, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "o0056",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "En, to, tre."
+    }
+   ]
+  },
+  {
+   "id": "o0057",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Fem, seks, sju."
+    }
+   ]
+  },
+  {
+   "id": "o0058",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "To. Åtte."
+    }
+   ]
+  },
+  {
+   "id": "o0059",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ni. Ny."
+    }
+   ]
+  },
+  {
+   "id": "o0060",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God morgen!"
+    }
+   ]
+  },
+  {
+   "id": "o0061",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk. — Vær så god."
+    }
+   ]
+  },
+  {
+   "id": "o0062",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kort, bord, barn. Kino."
+    }
+   ]
+  },
+  {
+   "id": "o0063",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bønder. Bønner.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0064",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk. Vi ses."
+    }
+   ]
+  },
+  {
+   "id": "o0065",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God kveld!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0066",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God kveld.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0067",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid Mansour?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0068",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0069",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Velkommen!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0070",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0071",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hør: en, to, tre.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0072",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "En, to, tre.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0073",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja! Vær så god.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0074",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0075",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0076",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God dag. Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0077",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Unnskyld?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0078",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina: hå, i, enn, a.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0079",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk. Velkommen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0080",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk. Ha det!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0081",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ha det!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0082",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "E, Æ, Ø, Å.",
+     "rate": "-10%",
+     "say": "E, Æ, Ø, Å."
+    }
+   ]
+  },
+  {
+   "id": "o0083",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Y, I, U, O, Å."
+    }
+   ]
+  },
+  {
+   "id": "o0084",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "B, P, D, T, G, K."
+    }
+   ]
+  },
+  {
+   "id": "o0085",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "F, V, W, L, M, R."
+    }
+   ]
+  },
+  {
+   "id": "o0086",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "C, J, Q, X, Z."
+    }
+   ]
+  },
+  {
+   "id": "o0087",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Lars: ell, a, ærr, ess."
+    }
+   ]
+  },
+  {
+   "id": "o0088",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hør: fire, fem, seks, sju."
+    }
+   ]
+  },
+  {
+   "id": "o0089",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, god morgen! Velkommen!"
+    }
+   ]
+  },
+  {
+   "id": "o0090",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God kveld!"
+    }
+   ]
+  },
+  {
+   "id": "o0091",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina: hå, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "o0092",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vær så god. — Takk."
+    }
+   ]
+  },
+  {
+   "id": "o0093",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Unnskyld! Ha det!"
+    }
+   ]
+  },
+  {
+   "id": "o0094",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God kveld! Hør: A, B, C.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0095",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "jeg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0096",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "du",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0097",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "han",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0098",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hun",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "o0099",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0100",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "dere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0101",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "de",
+     "rate": "-20%",
+     "say": "de!"
+    }
+   ]
+  },
+  {
+   "id": "o0102",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "være",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0103",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hete",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0104",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "komme",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0105",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "snakke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0106",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0107",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "hvor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0108",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hva",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0109",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hvordan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0110",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "og",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0111",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "også",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0112",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0113",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "navn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0114",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "språk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0115",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0116",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "norsk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0117",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "engelsk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0118",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "urdu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0119",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "arabisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0120",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "pakistansk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0121",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "egyptisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0122",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "litt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0123",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "forstå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0124",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er Hina. Han er Khalid."
+    }
+   ]
+  },
+  {
+   "id": "o0125",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi er fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "o0126",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "De er fra Egypt."
+    }
+   ]
+  },
+  {
+   "id": "o0127",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva heter du? — Jeg heter Imran Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "o0128",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor kommer du fra? — Jeg kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "o0129",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Snakker du norsk? — Ja, litt."
+    }
+   ]
+  },
+  {
+   "id": "o0130",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor kommer du fra?"
+    }
+   ]
+  },
+  {
+   "id": "o0131",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg kommer fra Egypt."
+    }
+   ]
+  },
+  {
+   "id": "o0132",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Ingrid! Snakker du engelsk?"
+    }
+   ]
+  },
+  {
+   "id": "o0133",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid og Hina, snakker dere norsk?"
+    }
+   ]
+  },
+  {
+   "id": "o0134",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid snakker arabisk og engelsk."
+    }
+   ]
+  },
+  {
+   "id": "o0135",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina er pakistansk. Hun kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "o0136",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Jeg heter Ingrid. Hva heter du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0137",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei. Jeg heter Khalid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0138",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor kommer du fra, Khalid?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0139",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg kommer fra Egypt, fra Alexandria.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0140",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg snakker arabisk og engelsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0141",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Snakker du også norsk?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0142",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Litt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0143",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra! Og hvordan har du det?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0144",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0145",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Velkommen, Khalid!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0146",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, jeg heter Khalid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0147",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, jeg heter Hina. Jeg kommer fra Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0148",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Fra Lahore?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0149",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, fra Faisalabad. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0150",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg er fra Egypt. Snakker du arabisk?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0151",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei. Jeg snakker urdu og engelsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0152",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvordan har du det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0153",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra, takk. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0154",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra, takk. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0155",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0156",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg heter Hina. Jeg kommer fra Pakistan, fra Faisalabad.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0157",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Han snakker arabisk og litt norsk."
+    }
+   ]
+  },
+  {
+   "id": "o0158",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Snakker dere engelsk?"
+    }
+   ]
+  },
+  {
+   "id": "o0159",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg kommer fra Egypt. Jeg forstår litt norsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0160",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg heter Hina. Jeg kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "o0161",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg snakker urdu og engelsk."
+    }
+   ]
+  },
+  {
+   "id": "o0162",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Snakker du norsk? — Litt."
+    }
+   ]
+  },
+  {
+   "id": "o0163",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Unnskyld, jeg forstår ikke."
+    }
+   ]
+  },
+  {
+   "id": "o0164",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Jeg heter Ingrid. Hva heter du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0165",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ha",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0166",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "familie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0167",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "far",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0168",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0169",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bror",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0170",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "søster",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0171",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sønn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0172",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "datter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0173",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "barn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0174",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0175",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0176",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "foreldre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0177",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gammel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0178",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hvem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0179",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "et",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0180",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0181",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "det",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0182",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "min",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0183",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "din",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0184",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0185",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hennes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0186",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ikke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0187",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ingen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0188",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "år",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0189",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "elleve",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0190",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tolv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0191",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tretten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0192",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fjorten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0193",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "femten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0194",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "seksten",
+     "rate": "-20%",
+     "say": "Seksten."
+    }
+   ]
+  },
+  {
+   "id": "o0195",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sytten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0196",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "atten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0197",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "nitten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0198",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tjue",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0199",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har en sønn."
+    }
+   ]
+  },
+  {
+   "id": "o0200",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Yusuf er fem år."
+    }
+   ]
+  },
+  {
+   "id": "o0201",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor gammel er du?"
+    }
+   ]
+  },
+  {
+   "id": "o0202",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "En mann, en kone og et barn."
+    }
+   ]
+  },
+  {
+   "id": "o0203",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Yusuf er et barn. Imran er en mann."
+    }
+   ]
+  },
+  {
+   "id": "o0204",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har ett barn."
+    }
+   ]
+  },
+  {
+   "id": "o0205",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Yusuf er et barn."
+    }
+   ]
+  },
+  {
+   "id": "o0206",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mannen heter Imran."
+    }
+   ]
+  },
+  {
+   "id": "o0207",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Barnet er fem år."
+    }
+   ]
+  },
+  {
+   "id": "o0208",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Konen heter Rania.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0209",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har to brødre og tre søstre."
+    }
+   ]
+  },
+  {
+   "id": "o0210",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hun har to sønner."
+    }
+   ]
+  },
+  {
+   "id": "o0211",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mannen min heter Imran."
+    }
+   ]
+  },
+  {
+   "id": "o0212",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Sønnen hans heter Yusuf."
+    }
+   ]
+  },
+  {
+   "id": "o0213",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er min far, ikke din!"
+    }
+   ]
+  },
+  {
+   "id": "o0214",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er ikke gammel."
+    }
+   ]
+  },
+  {
+   "id": "o0215",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, jeg har ingen bror."
+    }
+   ]
+  },
+  {
+   "id": "o0216",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvem er det, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0217",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er familien min. Det er moren min, og det er faren min.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0218",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og hvem er det?",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0219",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Broren min og søsteren min.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0220",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvor gammel er søsteren din?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0221",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hun er sytten år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0222",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og broren din?",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0223",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Han er nitten. Foreldrene mine har tre barn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0224",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid, har du barn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0225",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, jeg har en sønn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0226",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva heter han?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0227",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Han heter Yusuf. Han er fem år. Og du? Har du barn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0228",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, ikke ennå.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0229",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hva heter mannen din?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0230",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Han heter Imran. Og konen din?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0231",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Konen min heter Rania.",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0232",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg har en sønn. Han heter Yusuf, og han er fem år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0233",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mannen har to sønner og en datter."
+    }
+   ]
+  },
+  {
+   "id": "o0234",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Femten, seksten, atten, tjue."
+    }
+   ]
+  },
+  {
+   "id": "o0235",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hun er tretten år, og broren hennes er sytten."
+    }
+   ]
+  },
+  {
+   "id": "o0236",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har en bror og en søster."
+    }
+   ]
+  },
+  {
+   "id": "o0237",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mannen min heter Imran."
+    }
+   ]
+  },
+  {
+   "id": "o0238",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor gammel er søsteren din?"
+    }
+   ]
+  },
+  {
+   "id": "o0239",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, jeg har ingen bror."
+    }
+   ]
+  },
+  {
+   "id": "o0240",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Hvem er det?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0241",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "jobbe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0242",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "studere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0243",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0244",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gjøre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0245",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "i",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0246",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "på",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0247",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "elektriker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0248",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "sykepleier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0249",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "lærer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0250",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "student",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0251",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "programmerer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0252",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sykehus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0253",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "firma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0254",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "telefon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0255",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "nummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0256",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gate",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0257",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "skole",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0258",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "utdanning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0259",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tretti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0260",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "førti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0261",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "femti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0262",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "seksti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0263",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sytti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0264",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "åtti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0265",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "nitti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0266",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hundre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0267",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran jobber i et firma."
+    }
+   ]
+  },
+  {
+   "id": "o0268",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva gjør du? — Jeg er lærer."
+    }
+   ]
+  },
+  {
+   "id": "o0269",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor på Tøyen."
+    }
+   ]
+  },
+  {
+   "id": "o0270",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid er programmerer."
+    }
+   ]
+  },
+  {
+   "id": "o0271",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ingrid er lærer."
+    }
+   ]
+  },
+  {
+   "id": "o0272",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg bor på Tøyen, i Oslo."
+    }
+   ]
+  },
+  {
+   "id": "o0273",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hun er sykepleier på et sykehus."
+    }
+   ]
+  },
+  {
+   "id": "o0274",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran er trettitre."
+    }
+   ]
+  },
+  {
+   "id": "o0275",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina er tjuesju år."
+    }
+   ]
+  },
+  {
+   "id": "o0276",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Tjueen. Enogtjue.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o1050",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hva gjør mannen din, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1051",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mannen min er elektriker. Og du, Khalid?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1052",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg er programmerer, i et firma.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1053",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor bor du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1054",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg bor i Oslo.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1055",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor også i Oslo, på Tøyen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1056",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvor jobber mannen din?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1057",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Han jobber i et firma i Oslo.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0285",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag. Hva heter du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0286",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg heter Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0287",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvor gammel er du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0288",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er tjuesju år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0289",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jobber du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0290",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, jeg jobber ikke. Jeg lærer norsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0291",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Studerer du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0292",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei. Jeg har en utdanning fra Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0293",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og hvor bor du?",
+     "pitch": "-12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0294",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg bor på Tøyen, i Oslo.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0295",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk, Hina. Velkommen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0296",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg er elektriker. Jeg jobber i et firma i Oslo."
+    }
+   ]
+  },
+  {
+   "id": "o0297",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hun er femtifem, og han er sekstifem."
+    }
+   ]
+  },
+  {
+   "id": "o0298",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg er trettito år, og jeg er programmerer.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0299",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Førti, sytti, åtti, nitti."
+    }
+   ]
+  },
+  {
+   "id": "o0300",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er elektriker. Jeg jobber i et firma."
+    }
+   ]
+  },
+  {
+   "id": "o0301",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg bor på Tøyen, i Oslo."
+    }
+   ]
+  },
+  {
+   "id": "o0302",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva gjør du?"
+    }
+   ]
+  },
+  {
+   "id": "o0303",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er tjuesju år."
+    }
+   ]
+  },
+  {
+   "id": "o0304",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag. Hva heter du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0305",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "klokken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0306",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "halv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0307",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kvart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0308",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "over",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0309",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0310",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "formiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0311",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ettermiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0312",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kveld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0313",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "natt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0314",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "nå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0315",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stå opp",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0316",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "spise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0317",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "begynne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0318",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sove",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0319",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0320",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "alltid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0321",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tidlig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0322",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "frokost",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0323",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "time",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0324",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "til",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0325",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "så",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0326",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hjem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0327",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sent",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0328",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "først",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0329",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva er klokken? — Den er halv ni."
+    }
+   ]
+  },
+  {
+   "id": "o0330",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken er kvart over åtte."
+    }
+   ]
+  },
+  {
+   "id": "o0331",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kurset begynner klokken halv seks."
+    }
+   ]
+  },
+  {
+   "id": "o0332",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken seks står Imran opp."
+    }
+   ]
+  },
+  {
+   "id": "o0333",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I dag jobber jeg ikke."
+    }
+   ]
+  },
+  {
+   "id": "o0334",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Først spiser jeg, og så går jeg."
+    }
+   ]
+  },
+  {
+   "id": "o0335",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina står opp klokken sju."
+    }
+   ]
+  },
+  {
+   "id": "o0336",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Står du opp tidlig?"
+    }
+   ]
+  },
+  {
+   "id": "o0337",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken åtte går Ingrid hjem."
+    }
+   ]
+  },
+  {
+   "id": "o0338",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Om kvelden går jeg på norskkurs."
+    }
+   ]
+  },
+  {
+   "id": "o0339",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God morgen, Hina!"
+    }
+   ]
+  },
+  {
+   "id": "o0340",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God morgen. Hva er klokken?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0341",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Den er kvart over seks."
+    }
+   ]
+  },
+  {
+   "id": "o0342",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I dag står jeg opp klokken sju.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0343",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg står alltid opp klokken seks. Jeg begynner klokken sju."
+    }
+   ]
+  },
+  {
+   "id": "o0344",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Spiser du frokost nå?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0345",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja. Og så går jeg."
+    }
+   ]
+  },
+  {
+   "id": "o0346",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kommer du sent hjem i dag?",
+     "pitch": "+12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "o0347",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Nei, klokken halv fire."
+    }
+   ]
+  },
+  {
+   "id": "o0348",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra. Klokken fem går jeg på norskkurs.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0349",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid, hva er klokken nå?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0350",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Den er halv åtte.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0351",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja. Og kurset begynner klokken …?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0352",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Klokken halv seks.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0353",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra! Står du opp tidlig, Khalid?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0354",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, jeg står opp klokken seks.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0355",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Og spiser du frokost?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0356",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, alltid. Først spiser jeg, og så går jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0357",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Og om kvelden?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0358",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Om kvelden spiser jeg, og så sover jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0359",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den er halv ni."
+    }
+   ]
+  },
+  {
+   "id": "o0360",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken er kvart over seks."
+    }
+   ]
+  },
+  {
+   "id": "o0361",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den er kvart på ni."
+    }
+   ]
+  },
+  {
+   "id": "o0362",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken halv seks begynner kurset."
+    }
+   ]
+  },
+  {
+   "id": "o0363",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg står opp klokken seks. Jeg jobber fra sju til tre."
+    }
+   ]
+  },
+  {
+   "id": "o0364",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ingrid går hjem klokken åtte."
+    }
+   ]
+  },
+  {
+   "id": "o0365",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva er klokken? — Den er halv ni."
+    }
+   ]
+  },
+  {
+   "id": "o0366",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg står opp klokken sju."
+    }
+   ]
+  },
+  {
+   "id": "o0367",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Først spiser jeg frokost, og så går jeg."
+    }
+   ]
+  },
+  {
+   "id": "o0368",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Om kvelden går jeg på norskkurs."
+    }
+   ]
+  },
+  {
+   "id": "o0369",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Hva er klokken nå?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0370",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mandag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0371",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "tirsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0372",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "onsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0373",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "torsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0374",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fredag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0375",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "lørdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0376",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "søndag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0377",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "januar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0378",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "februar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0379",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "mars",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0380",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "april",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0381",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mai",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0382",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "juni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0383",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "juli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0384",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "august",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0385",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "september",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0386",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "oktober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0387",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "november",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0388",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "desember",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0389",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "uke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0390",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "dag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0391",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "bursdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0392",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "når",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0393",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vær",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0394",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "kald",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0395",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "varm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0396",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "regne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0397",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vinter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0398",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sommer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0399",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0400",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina har bursdag den fjerde februar."
+    }
+   ]
+  },
+  {
+   "id": "o0401",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I dag er det tirsdag den første september."
+    }
+   ]
+  },
+  {
+   "id": "o0402",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Når har du bursdag?"
+    }
+   ]
+  },
+  {
+   "id": "o0403",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Om mandagen jobber Imran."
+    }
+   ]
+  },
+  {
+   "id": "o0404",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "På søndager jobber Imran ikke."
+    }
+   ]
+  },
+  {
+   "id": "o0405",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Om vinteren er det kaldt."
+    }
+   ]
+  },
+  {
+   "id": "o0406",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det regner i dag."
+    }
+   ]
+  },
+  {
+   "id": "o0407",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvordan er været? — Det er varmt."
+    }
+   ]
+  },
+  {
+   "id": "o0408",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Når har du bursdag, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0409",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Fjerde februar. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0410",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "I juni.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0411",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Er det varmt i juni i Egypt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0412",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, om sommeren er det varmt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0413",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Og i Norge er det kaldt om vinteren.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0414",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja! Og det regner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0415",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi ses på torsdag!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1058",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hina, er det varmt på søndag?"
+    }
+   ]
+  },
+  {
+   "id": "o1059",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, det regner på søndag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1060",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og på lørdag?"
+    }
+   ]
+  },
+  {
+   "id": "o1061",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "På lørdag regner det ikke. Det er kaldt.",
+     "pitch": "+12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "o1062",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, om vinteren er det kaldt i Norge."
+    }
+   ]
+  },
+  {
+   "id": "o1063",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Og om sommeren er det varmt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1064",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ikke alltid!"
+    }
+   ]
+  },
+  {
+   "id": "o1065",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, ikke alltid. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0424",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mandag, tirsdag, onsdag, torsdag."
+    }
+   ]
+  },
+  {
+   "id": "o0425",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Fredag, lørdag, søndag."
+    }
+   ]
+  },
+  {
+   "id": "o0426",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har bursdag den fjerde februar.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0427",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I juli og august er det sommer."
+    }
+   ]
+  },
+  {
+   "id": "o0428",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det regner, og det er kaldt."
+    }
+   ]
+  },
+  {
+   "id": "o0429",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har bursdag den fjerde februar."
+    }
+   ]
+  },
+  {
+   "id": "o0430",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Når har du bursdag?"
+    }
+   ]
+  },
+  {
+   "id": "o0431",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I dag regner det, og det er kaldt."
+    }
+   ]
+  },
+  {
+   "id": "o0432",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Om sommeren er det varmt."
+    }
+   ]
+  },
+  {
+   "id": "o0433",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Når har du bursdag?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0434",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "by",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0435",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "plass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0436",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stasjon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0437",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "apotek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0438",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0439",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "supermarked",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0440",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "park",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0441",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "moské",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0442",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "der",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0443",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "her",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0444",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "nær",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0445",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "langt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0446",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "venstre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0447",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "høyre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0448",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "rett fram",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0449",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ved siden av",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0450",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "overfor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0451",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hjørne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0452",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "svinge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0453",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bibliotek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0454",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0455",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er et apotek på hjørnet."
+    }
+   ]
+  },
+  {
+   "id": "o0456",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er to supermarkeder her."
+    }
+   ]
+  },
+  {
+   "id": "o0457",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Er det en bank i nærheten?"
+    }
+   ]
+  },
+  {
+   "id": "o0458",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Apoteket ligger overfor banken."
+    }
+   ]
+  },
+  {
+   "id": "o0459",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Biblioteket ligger ved siden av stasjonen."
+    }
+   ]
+  },
+  {
+   "id": "o0460",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor ligger parken? Er det langt unna?"
+    }
+   ]
+  },
+  {
+   "id": "o0461",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Gå rett fram, og sving til venstre på hjørnet."
+    }
+   ]
+  },
+  {
+   "id": "o0462",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Sving til høyre ved banken."
+    }
+   ]
+  },
+  {
+   "id": "o0463",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Unnskyld, hvor ligger apoteket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0464",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Gå rett fram, og ta til venstre på hjørnet.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0465",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Til venstre på hjørnet?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0466",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja. Apoteket ligger overfor banken.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0467",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Er det langt unna?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0468",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Nei, det er ikke langt.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0469",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Og er det et supermarked her?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0470",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, det er et supermarked ved siden av stasjonen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0471",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Tusen takk! Ha det.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0472",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ha det bra.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o1066",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Khalid! Velkommen til Tøyen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1067",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk! Hvor bor dere?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1068",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor her, i Lønneveien.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1069",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Er det et supermarked i nærheten?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1070",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, det er to supermarkeder. Og det er et bibliotek ved siden av stasjonen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1071",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Er det en moské her?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1072",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja. Det er en moské i nærheten, og en park.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1073",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvor ligger parken?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1074",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Gå rett fram, og sving til høyre. Parken ligger overfor biblioteket.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1075",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0483",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Gå rett fram, og sving til venstre."
+    }
+   ]
+  },
+  {
+   "id": "o0484",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er et apotek og en bank på plassen."
+    }
+   ]
+  },
+  {
+   "id": "o0485",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Biblioteket ligger ved siden av parken."
+    }
+   ]
+  },
+  {
+   "id": "o0486",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Sving til høyre på hjørnet."
+    }
+   ]
+  },
+  {
+   "id": "o0487",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Unnskyld, hvor ligger stasjonen?"
+    }
+   ]
+  },
+  {
+   "id": "o0488",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er et supermarked i nærheten."
+    }
+   ]
+  },
+  {
+   "id": "o0489",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Gå rett fram, og sving til høyre."
+    }
+   ]
+  },
+  {
+   "id": "o0490",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Apoteket ligger overfor banken."
+    }
+   ]
+  },
+  {
+   "id": "o0491",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei! Unnskyld, hvor ligger stasjonen?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0492",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "T-bane",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0493",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "trikk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0494",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "buss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0495",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tog",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0496",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sykkel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0497",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sykle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0498",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bil",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0499",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "billett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0500",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "holdeplass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0501",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "plattform",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0502",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "spor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0503",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kjøre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0504",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gå av",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0505",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gå på",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0506",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "minutt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0507",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hvilken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0508",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "med",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0509",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bytte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0510",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "app",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0511",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0512",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "gyldig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0513",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid tar T-banen til kurset."
+    }
+   ]
+  },
+  {
+   "id": "o0514",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Toget går fra spor to."
+    }
+   ]
+  },
+  {
+   "id": "o0515",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran kjører bil."
+    }
+   ]
+  },
+  {
+   "id": "o0516",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina går av på stasjonen."
+    }
+   ]
+  },
+  {
+   "id": "o0517",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg går på bussen ved holdeplassen."
+    }
+   ]
+  },
+  {
+   "id": "o0518",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Går du av her?"
+    }
+   ]
+  },
+  {
+   "id": "o0519",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvilket tog går til Lillestrøm?"
+    }
+   ]
+  },
+  {
+   "id": "o0520",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvilken buss går til Tøyen?"
+    }
+   ]
+  },
+  {
+   "id": "o0521",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvilke busser går til stasjonen?"
+    }
+   ]
+  },
+  {
+   "id": "o0522",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Går bussen til stasjonen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0523",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, bussen går til stasjonen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0524",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra. Og hvor går jeg av?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0525",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Du går av på stasjonen. Har du billett?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0526",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, i appen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0527",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk. Billetten er gyldig.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0528",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Tusen takk!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0529",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Vær så god.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0530",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Unnskyld, hvilket tog går til Lillestrøm?"
+    }
+   ]
+  },
+  {
+   "id": "o0531",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Toget på spor to."
+    }
+   ]
+  },
+  {
+   "id": "o0532",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Spor to? Hvor er det?"
+    }
+   ]
+  },
+  {
+   "id": "o0533",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Der, til høyre."
+    }
+   ]
+  },
+  {
+   "id": "o0534",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk! Og bytter jeg tog?"
+    }
+   ]
+  },
+  {
+   "id": "o0535",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, toget går til Lillestrøm."
+    }
+   ]
+  },
+  {
+   "id": "o0536",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Tusen takk!"
+    }
+   ]
+  },
+  {
+   "id": "o0537",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vær så god."
+    }
+   ]
+  },
+  {
+   "id": "o0538",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Toget til Lillestrøm går fra spor to."
+    }
+   ]
+  },
+  {
+   "id": "o0539",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg tar T-banen til kurset.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0540",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er ti minutter til stasjonen."
+    }
+   ]
+  },
+  {
+   "id": "o0541",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid sykler ikke til kurset."
+    }
+   ]
+  },
+  {
+   "id": "o0542",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg tar T-banen til kurset."
+    }
+   ]
+  },
+  {
+   "id": "o0543",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvilket tog går til Lillestrøm?"
+    }
+   ]
+  },
+  {
+   "id": "o0544",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg går av på stasjonen."
+    }
+   ]
+  },
+  {
+   "id": "o0545",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Har du gyldig billett?"
+    }
+   ]
+  },
+  {
+   "id": "o0546",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Hvilket tog tar du i dag?"
+    }
+   ]
+  },
+  {
+   "id": "o0547",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ville",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0548",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kjøpe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0549",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "koste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0550",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mange",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0551",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gjerne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0552",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "brød",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0553",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ris",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0554",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kjøtt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0555",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "kylling",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0556",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0557",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "grønnsak",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0558",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "frukt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0559",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tomat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0560",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "løk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0561",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "melk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0562",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0563",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "egg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0564",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0565",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0566",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "krone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0567",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "penger",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0568",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "pose",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0569",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "mye",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0570",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha en kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "o0571",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva vil du ha?"
+    }
+   ]
+  },
+  {
+   "id": "o0572",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne kjøpe et brød."
+    }
+   ]
+  },
+  {
+   "id": "o0573",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva koster det?"
+    }
+   ]
+  },
+  {
+   "id": "o0574",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kyllingen koster førti kroner.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0575",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor mye koster tomatene?"
+    }
+   ]
+  },
+  {
+   "id": "o0576",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha seks egg.",
+     "rate": "-25%"
+    }
+   ]
+  },
+  {
+   "id": "o0577",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi kjøper mange tomater."
+    }
+   ]
+  },
+  {
+   "id": "o0578",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Yusuf spiser mye frukt."
+    }
+   ]
+  },
+  {
+   "id": "o0579",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God dag. Er kyllingen halal?",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0580",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, kyllingen er halal.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0581",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva koster kyllingen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0582",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Kyllingen koster førti kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0583",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra. Jeg vil gjerne ha en kylling og en kilo tomater.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0584",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Vær så god. Vil du ha løk også?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0585",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, takk. En pose løk. Hva koster det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0586",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Det er åtti kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0587",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vær så god.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0588",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk! Ha det bra.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0589",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, Hina! Hva kjøper du i dag?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0590",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Brød, melk og seks egg. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0591",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Fisk, grønnsaker og mye frukt. Yusuf spiser mye frukt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0592",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva koster en pose ris?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0593",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Førti kroner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0594",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Og kjøttet her? Er det halal?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0595",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, kjøttet er halal.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0596",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra! Ha det, Khalid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0597",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Tomatene koster tjuefem kroner."
+    }
+   ]
+  },
+  {
+   "id": "o0598",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha en kilo løk."
+    }
+   ]
+  },
+  {
+   "id": "o0599",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi kjøper brød, fisk og vann."
+    }
+   ]
+  },
+  {
+   "id": "o0600",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha seks egg.",
+     "rate": "-25%"
+    }
+   ]
+  },
+  {
+   "id": "o0601",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha en kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "o0602",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva koster det?"
+    }
+   ]
+  },
+  {
+   "id": "o0603",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Er kyllingen halal?",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0604",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg kjøper brød og melk."
+    }
+   ]
+  },
+  {
+   "id": "o0605",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag! Hva vil du ha?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0606",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kaffe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0607",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "te",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0608",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sukker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0609",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "juice",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0610",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "rundstykke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0611",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "suppe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0612",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "drikke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0613",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kunne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0614",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "smake",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0615",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "betale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0616",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0617",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "regning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0618",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "servitør",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0619",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "svinekjøtt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0620",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "alkohol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0621",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "uten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0622",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "meny",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0623",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "god",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0624",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bestille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0625",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "glass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0626",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "o0627",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne bestille en suppe."
+    }
+   ]
+  },
+  {
+   "id": "o0628",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan du snakke litt norsk?"
+    }
+   ]
+  },
+  {
+   "id": "o0629",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg spiser ikke svinekjøtt."
+    }
+   ]
+  },
+  {
+   "id": "o0630",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg drikker ikke alkohol."
+    }
+   ]
+  },
+  {
+   "id": "o0631",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "En te uten sukker, takk."
+    }
+   ]
+  },
+  {
+   "id": "o0632",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "o0633",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk for maten! — Velbekomme!"
+    }
+   ]
+  },
+  {
+   "id": "o0634",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Khalid! Klokken er fem.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0635",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, Ingrid! Timen begynner klokken halv seks.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0636",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja. Hva vil du drikke?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0637",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg vil gjerne ha en kaffe uten sukker. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0638",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg tar en te.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0639",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Vil du ha et rundstykke også?",
+     "pitch": "+12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "o0640",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, takk. Suppen her er god.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0641",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Så tar jeg en suppe.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0642",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg betaler i dag.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0643",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Tusen takk, Ingrid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0644",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God kveld! Vær så god, her er menyen."
+    }
+   ]
+  },
+  {
+   "id": "o0645",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk. Jeg spiser ikke svinekjøtt. Er det svinekjøtt i suppen?"
+    }
+   ]
+  },
+  {
+   "id": "o0646",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, suppen er med kylling."
+    }
+   ]
+  },
+  {
+   "id": "o0647",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Jeg vil gjerne ha en suppe og et glass vann."
+    }
+   ]
+  },
+  {
+   "id": "o0648",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vil du ha et rundstykke også?"
+    }
+   ]
+  },
+  {
+   "id": "o0649",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, takk."
+    }
+   ]
+  },
+  {
+   "id": "o0650",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Smaker suppen godt?"
+    }
+   ]
+  },
+  {
+   "id": "o0651",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, suppen smaker godt! Kan jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "o0652",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, vær så god."
+    }
+   ]
+  },
+  {
+   "id": "o0653",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "o0654",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, det kan du."
+    }
+   ]
+  },
+  {
+   "id": "o0655",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk! Ha det bra."
+    }
+   ]
+  },
+  {
+   "id": "o0656",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha en te uten sukker."
+    }
+   ]
+  },
+  {
+   "id": "o0657",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "o0658",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg drikker ikke alkohol."
+    }
+   ]
+  },
+  {
+   "id": "o0659",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg spiser ikke svinekjøtt."
+    }
+   ]
+  },
+  {
+   "id": "o0660",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha en kaffe uten sukker."
+    }
+   ]
+  },
+  {
+   "id": "o0661",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan jeg få regningen?"
+    }
+   ]
+  },
+  {
+   "id": "o0662",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan jeg betale med kort?"
+    }
+   ]
+  },
+  {
+   "id": "o0663",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg spiser ikke svinekjøtt."
+    }
+   ]
+  },
+  {
+   "id": "o0664",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Vær så god, her er menyen."
+    }
+   ]
+  },
+  {
+   "id": "o0665",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "jakke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0666",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bukse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0667",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "skjorte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0668",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "genser",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0669",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sko",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0670",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kjole",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0671",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "skjerf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0672",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "størrelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0673",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hvit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0674",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "svart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0675",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "rød",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0676",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "blå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0677",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "grønn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0678",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "dyr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0679",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "billig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0680",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "for",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0681",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "men",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0682",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "den",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0683",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0684",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "denne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0685",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "dette",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0686",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "veldig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0687",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "butikk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0688",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "prøve",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0689",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "passe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0690",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne ha den blå genseren."
+    }
+   ]
+  },
+  {
+   "id": "o0691",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skjerfet er rødt, og skoene er røde."
+    }
+   ]
+  },
+  {
+   "id": "o0692",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den svarte jakken er fin."
+    }
+   ]
+  },
+  {
+   "id": "o0693",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Denne jakken er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "o0694",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Dette skjerfet er billig."
+    }
+   ]
+  },
+  {
+   "id": "o0695",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skjerfet? Det er fint."
+    }
+   ]
+  },
+  {
+   "id": "o0696",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skoene er billige, men jakken er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "o0697",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Genseren er veldig fin."
+    }
+   ]
+  },
+  {
+   "id": "o0698",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, velkommen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0699",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei. Jeg vil gjerne ha en jakke for vinteren.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0700",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvilken størrelse?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0701",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Trettiåtte.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0702",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Denne jakken er fin. Den er varm.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0703",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva koster den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0704",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Den koster seks hundre kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0705",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den er for dyr. Har dere en billig jakke?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0706",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, den svarte jakken koster tre hundre kroner.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0707",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan jeg prøve den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0708",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, vær så god.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0709",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den passer godt. Jeg tar den!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1076",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Khalid! Hva kjøper du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1077",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "En jakke. Den grønne jakken er fin, men den er for dyr.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1078",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hva koster den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1079",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Åtte hundre kroner.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1080",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, det er veldig dyrt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1081",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og denne genseren? Den er blå.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1082",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den er fin! Og den er billig.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1083",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, den koster to hundre kroner. Jeg prøver den.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1084",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Passer den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1085",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Nei, størrelsen passer ikke.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1086",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Prøv den svarte genseren.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1087",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja! Den passer godt. Jeg tar den.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0722",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den røde kjolen er fin."
+    }
+   ]
+  },
+  {
+   "id": "o0723",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skoene er billige, men jakken er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "o0724",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Dette skjerfet er hvitt."
+    }
+   ]
+  },
+  {
+   "id": "o0725",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har størrelse trettiåtte."
+    }
+   ]
+  },
+  {
+   "id": "o0726",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne prøve denne jakken."
+    }
+   ]
+  },
+  {
+   "id": "o0727",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den er for dyr."
+    }
+   ]
+  },
+  {
+   "id": "o0728",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Har dere den i blått?"
+    }
+   ]
+  },
+  {
+   "id": "o0729",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Den grønne genseren er veldig fin."
+    }
+   ]
+  },
+  {
+   "id": "o0730",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei! Velkommen. Hvilken størrelse har du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0731",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "leilighet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0732",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "rom",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0733",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "soverom",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0734",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stue",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0735",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kjøkken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0736",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0737",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "toalett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0738",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "seng",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0739",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bord",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0740",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0741",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vindu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0742",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "dør",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0743",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "husleie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0744",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vaktmester",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0745",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "etasje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0746",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0747",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0748",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "liten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0749",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "under",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0750",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ligge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0751",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0752",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "første",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0753",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "andre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0754",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tredje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0755",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Stolen står ved siden av bordet."
+    }
+   ]
+  },
+  {
+   "id": "o0756",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Telefonen ligger på bordet."
+    }
+   ]
+  },
+  {
+   "id": "o0757",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det står en seng på soverommet."
+    }
+   ]
+  },
+  {
+   "id": "o0758",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skoene står under sengen."
+    }
+   ]
+  },
+  {
+   "id": "o0759",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Toalettet er på badet."
+    }
+   ]
+  },
+  {
+   "id": "o0760",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor i tredje etasje."
+    }
+   ]
+  },
+  {
+   "id": "o0761",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ole bor i første etasje."
+    }
+   ]
+  },
+  {
+   "id": "o0762",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har et lite kjøkken og en liten stue."
+    }
+   ]
+  },
+  {
+   "id": "o0763",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Rommene er små."
+    }
+   ]
+  },
+  {
+   "id": "o0764",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, det er Ole.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0765",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei Ole, det er Hina i tredje etasje. Det er et problem på badet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0766",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "På badet? Hva er problemet?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0767",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er toalettet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0768",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg kommer i dag, klokken fire.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0769",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bra. Døren er til høyre i tredje etasje.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0770",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Vi ses klokken fire.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0771",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Tusen takk, Ole!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0772",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Vær så god.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0773",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, Hina! Hvor er du nå?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0774",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Khalid! Jeg er i leiligheten på Tøyen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0775",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Er leiligheten stor?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0776",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, den er ikke stor. Vi har to rom: en stue og et soverom.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0777",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og kjøkkenet?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0778",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kjøkkenet er lite. Det her er stuen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0779",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Stuen er fin! Og det er et stort vindu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0780",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja. Og bordet står ved vinduet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0781",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "I hvilken etasje bor dere?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0782",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor i tredje etasje.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0783",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Fint! Ha det, Hina.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0784",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ha det, Khalid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0785",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Leiligheten har to rom og et lite kjøkken."
+    }
+   ]
+  },
+  {
+   "id": "o0786",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Sengen står under vinduet."
+    }
+   ]
+  },
+  {
+   "id": "o0787",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Telefonen ligger på bordet."
+    }
+   ]
+  },
+  {
+   "id": "o0788",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor i tredje etasje."
+    }
+   ]
+  },
+  {
+   "id": "o0789",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi bor i tredje etasje."
+    }
+   ]
+  },
+  {
+   "id": "o0790",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Leiligheten har to rom."
+    }
+   ]
+  },
+  {
+   "id": "o0791",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kjøkkenet er lite."
+    }
+   ]
+  },
+  {
+   "id": "o0792",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det står en seng på soverommet."
+    }
+   ]
+  },
+  {
+   "id": "o0793",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hei, det er Ole. Hvor mange rom har leiligheten?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0794",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "lege",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0795",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "legekontor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0796",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "syk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0797",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hode",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0798",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0799",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hals",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0800",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "rygg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0801",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "arm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0802",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0803",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "hånd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0804",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "øye",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0805",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "feber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0806",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vondt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0807",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "medisin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0808",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "resept",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0809",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "måtte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0810",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fordi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0811",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hvorfor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0812",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "trøtt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0813",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fastlege",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0814",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "hos",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0815",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har vondt i hodet."
+    }
+   ]
+  },
+  {
+   "id": "o0816",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har vondt i halsen og feber."
+    }
+   ]
+  },
+  {
+   "id": "o0817",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er syk, og jeg er trøtt."
+    }
+   ]
+  },
+  {
+   "id": "o0818",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Du må drikke mye vann."
+    }
+   ]
+  },
+  {
+   "id": "o0819",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg må til legen."
+    }
+   ]
+  },
+  {
+   "id": "o0820",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran er hos legen."
+    }
+   ]
+  },
+  {
+   "id": "o0821",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg kommer ikke, fordi jeg er syk."
+    }
+   ]
+  },
+  {
+   "id": "o0822",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg kommer ikke, fordi jeg ikke har tid."
+    }
+   ]
+  },
+  {
+   "id": "o0823",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvorfor jobber du ikke i dag?"
+    }
+   ]
+  },
+  {
+   "id": "o0824",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag, det er Lars på legekontoret.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0825",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God dag, det er Hina Qureshi. Jeg vil gjerne bestille time.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0826",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja. Hva er problemet?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0827",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har vondt i hodet, og jeg har feber.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0828",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Kan du komme i dag klokken halv elleve?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0829",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, det kan jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0830",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Fastlegen din er Kari Lund.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0831",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Tusen takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0832",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Vi ses klokken halv elleve. Ha det.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0833",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ha det!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0834",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God dag, Imran. Hvordan har du det?"
+    }
+   ]
+  },
+  {
+   "id": "o0835",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ikke så bra. Jeg har vondt i halsen."
+    }
+   ]
+  },
+  {
+   "id": "o0836",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Har du feber?"
+    }
+   ]
+  },
+  {
+   "id": "o0837",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, litt. Og jeg er veldig trøtt."
+    }
+   ]
+  },
+  {
+   "id": "o0838",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Har du også vondt i hodet?"
+    }
+   ]
+  },
+  {
+   "id": "o0839",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Nei, men jeg har vondt i ryggen."
+    }
+   ]
+  },
+  {
+   "id": "o0840",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Du må drikke mye te og sove."
+    }
+   ]
+  },
+  {
+   "id": "o0841",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Må jeg ta medisin?"
+    }
+   ]
+  },
+  {
+   "id": "o0842",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, ikke nå. Du er syk, så du må ikke jobbe i morgen."
+    }
+   ]
+  },
+  {
+   "id": "o0843",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Tusen takk!"
+    }
+   ]
+  },
+  {
+   "id": "o0844",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har vondt i magen."
+    }
+   ]
+  },
+  {
+   "id": "o0845",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Du må drikke mye vann og sove."
+    }
+   ]
+  },
+  {
+   "id": "o0846",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg kommer ikke i dag, fordi jeg er syk."
+    }
+   ]
+  },
+  {
+   "id": "o0847",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg har vondt i halsen, og jeg har feber."
+    }
+   ]
+  },
+  {
+   "id": "o0848",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg vil gjerne bestille time."
+    }
+   ]
+  },
+  {
+   "id": "o0849",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har vondt i hodet."
+    }
+   ]
+  },
+  {
+   "id": "o0850",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er syk, og jeg har feber."
+    }
+   ]
+  },
+  {
+   "id": "o0851",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg kommer ikke, fordi jeg er syk."
+    }
+   ]
+  },
+  {
+   "id": "o0852",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "God dag! Jeg er Kari Lund, fastlegen. Hva er problemet?"
+    }
+   ]
+  },
+  {
+   "id": "o0853",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "kommune",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0854",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "skjema",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0855",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fornavn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0856",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "etternavn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0857",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "fødselsdato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0858",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "født",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0859",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0860",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "adresse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0861",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "pass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0862",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "oppholdstillatelse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0863",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "dato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0864",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "fylle ut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0865",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "underskrift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0866",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "vente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0867",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "brev",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0868",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "åpen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0869",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "stengt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0870",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fødselsnummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0871",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "D-nummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0872",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "postnummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0873",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sende",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0874",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Fornavnet mitt er Hina, og etternavnet mitt er Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "o0875",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er født den fjerde februar."
+    }
+   ]
+  },
+  {
+   "id": "o0876",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er født i Faisalabad, og jeg er gift."
+    }
+   ]
+  },
+  {
+   "id": "o0877",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan du stave fornavnet ditt? — Hå, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "o0878",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Du må skrive under her."
+    }
+   ]
+  },
+  {
+   "id": "o0879",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan du si det igjen?"
+    }
+   ]
+  },
+  {
+   "id": "o0880",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg fyller ut skjemaet.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0881",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Du må fylle ut dette skjemaet."
+    }
+   ]
+  },
+  {
+   "id": "o0882",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag. Hva er fornavnet ditt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0883",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hina.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0884",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og hva er etternavnet ditt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0885",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0886",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Kan du stave etternavnet ditt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0887",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja. Ku, u, ærr, e, ess, hå, i.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0888",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk. Hva er adressen din?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0889",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Lønneveien fjorten, tredje etasje.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0890",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Du må fylle ut dette skjemaet og skrive under her.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0891",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan du si det igjen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0892",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Du må fylle ut dette skjemaet og skrive under her.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0893",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0894",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei. Du må fylle ut dette skjemaet."
+    }
+   ]
+  },
+  {
+   "id": "o0895",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Må jeg skrive adressen min her?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0896",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, og fødselsdatoen din."
+    }
+   ]
+  },
+  {
+   "id": "o0897",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Og postnummeret mitt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0898",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, postnummeret også."
+    }
+   ]
+  },
+  {
+   "id": "o0899",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hvilken dato er det i dag?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0900",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det er den tiende."
+    }
+   ]
+  },
+  {
+   "id": "o0901",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk. Hvor må jeg skrive under?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0902",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Her. Og så må du vente litt."
+    }
+   ]
+  },
+  {
+   "id": "o0903",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ok, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0904",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skatteetaten er åpen fra klokken ni."
+    }
+   ]
+  },
+  {
+   "id": "o0905",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Etternavnet mitt er Lund. Ell, u, enn, de."
+    }
+   ]
+  },
+  {
+   "id": "o0906",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Du må vente fem minutter."
+    }
+   ]
+  },
+  {
+   "id": "o0907",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kommunen sender et brev til Khalid."
+    }
+   ]
+  },
+  {
+   "id": "o0908",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Kan du si det igjen?"
+    }
+   ]
+  },
+  {
+   "id": "o0909",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg fyller ut skjemaet.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "o0910",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvor må jeg skrive under?"
+    }
+   ]
+  },
+  {
+   "id": "o0911",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg venter på et brev fra kommunen."
+    }
+   ]
+  },
+  {
+   "id": "o0912",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "God dag. Hva er fornavnet ditt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0913",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "like",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0914",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "elske",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0915",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "spille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0916",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "cricket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0917",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "fotball",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0918",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "lese",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0919",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bok",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0920",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "musikk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0921",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "mat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0922",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "se",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0923",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "TV",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0924",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "venn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0925",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "venninne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0926",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "sammen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0927",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "helg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0928",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "neste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0929",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "invitere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0930",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fest",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0931",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "gave",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0932",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "skulle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0933",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg liker kaffe, men jeg liker ikke te."
+    }
+   ]
+  },
+  {
+   "id": "o0934",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran liker å spille cricket."
+    }
+   ]
+  },
+  {
+   "id": "o0935",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid elsker musikk."
+    }
+   ]
+  },
+  {
+   "id": "o0936",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I morgen skal jeg spille cricket."
+    }
+   ]
+  },
+  {
+   "id": "o0937",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "På lørdag skal vi til Drøbak."
+    }
+   ]
+  },
+  {
+   "id": "o0938",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Neste helg skal Hina lese en bok."
+    }
+   ]
+  },
+  {
+   "id": "o0939",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "På lørdag er det fest hos oss. Vil du komme?"
+    }
+   ]
+  },
+  {
+   "id": "o0940",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, gjerne! Takk for invitasjonen!"
+    }
+   ]
+  },
+  {
+   "id": "o0941",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Dessverre, jeg kan ikke."
+    }
+   ]
+  },
+  {
+   "id": "o1088",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Khalid! Liker du cricket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1089",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, jeg elsker cricket!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1090",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran spiller cricket på søndag. Vil du komme?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1091",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, gjerne! Når?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1092",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken ti. De spiller i parken.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1093",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Kommer du også?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1094",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nei, jeg skal lese.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1095",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra. Takk, Hina. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1096",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Khalid, torsdag den fjerde februar har jeg bursdag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1097",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Så hyggelig, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1098",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk! Lørdag den sjette februar er det fest hos oss. Vil du og Rania komme?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1099",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, gjerne! Når begynner festen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1100",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klokken ett.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1101",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk for invitasjonen!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1102",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi lager mat sammen, Imran og jeg.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1103",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Så fint! Vi ses på lørdag!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0958",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg liker å spille cricket."
+    }
+   ]
+  },
+  {
+   "id": "o0959",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I morgen skal jeg spille fotball."
+    }
+   ]
+  },
+  {
+   "id": "o0960",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "På lørdag er det fest hos oss. Vil du komme?"
+    }
+   ]
+  },
+  {
+   "id": "o0961",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg elsker musikk, men jeg liker ikke TV."
+    }
+   ]
+  },
+  {
+   "id": "o0962",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg liker å lese."
+    }
+   ]
+  },
+  {
+   "id": "o0963",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg liker ikke fotball, men jeg elsker musikk."
+    }
+   ]
+  },
+  {
+   "id": "o0964",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I helgen skal jeg se på TV."
+    }
+   ]
+  },
+  {
+   "id": "o0965",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Ja, gjerne! Takk for invitasjonen!"
+    }
+   ]
+  },
+  {
+   "id": "o0966",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Hva liker du å gjøre i helgen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0967",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "i går",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0968",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "forrige",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0969",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "melding",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0970",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "postkort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0971",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "besøke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0972",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "reise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0973",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "strand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0974",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "fjord",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0975",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "museum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0976",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bryllup",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0977",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "møte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0978",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "skrive",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0979",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "deilig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0980",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "alt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0981",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "ingenting",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0982",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "hilsen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0983",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0984",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "bilde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0985",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "tilbake",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "o0986",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har vært i Drøbak."
+    }
+   ]
+  },
+  {
+   "id": "o0987",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hun har skrevet et postkort."
+    }
+   ]
+  },
+  {
+   "id": "o0988",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har kommet tilbake. Vi er kommet tilbake."
+    }
+   ]
+  },
+  {
+   "id": "o0989",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I går var jeg syk."
+    }
+   ]
+  },
+  {
+   "id": "o0990",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Forrige lørdag var vi i Drøbak."
+    }
+   ]
+  },
+  {
+   "id": "o0991",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det var deilig!"
+    }
+   ]
+  },
+  {
+   "id": "o0992",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei Rania! Hilsen Hina."
+    }
+   ]
+  },
+  {
+   "id": "o0993",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Klem fra Hina."
+    }
+   ]
+  },
+  {
+   "id": "o0994",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei, Khalid! Hva har du gjort i helgen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0995",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg har spilt cricket med Imran.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0996",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Så bra! Var det fint?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0997",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, det var deilig. Og du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o0998",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har lest en bok og sett på TV.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o0999",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Hina og Imran har vært i Drøbak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1000",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Har de sett fjorden?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o1001",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, og de har besøkt et museum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1002",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Så fint! Nå begynner timen.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o1003",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei Rania!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1004",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Forrige lørdag var Imran og jeg i Drøbak.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1005",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Fjorden var så fin!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1006",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har sett stranden, og vi har besøkt et museum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1007",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Det var deilig!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1008",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Nå er vi tilbake i Oslo.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1009",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har skrevet et postkort til moren min.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1010",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hilsen Hina",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1011",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har vært i Drøbak."
+    }
+   ]
+  },
+  {
+   "id": "o1012",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I går var jeg syk."
+    }
+   ]
+  },
+  {
+   "id": "o1013",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har skrevet en melding til Rania."
+    }
+   ]
+  },
+  {
+   "id": "o1014",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg har spilt cricket med Imran.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1015",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har lest en bok."
+    }
+   ]
+  },
+  {
+   "id": "o1016",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I går var jeg trøtt."
+    }
+   ]
+  },
+  {
+   "id": "o1017",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har besøkt et museum."
+    }
+   ]
+  },
+  {
+   "id": "o1018",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Det var deilig! Hilsen Hina."
+    }
+   ]
+  },
+  {
+   "id": "o1019",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Hva har du gjort i helgen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o1104",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Gratulerer med dagen, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1105",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk, Khalid! Nå er jeg tjueåtte år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1106",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Takk for invitasjonen!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1107",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Velkommen! Vil du ha te?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1108",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, gjerne.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1109",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Imran og jeg har laget mye mat i dag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1110",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Maten smaker godt!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1111",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Takk! Liker du å lage mat?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1112",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Ja, jeg elsker å lage mat.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1113",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvordan har Rania og Yusuf det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1114",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Bra, takk! De kommer klokken to.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1115",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Så fint! Vær så god!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1032",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg snakker urdu og engelsk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "o1033",
+   "lines": [
+    {
+     "voice": "nb-NO-FinnNeural",
+     "text": "Jeg er elektriker, og jeg jobber i et firma."
+    }
+   ]
+  },
+  {
+   "id": "o1034",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "I dag regner det, og det er kaldt."
+    }
+   ]
+  },
+  {
+   "id": "o1035",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Gå rett fram og sving til høyre."
+    }
+   ]
+  },
+  {
+   "id": "o1036",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Toget til Lillestrøm går fra spor to."
+    }
+   ]
+  },
+  {
+   "id": "o1037",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Fisken koster femti kroner."
+    }
+   ]
+  },
+  {
+   "id": "o1038",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg har vondt i halsen."
+    }
+   ]
+  },
+  {
+   "id": "o1039",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Skatteetaten er stengt på søndager."
+    }
+   ]
+  },
+  {
+   "id": "o1040",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Vi har besøkt et museum."
+    }
+   ]
+  },
+  {
+   "id": "o1041",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg heter Hina, og jeg kommer fra Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "o1042",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg bor på Tøyen i Oslo."
+    }
+   ]
+  },
+  {
+   "id": "o1043",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Jeg er tjueåtte år, og jeg er gift."
+    }
+   ]
+  },
+  {
+   "id": "o1044",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Mannen min heter Imran, og han er elektriker."
+    }
+   ]
+  },
+  {
+   "id": "o1045",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Leiligheten har to rom og et lite kjøkken."
+    }
+   ]
+  },
+  {
+   "id": "o1046",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hei! Hva heter du, og hvor kommer du fra?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "o1047",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Bussen til stasjonen går klokken halv ni."
+    }
+   ]
+  },
+  {
+   "id": "o1048",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Da jeg bodde i Lahore, gikk jeg på skole."
+    }
+   ]
+  },
+  {
+   "id": "o1049",
+   "lines": [
+    {
+     "voice": "nb-NO-PernilleNeural",
+     "text": "Hvis jeg hadde mer tid, kunne jeg lære norsk hver kveld."
+    }
+   ]
+  }
+ ]
+}
