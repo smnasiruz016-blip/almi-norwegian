@@ -1,0 +1,216 @@
+{
+ "o0021": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Y 2.8; Ø 3.1, I 4.8"
+ },
+ "o0063": {
+  "rate": "-15%",
+  "evidence": "A 14.5, Apoteket ligger overfor banken 37.1; under 8.1, passe 12.3, Ja 13.8"
+ },
+ "o0082": {
+  "rate": "-10%",
+  "say": "E, Æ, Ø, Å.",
+  "evidence": "large-v3: E, A, Ø, Å 2.1; Å 13.3, Ø 11.3, E 11.8"
+ },
+ "o0098": {
+  "role": "F1",
+  "rate": "-35%",
+  "evidence": "large-v3: Hønn 3.4; H 5.6, C 6.8, hus 4.5"
+ },
+ "o0107": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 11.0, Apoteket ligger overfor banken 32.9; for 4.9, Ja 12.2, mor 4.9"
+ },
+ "o0118": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 12.9, Apoteket ligger overfor banken 31.7; Ja 12.3, I 10.6, der 11.4"
+ },
+ "o0194": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "Seksten.",
+  "evidence": "large-v3: Seisten 5.1; Ja 13.6, I 14.2, den 11.3"
+ },
+ "o0208": {
+  "rate": "-15%",
+  "evidence": "A 20.7, Apoteket ligger overfor banken 35.5; Ja 19.4, ja 18.3, her 19.3"
+ },
+ "o0218": {
+  "rate": "-15%",
+  "evidence": "A 19.0, Apoteket ligger overfor banken 38.6; Velkommen 16.3, Ha det 15.1, Ø 16.0"
+ },
+ "o0222": {
+  "rate": "-15%",
+  "evidence": "A 17.4, Apoteket ligger overfor banken 33.4; Ja 16.0, din 12.1, God dag 16.0"
+ },
+ "o0231": {
+  "rate": "-15%",
+  "evidence": "A 28.1, Apoteket ligger overfor banken 43.3; Ja 25.0, Konen heter Rania 9.2, Takk 26.5"
+ },
+ "o0248": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 15.1, Apoteket ligger overfor banken 32.8; fire 10.2, land 11.2, penger 9.2"
+ },
+ "o0249": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 14.0, Apoteket ligger overfor banken 31.8; land 7.7, der 7.2, Ja 12.1"
+ },
+ "o0101": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "de!",
+  "evidence": "A 7.5, Apoteket ligger overfor banken 29.6; D 2.1, I 4.8, Æ 5.7"
+ },
+ "o0276": {
+  "rate": "-15%",
+  "evidence": "A 26.2, Apoteket ligger overfor banken 44.5; Ja 25.0, I 23.6, den 20.9"
+ },
+ "o0293": {
+  "rate": "-15%",
+  "evidence": "A 16.5, Apoteket ligger overfor banken 32.9; Hvor bor du 4.2, Æ 13.9, Ha det 16.2"
+ },
+ "o0320": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 11.9, Apoteket ligger overfor banken 36.1; alt 5.3, gate 8.9, mai 7.8"
+ },
+ "o0371": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 14.9, Apoteket ligger overfor banken 30.9; TV 11.9, Takk 12.6, mandag 6.6"
+ },
+ "o0379": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 10.6, Apoteket ligger overfor banken 32.4; M 5.8, Ja 10.5, mann 5.0"
+ },
+ "o0391": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 16.4, Apoteket ligger overfor banken 34.6; Takk 17.0, stor 12.0, X 14.7"
+ },
+ "o0394": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 10.7, Apoteket ligger overfor banken 32.1; Takk 8.0, K 6.2, Ja 12.3"
+ },
+ "o0396": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 12.0, Apoteket ligger overfor banken 31.4; nei 7.5, Ja 12.2, den 10.0"
+ },
+ "o0447": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Heire 3.9; H 11.1, Ha det 8.9, U 8.8"
+ },
+ "o0512": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 14.1, Apoteket ligger overfor banken 33.3; gift 7.5, glass 9.6, Ja 12.4"
+ },
+ "o0549": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 13.8, Apoteket ligger overfor banken 31.8; pose 4.8, passe 6.1, Takk 8.6"
+ },
+ "o0555": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Killing 4.0; den 9.4, glass 11.0, kilo 7.3"
+ },
+ "o0567": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Heng 7.7; passe 7.2, under 7.7, Ha det 10.5"
+ },
+ "o0569": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 13.0, Apoteket ligger overfor banken 32.5; Ja 9.5, mange 5.0, I 9.5"
+ },
+ "o0603": {
+  "rate": "-15%",
+  "evidence": "A 22.7, Apoteket ligger overfor banken 36.4; Ha det 22.1, God dag 26.1, Ja 24.4"
+ },
+ "o0574": {
+  "rate": "-15%",
+  "evidence": "A 30.4, Apoteket ligger overfor banken 47.0; K 30.9, på 27.2, Ja 30.5"
+ },
+ "o0796": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 11.6, Apoteket ligger overfor banken 33.3; Takk 7.5, ikke 7.4, Ja 10.5"
+ },
+ "o0803": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 9.2, Apoteket ligger overfor banken 32.4; han 2.4, H 6.4, Ø 7.6"
+ },
+ "o0814": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 9.5, Apoteket ligger overfor banken 33.2; S 6.8, X 8.6, for 7.8"
+ },
+ "o0857": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Fødselstatu 2.6; for 17.4, dato 14.2, Ja 19.4"
+ },
+ "o0864": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 19.1, Apoteket ligger overfor banken 39.7; Velkommen 16.6, passe 15.5, F 16.3"
+ },
+ "o0880": {
+  "rate": "-15%",
+  "evidence": "A 21.9, Apoteket ligger overfor banken 39.4; Ø 22.6, Velkommen 25.1, I 22.3"
+ },
+ "o0909": {
+  "rate": "-15%",
+  "evidence": "A 22.1, Apoteket ligger overfor banken 39.4; skjema 14.0, Ø 22.7, Velkommen 25.0"
+ },
+ "o0885": {
+  "rate": "-15%",
+  "evidence": "A 14.4, Apoteket ligger overfor banken 31.3; Ja 12.1, Q 9.9, ikke 13.5"
+ },
+ "o0917": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 15.7, Apoteket ligger overfor banken 32.3; passe 9.9, Ja 14.1, God dag 14.5"
+ },
+ "o0925": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 16.2, Apoteket ligger overfor banken 34.0; denne 10.2, Ja 15.0, venstre 10.0"
+ },
+ "o0346": {
+  "rate": "-10%",
+  "evidence": "medium: Kommer du sent hjem i dag?"
+ },
+ "o0579": {
+  "rate": "-15%",
+  "evidence": "medium: God dag! Er kyllingen halal?"
+ },
+ "o1061": {
+  "rate": "-10%",
+  "evidence": "large-v3: På lørdag regner det ikke. Det er kaldt."
+ },
+ "o0576": {
+  "rate": "-25%",
+  "evidence": "large-v3, against its rivals: Jeg vil hjørne hos ekseksing 12.6, Jeg vil gjerne ha seksing 2.3, Jeg vil gjerne ha sexing 2.2, Jeg vil gjerne ha seks 5.2"
+ },
+ "o0600": {
+  "rate": "-25%",
+  "evidence": "large-v3, against its rivals: Jeg vil hjørne hos ekseksing 12.6, Jeg vil gjerne ha seksing 2.1, Jeg vil gjerne ha sexing 2.1, Jeg vil gjerne ha seks 5.1"
+ },
+ "o0639": {
+  "rate": "-10%",
+  "evidence": "large-v3: Vil du ha et rundstykke også?"
+ }
+}

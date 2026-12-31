@@ -1,0 +1,287 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "o0025": {
+   "text": "Y",
+   "sha": "d7dba35781745490",
+   "heardBySoftware": "I.",
+   "evidence": "tried first; against I: clip -1.9, its own recording -1.8 TOO NEAR"
+  },
+  "o0027": {
+   "text": "Æ",
+   "sha": "7d52601730d8e999",
+   "heardBySoftware": "A",
+   "evidence": "did not pass a second time"
+  },
+  "o0044": {
+   "text": "en",
+   "sha": "908d0455fd820e99",
+   "heardBySoftware": "N.",
+   "evidence": "tried first; against N: clip -1.7, its own recording -1.7 TOO NEAR"
+  },
+  "o0059": {
+   "text": "Ni. Ny.",
+   "sha": "000534937cd11c68",
+   "heardBySoftware": "Ni? Ni?",
+   "evidence": "tried first; against Ni? Ni: clip -0.3, its own recording -0.5 TOO NEAR"
+  },
+  "o0115": {
+   "text": "land",
+   "sha": "176bd673df9c62cc",
+   "heardBySoftware": "Lann.",
+   "evidence": "tried first; against Lann: clip -1.1, its own recording -1.1 TOO NEAR"
+  },
+  "o0178": {
+   "text": "hvem",
+   "sha": "12ce90a323345438",
+   "heardBySoftware": "Vem?",
+   "evidence": "tried first; against Vem: clip -1.6, its own recording -1.6 TOO NEAR"
+  },
+  "o0194": {
+   "text": "seksten",
+   "sha": "e01c7feb17e8ea7b",
+   "heardBySoftware": "Sexton",
+   "evidence": "tried first; against Sexton: clip -1.0, its own recording -1.0 TOO NEAR"
+  },
+  "o0220": {
+   "text": "Hvor gammel er søsteren din?",
+   "sha": "fd6a66a8daa500fc",
+   "heardBySoftware": "Hvor gammel er søsten din?",
+   "evidence": ""
+  },
+  "o0222": {
+   "text": "Og broren din?",
+   "sha": "5d2018eeae709449",
+   "heardBySoftware": "Og broen din?",
+   "evidence": "tried first; against Og broen din: clip -2.5, its own recording -2.6 TOO NEAR"
+  },
+  "o0231": {
+   "text": "Konen min heter Rania.",
+   "sha": "c828af3e652afb8a",
+   "heardBySoftware": "Kon min heter Rania.",
+   "evidence": "tried first; against Kon min heter Rania: clip -1.5, its own recording -2.9 TOO NEAR"
+  },
+  "o0238": {
+   "text": "Hvor gammel er søsteren din?",
+   "sha": "2b45d5eeda552634",
+   "heardBySoftware": "Hvor gammel er søsten din?",
+   "evidence": ""
+  },
+  "o0248": {
+   "text": "sykepleier",
+   "sha": "09d9a55532bd5a30",
+   "heardBySoftware": "Sikepleier",
+   "evidence": "tried first; against Sikepleier: clip -2.8, its own recording -2.7 TOO NEAR"
+  },
+  "o0252": {
+   "text": "sykehus",
+   "sha": "16df4aec759a681c",
+   "heardBySoftware": "Sikehus.",
+   "evidence": "tried first; against Sikehus: clip -3.1, its own recording -3.1 TOO NEAR"
+  },
+  "o0309": {
+   "text": "morgen",
+   "sha": "87cb97cd4a5c873f",
+   "heardBySoftware": "Måen",
+   "evidence": "tried first; against Måen: clip -2.9, its own recording -2.8 TOO NEAR"
+  },
+  "o0320": {
+   "text": "alltid",
+   "sha": "f008206b1280fc5c",
+   "heardBySoftware": "Altid.",
+   "evidence": "tried first; against Altid: clip -2.1, its own recording -2.0 TOO NEAR"
+  },
+  "o0413": {
+   "text": "Og i Norge er det kaldt om vinteren.",
+   "sha": "d912b640d904d5bc",
+   "heardBySoftware": "Og i Norge er det kalt om vinten.",
+   "evidence": ""
+  },
+  "o0470": {
+   "text": "Ja, det er et supermarked ved siden av stasjonen.",
+   "sha": "d3a2bcf9d7a68c36",
+   "heardBySoftware": "Ja, det er et supermarket ved siden av stasjonen.",
+   "evidence": ""
+  },
+  "o0493": {
+   "text": "trikk",
+   "sha": "2708ffd364ad49c0",
+   "heardBySoftware": "Trykk.",
+   "evidence": "tried first; against Trykk: clip -8.2, its own recording -9.1 TOO NEAR"
+  },
+  "o0496": {
+   "text": "sykkel",
+   "sha": "8c5640f5c90019f5",
+   "heardBySoftware": "Sikkel.",
+   "evidence": "tried first; against Sikkel: clip -3.0, its own recording -3.2 TOO NEAR"
+  },
+  "o0497": {
+   "text": "sykle",
+   "sha": "7c8b0eee3497a91f",
+   "heardBySoftware": "Sikle.",
+   "evidence": "tried first; against Sikle: clip -3.1, its own recording -3.2 TOO NEAR"
+  },
+  "o0519": {
+   "text": "Hvilket tog går til Lillestrøm?",
+   "sha": "9390ce8966d129e7",
+   "heardBySoftware": "Hvilke tåg går til Lillestrøm?",
+   "evidence": ""
+  },
+  "o0525": {
+   "text": "Du går av på stasjonen. Har du billett?",
+   "sha": "02bda655359447eb",
+   "heardBySoftware": "Du går av på stasjon. Har du billett?",
+   "evidence": ""
+  },
+  "o0530": {
+   "text": "Unnskyld, hvilket tog går til Lillestrøm?",
+   "sha": "835330b22063cf45",
+   "heardBySoftware": "Unnskyld, hvilket tåg går til Lillestrøm?",
+   "evidence": ""
+  },
+  "o0541": {
+   "text": "Khalid sykler ikke til kurset.",
+   "sha": "9bf19011381ba2dd",
+   "heardBySoftware": "Khalid sikler ikke til kurset.",
+   "evidence": ""
+  },
+  "o0543": {
+   "text": "Hvilket tog går til Lillestrøm?",
+   "sha": "186a82bfdaa07855",
+   "heardBySoftware": "Hvilke tåg går til Lillestrøm?",
+   "evidence": ""
+  },
+  "o0545": {
+   "text": "Har du gyldig billett?",
+   "sha": "045421f6f792c03d",
+   "heardBySoftware": "Har du gildibillett?",
+   "evidence": "tried first; against Har du gildibillett: clip -0.2, its own recording +0.4 TOO NEAR"
+  },
+  "o0551": {
+   "text": "gjerne",
+   "sha": "722ca1cf2868d3b0",
+   "heardBySoftware": "hjerne,",
+   "evidence": "tried first; against hjerne,: clip +5.1, its own recording +5.3 TOO NEAR"
+  },
+  "o0600": {
+   "text": "Jeg vil gjerne ha seks egg.",
+   "sha": "04bc44ffdad866a1",
+   "heardBySoftware": "Jeg vil gjerne ha sexing.",
+   "evidence": ""
+  },
+  "o0603": {
+   "text": "Er kyllingen halal?",
+   "sha": "a56dea0c0ac65a93",
+   "heardBySoftware": "Er killingen halal?",
+   "evidence": "tried first; against Er killingen halal: clip +2.3, its own recording +1.5 TOO NEAR"
+  },
+  "o0609": {
+   "text": "juice",
+   "sha": "d7c383f7e55d5a6f",
+   "heardBySoftware": "Ljus.",
+   "evidence": "tried first; against Ljus: clip -2.6, its own recording -2.4 TOO NEAR"
+  },
+  "o0610": {
+   "text": "rundstykke",
+   "sha": "2c3a5eda9a0aebf1",
+   "heardBySoftware": "Rundstikke.",
+   "evidence": "tried first; against Rundstikke: clip -2.9, its own recording -2.8 TOO NEAR"
+  },
+  "o0622": {
+   "text": "meny",
+   "sha": "23e95ef267bb949d",
+   "heardBySoftware": "Men ni?",
+   "evidence": "tried first; against Men ni: clip -2.2, its own recording -4.1 TOO NEAR"
+  },
+  "o0648": {
+   "text": "Vil du ha et rundstykke også?",
+   "sha": "cb1d70b174d8db3b",
+   "heardBySoftware": "Vil du ha et rundstikke også?",
+   "evidence": ""
+  },
+  "o0690": {
+   "text": "Jeg vil gjerne ha den blå genseren.",
+   "sha": "974362e7854d7f0c",
+   "heardBySoftware": "Jeg vil gjerne ha den bloggensen.",
+   "evidence": ""
+  },
+  "o0697": {
+   "text": "Genseren er veldig fin.",
+   "sha": "1ce56e9ff88cb94a",
+   "heardBySoftware": "Gensen er veldig fin.",
+   "evidence": "tried first; against Gensen er veldig fin: clip -1.5, its own recording -3.2 TOO NEAR"
+  },
+  "o0699": {
+   "text": "Hei. Jeg vil gjerne ha en jakke for vinteren.",
+   "sha": "47969344006fba0a",
+   "heardBySoftware": "Hei, jeg vil gjerne ha en jakke for vinten.",
+   "evidence": ""
+  },
+  "o1081": {
+   "text": "Og denne genseren? Den er blå.",
+   "sha": "3f4d9bd3fb4f4673",
+   "heardBySoftware": "Og denne gensen, den er blå.",
+   "evidence": ""
+  },
+  "o1086": {
+   "text": "Prøv den svarte genseren.",
+   "sha": "577ffbbbd4ea45bd",
+   "heardBySoftware": "Prøv den svarte gensen.",
+   "evidence": "tried first; against Prøv den svarte gensen: clip -2.6, its own recording -2.7 TOO NEAR"
+  },
+  "o0729": {
+   "text": "Den grønne genseren er veldig fin.",
+   "sha": "ee264e0fa44f963b",
+   "heardBySoftware": "Den grønne gensen er veldig fin.",
+   "evidence": ""
+  },
+  "o0758": {
+   "text": "Skoene står under sengen.",
+   "sha": "710f5186158d9887",
+   "heardBySoftware": "Skoene står under skjengen.",
+   "evidence": "tried first; against Skoene står under skjengen: clip -0.2, its own recording -1.0 TOO NEAR"
+  },
+  "o0796": {
+   "text": "syk",
+   "sha": "f69087593356badd",
+   "heardBySoftware": "Sikk.",
+   "evidence": "tried first; against Sikk: clip -4.8, its own recording -4.9 TOO NEAR"
+  },
+  "o0804": {
+   "text": "øye",
+   "sha": "b606e65b1e48ceda",
+   "heardBySoftware": "Eie.",
+   "evidence": "tried first; against Eie: clip -3.1, its own recording -2.7 TOO NEAR"
+  },
+  "o0832": {
+   "text": "Vi ses klokken halv elleve. Ha det.",
+   "sha": "73be6e3057da3f32",
+   "heardBySoftware": "Vi ses klokken halv elve. Ha det!",
+   "evidence": ""
+  },
+  "o0857": {
+   "text": "fødselsdato",
+   "sha": "25ae7c068ef033d8",
+   "heardBySoftware": "Fødselstato",
+   "evidence": "tried first; against Fødselstato: clip -2.4, its own recording -2.1 TOO NEAR"
+  },
+  "o0925": {
+   "text": "venninne",
+   "sha": "3a446b28650d8fb6",
+   "heardBySoftware": "Veninne",
+   "evidence": "tried first; against Veninne: clip -2.2, its own recording -1.3 TOO NEAR"
+  },
+  "o1096": {
+   "text": "Khalid, torsdag den fjerde februar har jeg bursdag.",
+   "sha": "10a62b889823f5fc",
+   "heardBySoftware": "Khalid, torsdagen 4. februar har jeg bursdag.",
+   "evidence": ""
+  },
+  "o1109": {
+   "text": "Imran og jeg har laget mye mat i dag.",
+   "sha": "59a02658f00d50c4",
+   "heardBySoftware": "Imran og jeg lager mye mat i dag.",
+   "evidence": ""
+  }
+ }
+}
