@@ -32,7 +32,7 @@ export const ADMISSION_READ_ON = "25 December 2026";
 export const ADMISSION_RULE =
   "NTNU, for example, asks for at least B2 in all four parts of Norskprøven, or a pass in both parts of Bergenstesten.";
 export const PROPOSAL =
-  "Proposal, not yet decided: on 21 June 2026 the government proposed stricter citizenship rules, including 8 consecutive years of residence (today: 8 of the last 11), 6 years for spouses of Norwegian citizens, and 7 years and oral B1 for stateless applicants. Parliament must still decide.";
+  "Proposal, not yet decided: on 21 June 2026 the government proposed stricter citizenship rules, including 8 consecutive years of residence (today: 8 of the last 11), 6 years for spouses of Norwegian citizens, and 7 years and oral B1 for stateless applicants. When we read the government's page on 18 December 2026, Parliament had not decided.";
 
 export interface Fact { test: string; what: string; src: string }
 export const FEES: Fact[] = [
