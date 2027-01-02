@@ -173,8 +173,8 @@ function check(w: World): string[] {
   if (/>\s*Already have an account/.test(w.files.get("src/app/page.tsx") ?? "")) bad("G9 CLAIMS the home page has a fixed Log in line");
   /* G10 */
   const X = w.facts;
-  for (const f of [...X.FEES, ...X.DATES, ...X.FORMATS]) if (!/^https:\/\/(prove\.hkdir\.no|www\.folkuniversitetet\.no|www\.bergen\.kommune\.no|www\.baerum\.kommune\.no)\//.test(f.src)) bad(`G10 FACTS "${f.test}" has no official link`);
-  if (!/Bergenstesten \(Test i norsk – høyere nivå\) is a separate test run by Folkuniversitetet/.test(X.WHO_RUNS)) bad("G10 FACTS who runs Bergenstesten is wrong");
+  for (const f of [...X.FEES, ...X.DATES, ...X.FORMATS]) if (!/^https:\/\/(prove\.hkdir\.no|fu\.no|www\.bergen\.kommune\.no|www\.baerum\.kommune\.no)\//.test(f.src)) bad(`G10 FACTS "${f.test}" has no official link`);
+  if (!/Bergenstesten \(Test i norsk – høyere nivå\) is a separate test run by Folkeuniversitetet/.test(X.WHO_RUNS)) bad("G10 FACTS who runs Bergenstesten is wrong");
   if (!/B1 or higher in an approved oral/.test(X.CITIZENSHIP_RULE) || !/no written Norwegian requirement/.test(X.CITIZENSHIP_RULE)) bad("G10 FACTS the citizenship rule is not the approved sentence");
   if (!/A2 or higher in an oral/.test(X.RESIDENCE_RULE)) bad("G10 FACTS the residence rule is not the approved sentence");
   if (!/^Proposal, not yet decided/.test(X.PROPOSAL)) bad("G10 FACTS the planned change is not called a proposal");

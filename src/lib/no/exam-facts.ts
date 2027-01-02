@@ -10,7 +10,7 @@ export const SRC = {
   c1Dates: "https://prove.hkdir.no/en/norwegian-language-c1-higher-academic-level/when-is-the-test-c1",
   statsborger: "https://prove.hkdir.no/en/norwegian-citizenship-test/read-about-the-test-citizenship-test",
   samfunn: "https://prove.hkdir.no/en/social-studies-test/read-about-the-test-social-studies",
-  bergenstesten: "https://www.folkuniversitetet.no/en/bergenstesten",
+  bergenstesten: "https://fu.no/en/tester/bergenstesten",
   citizenship: "https://www.udi.no/ord-og-begreper/krav-om-prover-for-a-fa-norsk-statsborgerskap/",
   residence: "https://udi.no/en/important-messages/changes-to-the-requirements-for-a-permanent-residence-permit/",
   admission: "https://www.ntnu.no/studier/opptak/sprakkrav",
@@ -20,7 +20,7 @@ export const SRC = {
 } as const;
 
 export const WHO_RUNS =
-  "Norskprøven (A1–B2 and C1), the citizenship test (statsborgerprøven) and the social studies test are run by HK-dir, the Norwegian Directorate for Higher Education and Skills. Bergenstesten (Test i norsk – høyere nivå) is a separate test run by Folkuniversitetet.";
+  "Norskprøven (A1–B2 and C1), the citizenship test (statsborgerprøven) and the social studies test are run by HK-dir, the Norwegian Directorate for Higher Education and Skills. Bergenstesten (Test i norsk – høyere nivå) is a separate test run by Folkeuniversitetet.";
 export const CITIZENSHIP_RULE =
   "To become a Norwegian citizen (ages 18–67), you normally need B1 or higher in an approved oral Norwegian test. You also need to pass either the citizenship test (statsborgerprøven) or the social studies test taken in Norwegian. There is no written Norwegian requirement.";
 export const CITIZENSHIP_A2 =
@@ -36,7 +36,7 @@ export const PROPOSAL =
 
 export interface Fact { test: string; what: string; src: string }
 export const FEES: Fact[] = [
-  { test: "Norskprøven A1–B2, Bergen", what: "oral 1,034 NOK · full written 1,034 NOK · one written part 517 NOK", src: SRC.bergenFees },
+  { test: "Norskprøven A1–B2, Bergen (read on 2 January 2027)", what: "oral 1,066 NOK · full written 1,066 NOK · one written part 533 NOK", src: SRC.bergenFees },
   { test: "Norskprøven A1–B2, Bærum (autumn 2026)", what: "written 1,450 NOK · oral 1,450 NOK", src: SRC.baerumFees },
   { test: "Norskprøven C1, Bærum (autumn 2026)", what: "1,600 NOK per part, 3,200 NOK for both", src: SRC.baerumFees },
   { test: "Statsborgerprøven or social studies test, Bærum (autumn 2026)", what: "1,300 NOK", src: SRC.baerumFees },

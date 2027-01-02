@@ -11,6 +11,7 @@ import {
   examsByTrack,
   type ExamMeta,
 } from "@/lib/no/registry";
+import { CourseLink } from "@/components/CourseLink";
 
 function ExamCard({ exam }: { exam: ExamMeta }) {
   return (
@@ -51,6 +52,10 @@ export default async function PracticePage() {
           the level&apos;s criteria. Every readout is a practice estimate — never an official UDI or
           Ministry result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
+        <p className="mt-3 text-sm"><Link href="/exams" className="inline-flex min-h-[44px] items-center font-semibold text-almi-ink underline">About each exam</Link></p>
       </header>
 
       {TRACKS.map((t) => (

@@ -40,7 +40,7 @@ export interface ExamMeta {
   lead?: boolean; // citizenship-relevant (Norskprøven B1–B2) — the lead hook
 }
 
-// HK-dir runs Norskprøven (A1–B2 and C1) and the two knowledge tests; Folkuniversitetet runs Bergenstesten (RR-487);
+// HK-dir runs Norskprøven (A1–B2 and C1) and the two knowledge tests; Folkeuniversitetet runs Bergenstesten (RR-487);
 // residency and citizenship applications are handled by UDI. We never present a
 // practice score as an official result from either.
 export const AUTHORITY = {
@@ -96,7 +96,7 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
   },
   {
     exam: "BERGENSTEST", track: "UNIVERSITY", slug: "bergenstesten", name: "Bergenstesten", cefr: "Higher level",
-    blurb: "Test i norsk – høyere nivå, run by Folkuniversitetet: a higher-level test used for admission to Norwegian-taught programmes.",
+    blurb: "Test i norsk – høyere nivå, run by Folkeuniversitetet: a higher-level test used for admission to Norwegian-taught programmes.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"],
   },
 ];
