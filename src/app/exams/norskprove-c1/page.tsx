@@ -21,7 +21,7 @@ export default function NorskproveC1Page() {
       <div className="mx-auto max-w-3xl px-6 py-12">
         <p className="text-xs"><Link href="/exams" className={LINK}>Norwegian exams</Link></p>
         <h1 className="mt-2 text-3xl font-semibold text-almi-ink sm:text-4xl">Norskprøven C1</h1>
-        <p className="mt-3 text-base">HK-dir&apos;s test of Norwegian at the higher academic level. You either pass at C1 or you do not; no lower level is given. It is not Bergenstesten, which Folkuniversitetet runs.</p>
+        <p className="mt-3 text-base">HK-dir&apos;s test of Norwegian at the higher academic level. You either pass at C1 or you do not; no lower level is given. It is not Bergenstesten, which Folkeuniversitetet runs.</p>
 
         <h2 className="mt-8 text-xl font-semibold text-almi-ink">What you do</h2>
         <ul className="mt-3 list-disc space-y-2 pl-5">

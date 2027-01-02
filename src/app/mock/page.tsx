@@ -6,8 +6,10 @@ import type { Metadata } from "next";
 import { PackMockList } from "@/components/no/PackMockList";
 import { PACK_LINE, packGroup } from "@/lib/no/pack-2026";
 import { MOCK_FORMS, mockListLine, sectionCounts, shortMockNotes } from "@/lib/no/mocks";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/mock" },
   title: "Timed mocks for every Norwegian exam: Norskprøven, Bergenstesten, Statsborgerprøven, Samfunnskunnskapsprøven",
   description: `${PACK_LINE}. Also timed practice: ${mockListLine()}. Raw results with explanations and marking points. Original AlmiNorwegian material, not an official exam.`,
 };
@@ -24,6 +26,9 @@ export default function MockListPage() {
           reasons, the transcripts and the model answers. All material is original AlmiNorwegian content in Bokmål: practice,
           not an official result. The mocks are part of the $15/month plan.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         {([
           ["knowledge", "Statsborgerprøven and Samfunnskunnskapsprøven", "The real number of questions, the real time, and every question read aloud if you want. Citizenship asks for one of the two, the second one taken in Norwegian.", [...packGroup("statsborger"), ...packGroup("samfunn")]],
           ["oral", "Oral papers", "The parts of HK-dir's oral papers with a recorded partner, preparation and answer clocks, your own recording and model answers. This is the part that counts for citizenship (B1) and permanent residence (A2).", packGroup("oral").filter((m) => !m.page.label)],

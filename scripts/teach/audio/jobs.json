@@ -37,7 +37,8 @@
     {
      "voice": "nb-NO-PernilleNeural",
      "text": "D",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "de."
     }
    ]
   },

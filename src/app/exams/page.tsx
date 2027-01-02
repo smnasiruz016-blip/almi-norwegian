@@ -8,6 +8,7 @@ import {
   type ExamMeta,
 } from "@/lib/no/registry";
 import { WHO_RUNS } from "@/lib/no/exam-facts";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: {
@@ -51,6 +52,9 @@ export default function NorwegianExamsHub() {
         <p className="mt-3 max-w-2xl text-base text-almi-text">
           {WHO_RUNS} Pick a test for an honest readiness estimate, never a fabricated official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
 
         <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-almi-coral-text">
           <Link href="/requirements/norway/which-test" className="underline">Which test do I need?</Link>

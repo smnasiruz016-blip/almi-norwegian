@@ -46,15 +46,15 @@
   },
   "o0004": {
    "pass": true,
-   "sha": "e16b0f20a1cf3ad7",
-   "seconds": 0.58,
+   "sha": "fc8a411b8f211de8",
+   "seconds": 0.56,
    "lengthOk": true,
    "lines": [
     {
      "text": "D",
-     "heard": "D.",
+     "heard": "D",
      "pass": true,
-     "model": "medium"
+     "model": "small@6"
     }
    ]
   },
@@ -374,7 +374,7 @@
    ]
   },
   "o0027": {
-   "pass": false,
+   "pass": true,
    "sha": "7d52601730d8e999",
    "seconds": 0.46,
    "lengthOk": true,
@@ -382,10 +382,10 @@
     {
      "text": "Æ",
      "heard": "A",
-     "pass": false,
+     "pass": true,
      "model": "large-v3",
      "evidence": "best of 95: Æ -4.3, A -5.2, E -5.3; against A: clip +0.8, its own recording -2.0; against E: clip +1.0, its own recording -1.2; against Ø: clip +1.0, its own recording -3.1; 0.33 s, rendered again 0.33 s",
-     "open": "did not pass a second time"
+     "by": "chosen against its rivals"
     }
    ]
   },

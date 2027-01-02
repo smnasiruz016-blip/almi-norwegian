@@ -56,7 +56,7 @@ const SUBJECT_META: Record<string, { field: string; regulated: boolean }> = {
 // The exam anchors the funnel links to. RR-487: who runs each test and what UDI asks for come from lib/no/exam-facts.ts.
 const NORSKPROVE_B1B2 = examBySlug("norskprove-b1b2")!; // the lead paper
 const NORSKPROVE_A2B1 = examBySlug("norskprove-a2b1")!; // the A2–B1 paper
-const STUDIE = examBySlug("bergenstesten")!; // university admission, run by Folkuniversitetet
+const STUDIE = examBySlug("bergenstesten")!; // university admission, run by Folkeuniversitetet
 const INDF = examBySlug("statsborgerproven")!; // citizenship knowledge test
 
 // A short roster of well-known Norwegian universities, named generically so the
@@ -260,7 +260,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
   const isKnowledge = exam.knowledge === true; // Statsborgerprøven / Samfunnskunnskapsprøven
 
   const leadLine = ` It is run by HK-dir, the Norwegian Directorate for Higher Education and Skills, and has four parts you can take separately. For citizenship only the oral part counts, and it must be B1 or higher.`;
-  const universityLine = ` It is run by Folkuniversitetet, not by HK-dir, and is used for admission to Norwegian-taught programmes. Its page states no CEFR level. HK-dir has its own test at C1, Norskprøven C1.`;
+  const universityLine = ` It is run by Folkeuniversitetet, not by HK-dir, and is used for admission to Norwegian-taught programmes. Its page says that the test documents levels B2 and C1. HK-dir has its own test at C1, Norskprøven C1.`;
   const knowledgeLine = ` It is a multiple-choice test of Norwegian society, history and culture — a knowledge test, not a language-proficiency exam.`;
   const ladderLine = ` It sits on the Norskprøven ladder and assesses Reading (Leseforståelse), Listening (Lytteforståelse), Writing (Skriftlig framstilling) and Speaking (Muntlig).`;
   const trackLine = isLead ? leadLine : isUniversity ? universityLine : isKnowledge ? knowledgeLine : ladderLine;

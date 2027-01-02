@@ -89,14 +89,15 @@
    {
     "voice": "nb-NO-PernilleNeural",
     "text": "D",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "de."
    }
   ],
   "file": "o0004.mp3",
   "voices": [
    "nb-NO-PernilleNeural"
   ],
-  "seconds": 0.58,
+  "seconds": 0.56,
   "pieces": [
    ".audio-pieces/o0004/00.wav"
   ]

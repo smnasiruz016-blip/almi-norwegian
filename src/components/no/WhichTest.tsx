@@ -59,7 +59,7 @@ export function WhichTest() {
           <div className="mt-5 space-y-3 rounded-xl bg-almi-bg p-4 text-base">
             <p className="text-xl font-semibold text-almi-ink">Ask the university which result it wants.</p>
             <p>{ADMISSION_RULE} Some programmes ask for more. Source: <Src href={SRC.admission}>NTNU, language requirements</Src>. Checked {ADMISSION_READ_ON}.</p>
-            <p className="text-sm">Sources: <Src href={SRC.norskprove}>HK-dir, Norskprøven</Src> · <Src href={SRC.bergenstesten}>Folkuniversitetet</Src>. Checked {CHECKED_ON}.</p>
+            <p className="text-sm">Sources: <Src href={SRC.norskprove}>HK-dir, Norskprøven</Src> · <Src href={SRC.bergenstesten}>Folkeuniversitetet</Src>. Checked {CHECKED_ON}.</p>
             <p><Link href="/exams/norskprove-c1" className={LINK}>About Norskprøven C1</Link></p>
           </div>
         ) : settle && oral && civics ? (
